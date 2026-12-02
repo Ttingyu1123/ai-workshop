@@ -40,7 +40,7 @@ Course pages should generally include:
 
 Fast-changing tool info lives in these sections. Before each workshop session, re-verify against official sources and bump the `資訊更新於` date if anything changed:
 
-- `google-flow.html` — 免費額度與方案 table (daily 50 credits, paid tiers), 影片生成 section (Gemini Omni / Veo 3.1 model names)
+- `google-flow.html` — 免費額度與方案 table (daily 50 credits, paid tiers), 影片生成 section (Omni Flash 1.2 / Veo 3.1 Lite as of 2026-12; check per-model credits, free-tier access and retirement notices at https://support.google.com/flow/answer/16526234)
 - `ai-image.html` — 進階之路 section (GPT Image 2, paid/open-source tools table)
 - `ai-video.html` — 免費影片工具 and 付費高品質工具 tables (two update notes)
 - `ai-agent.html` — 三大工具介紹 plans table
