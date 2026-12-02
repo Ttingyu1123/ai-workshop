@@ -5,7 +5,7 @@
 ## 技術架構
 
 - **純靜態站**：HTML + CSS + vanilla JS，零依賴、零 build
-- **部署**：GitHub Pages（`main` branch → 自訂網域 `https://workshop.tingyudeco.com/`；舊網址 301 轉址；DNS 在 Cloudflare CNAME `workshop`）
+- **部署**：GitHub Pages（`master` branch → 自訂網域 `https://workshop.tingyudeco.com/`；舊網址 301 轉址；DNS 在 Cloudflare CNAME `workshop`）
 - **設計系統**：Doodle 手繪風（基於 typeui.sh/design-skills/doodle）
 
 ## 檔案結構
@@ -32,11 +32,8 @@
 - **禁用口語詞 →改法**：很能打→表現出色｜手癢加字→自行加入文字｜踩雷→誤觸風險｜追新→採用最新｜塞爆→佔滿｜八成是→多半是｜跑跑看→實際測試｜別被…嚇到→無需理會｜玩玩看→了解運作｜整包送你→一併提供｜說了算→由…決定｜給不了→無法提供｜上雲端→改用雲端｜類 stock→圖庫素材｜想抽幾張就抽幾張→可不限次數生成。同 register 的其他口語一併比照。
 - **保留（不算口語）**：醫學／生活類比（`.analogy` 框）、`🎯 現在就做` 語氣、emoji、第二人稱「你」。交給 subagent 寫／改頁面時把本節一併貼進 prompt。
 
-### 色彩 Token
-`--primary #49B6E5` 主色/連結/標籤｜`--secondary #263D5B` 深色文字/header｜`--text #111827` 內文｜`--success #16A34A` 優點｜`--warning #D97706` 注意｜`--danger #DC2626` 禁止/缺點
-
-### 排版
-Base 18px / line-height 1.9；container max-width 900px；背景筆記本橫線；斷點 640px/768px（header）。
+### 色彩與排版
+色彩用 style.css `:root` 的 token（`--primary`／`--secondary`／`--text`／`--success`／`--warning`／`--danger`），不寫死色碼。Base 18px／line-height 1.9；container 900px；斷點 640px／768px（header）。
 
 ### 元件
 `.tool-card`／`.prompt-block`+`copyPrompt()`／`.card`,`.card-grid`／`.analogy`／`.box-tip`,`.box-danger`,`.box-success`／`.result-compare`（見下方）／`.site-header`,`.site-footer`（sticky header+CSS 漢堡選單；footer 無 GitHub icon，作者有未完成專案）。`.box-success`／`.box-tip.page-summary` 用法見 SOP 步驟 5。
@@ -85,14 +82,10 @@ Base 18px / line-height 1.9；container max-width 900px；背景筆記本橫線�
 
 過程紀錄不留本檔——查 git log 或 Obsidian `03_Projects/AI-Workshop/`。
 
-## 工具實測事實（改頁前引用，勿憑印象改數字；完整數據見 Obsidian）
+## 工具實測事實
 
-- **Google Flow**（官方額度頁 2026-12 查證）：免費層每日 50 credits 不累計；Veo 3.1 僅剩 Lite（10 credits，4／6／8 秒；Fast／Quality 與 Omni Flash 1.1 於 2026-12-05 退役）；Omni Flash 1.2 按秒計費（360p 1、720p 3 credits／秒），免費帳號可用、上限 10 秒，訂閱者 15 秒。免費帳號的 Omni 1.2 流程與下載規格尚未重新實測（7 月實測為 270p GIF/720p）；口白引號會同義改寫，需逐字校對
-- **Gemini Notebook**（官方說明頁 2026-12 查證）：2026-09 起改用量制（每 5 小時刷新＋每週上限），頁面勿再寫每日提問／語音摘要次數；雲端電腦對 Pro 的開放狀態與輸出檔案類型官方未列明，勿寫死；表格輸出露 `<br><br>`，提問加「儲存格不要用 HTML 標記」可解
-- **Antigravity**（官方文件 2026-12 查證）：權限預設組合 Request Review／Default／Auto／Turbo；無官方「完整網頁版」，「Gemini App 在沙盒中執行」亦無官方依據，頁面勿寫
-- **Kling**：每日贈靈感值約 66 點（政策常變，頁內標「以 App 顯示為準」）；免費層可用模型官方查不到依據（2026-12），頁面只寫「以 App 內模型選單為準」，勿寫版號分層
-- **ComfyUI**：Comfy Cloud 免費層已收；RunningHub 每日贈 100 credits 為入口
-- **Gemini Skills**（官方說明頁 2026-11 查證）：免費、須滿 18 歲、網頁／手機／Mac；可上傳 `SKILL.md`；對話輸入 `/`（新版 `@`）叫出；Gems 將轉為 Skills（日期未公布）。Canvas「匯出 HTML」無官方證據，頁面勿寫
+改 Flow／Gemini Notebook／Antigravity／Kling／ComfyUI／Gemini Skills 的額度、模型、方案前，**先讀 `.agents/tool-facts.md`**（官方查證結果與「勿寫」清單），勿憑印象改數字；查證後有新結論回寫該檔。
+
 ## 注意事項
 
 - **署名**：衛生福利部台中醫院 感染科 曾婷玉醫師（不放 IG/GitHub/個人網站）。改署名時螢幕 footer 與列印版權行（style.css `@media print`）兩處同步
