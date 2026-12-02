@@ -19,6 +19,7 @@
 - **voice-notes.html**：限 Chrome/Edge、辨識走雲端非離線，頁內已標示勿口述病人資料
 - **handout-20260723.html**：**學員限定隱藏頁**，不進 index/sitemap/header、head 有 noindex，靠課堂 QR code 進入——審計勿當 orphan page「補登」。Prompt 正本在 Obsidian `03_Projects/AI-Workshop/第一堂課 課堂講義.md`，改講義先改正本
 - **about.html**：僅 footer 連入
+- **ai-fundamentals.html**：主流工具比較表與其下說明段**不寫模型版號**（2026-12 站主決定），只寫各家定位，勿補版號
 - **index.html**：`.workshop-grid` 兩欄排列，header 錨點不含 `#tools`（小工具累積到 4-5 個再考慮升格）
 
 ## 設計規範
@@ -63,7 +64,7 @@ Base 18px / line-height 1.9；container max-width 900px；背景筆記本橫線�
 4. 更新 TOC；nav-links 串進閱讀鏈（同時改前一頁「下一課」連結）
 5. nav-links 前加 `.box-success`「🎯 現在就做」任務框（5-15 分鐘）；教學頁另在 `<main>` 開頭加 `.box-tip.page-summary`「📌 本頁重點」（教什麼/適合誰/注意；工具頁不放）
 6. 確認 `</head>` 前有 GA4 snippet（G-L05KFZJS9L）
-7. index.html 對應分區加課程卡片；sitemap.xml 補一條
+7. index.html 對應分區加課程卡片；sitemap.xml 補一條（設 noindex 的小工具頁不列入 sitemap）
 8. 方案/價格/額度內容加「📅 資訊更新於 YYYY 年 M 月」；查不到就寫保守描述，不編數字
 9. 有 `.prompt-block` 帶頁尾 `copyPrompt()` script（每頁重複定義不抽外部 JS）
 10. 有圖照「圖片擺放規範」：`.result-compare` + lightbox IIFE

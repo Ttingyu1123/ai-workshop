@@ -45,7 +45,7 @@ Fast-changing tool info lives in these sections. Before each workshop session, r
 - `ai-video.html` — 免費影片工具 and 付費高品質工具 tables (two update notes)
 - `ai-agent.html` — 三大工具介紹 plans table
 - `ai-writing.html` — 三大對話工具 free-tier notes
-- `ai-fundamentals.html` — 主流工具比較 table
+- `ai-fundamentals.html` — 主流工具比較 table (no model version numbers in the table or the paragraph below it; owner decision 2026-12)
 - `ai-safety.html` — 各家資料政策 table
 - `notebooklm.html` / `canva.html` / `capcut.html` / `ai-transcribe.html` — 免費額度與方案 sections
 - `course-prep.html` — account signup steps and free-tier claims

@@ -9,7 +9,7 @@ Run these checks before considering a content or page change done.
 - Header links are unchanged except the active section class.
 - Hero badge matches the page's section and reading order.
 - Bottom `nav-links` follow the reading chain.
-- New pages are added to `index.html` and `sitemap.xml`.
+- New pages are added to `index.html` and `sitemap.xml` (except tool pages that carry `noindex`).
 
 ## Prompt Checks
 

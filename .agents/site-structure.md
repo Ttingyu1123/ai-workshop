@@ -44,5 +44,5 @@ When inserting a new page, update the previous page's next link, the new page's 
 4. Update the TOC and bottom `nav-links`.
 5. Add a `.box-success` "現在就做" task before `nav-links`.
 6. Ensure the GA4 snippet `G-L05KFZJS9L` is present before `</head>`.
-7. Add the card to the correct `index.html` section and add the URL to `sitemap.xml`.
+7. Add the card to the correct `index.html` section and add the URL to `sitemap.xml` (tool pages that carry `noindex` stay out of the sitemap).
 8. If the page has prompts, include the local `copyPrompt()` script.
