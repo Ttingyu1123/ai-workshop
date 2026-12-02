@@ -318,23 +318,27 @@
     <!-- ─── Data Usage ─── -->
     <section id="data-usage">
       <h2>免費工具的資料使用</h2>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 7 月 — 各家政策會不定期調整，實際規則以官方公告和帳號內的設定畫面為準。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 各家政策會不定期調整，實際規則以官方公告和帳號內的設定畫面為準。</p>
 
       <p>三家常用的免費 AI 工具，預設狀態下都<strong>可能把你的對話內容用於模型訓練</strong>，但都提供關閉選項：</p>
 
       <div class="card-grid">
         <div class="card">
           <strong>ChatGPT</strong>
-          <p>免費版和付費個人版預設會用對話訓練模型。可在「設定 → 資料控制 → 改善模型（Improve the model for everyone）」關閉，關閉後套用到未來的新對話。</p>
+          <p>免費版和付費個人版預設會用對話訓練模型。可在「設定 → 資料控制 → 改善模型（Improve the model for everyone）」關閉，關閉後套用到未來的新對話。另有 Temporary Chat（臨時對話）：該次對話不會出現在歷史紀錄，也不用於訓練，但官方說明仍可能為安全目的保留最多 30 天。</p>
         </div>
         <div class="card">
           <strong>Claude</strong>
-          <p>消費版（含免費版）預設會用於訓練，可在「設定 → 隱私設定」關閉；官方也提供 Incognito（隱身）對話模式，該次對話一律不用於訓練。</p>
+          <p>消費版（含免費版）預設會用於訓練，可在「設定 → 隱私設定（Privacy Settings）」關閉「Model Improvement（模型改善）」選項；官方也提供 Incognito（隱身）對話模式，該次對話一律不用於訓練。</p>
         </div>
         <div class="card">
           <strong>Gemini</strong>
-          <p>只要「Gemini Apps 活動紀錄」是開啟狀態，對話就可能被用來改善服務與訓練模型；關閉活動紀錄可以退出，但代價是不會保留對話歷史。</p>
+          <p>官方以「History（歷史紀錄）」設定管理：你可以在此決定是否保存對話，以及是否允許 Google 以對話內容（含附件）訓練生成式 AI 模型。即使關閉 History，新對話仍會保留約 2 個月；部分對話會由人工審閱者（含服務供應商）審閱，被審閱的對話最長保留 3 年，且刪除對話後仍會保留。Temporary Chat（臨時對話）不用於訓練，但同樣會保留約 2 個月。</p>
         </div>
+      </div>
+
+      <div class="box-tip">
+        <strong>處理較敏感的內容時，改用臨時對話模式：</strong>ChatGPT 的 Temporary Chat、Gemini 的 Temporary Chat、Claude 的 Incognito 都不會用於訓練。但這<strong>不等於可以輸入病人資料</strong>——臨時對話仍可能短期保留，去識別化原則不變。
       </div>
 
       <div class="box-tip">

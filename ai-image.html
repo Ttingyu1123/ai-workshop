@@ -171,6 +171,7 @@
     <section id="image-tools">
       <h2>生圖工具介紹</h2>
       <p>AI 生圖指的是用文字描述，讓 AI 生成一張圖片。你不需要會畫畫、不需要會 Photoshop，只要會打字就能做出專業的圖。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 各工具的模型、方案與額度常有調整，以官方公告為準。</p>
       <p>目前最常用的生圖工具（各家免費條件不同，見各卡說明）：</p>
 
       <div class="tool-card">
@@ -191,10 +192,10 @@
           <span class="tool-name"><a href="https://gemini.google.com" target="_blank">Gemini / Nano Banana ↗</a></span>
         </div>
         <div class="pros-cons">
-          <div><strong class="pro">優點</strong><ul><li>Google 帳號即可用</li><li>免費版每日有生圖額度（Nano Banana 2）</li><li>Nano Banana Pro 中文字渲染極佳（需付費方案）</li><li>適合含文字的衛教海報</li></ul></div>
+          <div><strong class="pro">優點</strong><ul><li>Google 帳號即可用</li><li>免費版有每日生圖額度（依帳號而定）</li><li>Nano Banana Pro 中文字渲染極佳（需付費方案）</li><li>適合含文字的衛教海報</li></ul></div>
           <div><strong class="con">缺點</strong><ul><li>品質略低於 ChatGPT</li><li>人物多樣性限制多</li></ul></div>
         </div>
-        <div class="tool-tip">Gemini 對話預設使用 Nano Banana 2 生圖，說「生成一張圖…」即可；免費版每日有張數上限，下載解析度最高 1K。需要更高品質或中文字渲染時，Nano Banana Pro 須訂閱 Google AI 付費方案才能在 Gemini 中使用，也可到 <a href="https://labs.google/fx/tools/flow" target="_blank">Google Flow</a> 使用 Nano Banana Pro 生圖。</div>
+        <div class="tool-tip">Gemini 對話中說「生成一張圖…」即可生圖；免費帳號可用的生圖模型與每日張數依帳號而定，以介面顯示為準。Google 官方說明頁將 Nano Banana 2 列為預設模型，部分模型僅限 Google AI 方案使用；Google 開發者文件亦已列出新一代 Nano Banana 2.1，Gemini App 內是否提供以介面顯示為準。需要更高品質或中文字渲染時，Nano Banana Pro 須訂閱 Google AI 付費方案才能在 Gemini 中使用，也可到 <a href="https://labs.google/fx/tools/flow" target="_blank">Google Flow</a> 使用 Nano Banana Pro 生圖。</div>
       </div>
 
       <div class="tool-card">
@@ -251,7 +252,7 @@
     <!-- ─── Prompt Examples ─── -->
     <section id="prompt-examples">
       <h2>衛教圖 Prompt 範例</h2>
-      <p>以下每個 Prompt 都可以直接複製貼到 ChatGPT 中使用。點右上角按鈕一鍵複製。每個 Prompt 下方附上<strong>同一段 Prompt 分別丟給 ChatGPT 和 Gemini 的實際生成結果</strong>，讓你比較兩個工具的表現差異 — 點縮圖可放大檢視完整圖片。</p>
+      <p>以下每個 Prompt 都可以直接複製貼到 ChatGPT 中使用。點右上角按鈕一鍵複製。每個 Prompt 下方附上<strong>同一段 Prompt 分別貼給 ChatGPT 和 Gemini 的實際生成結果</strong>，讓你比較兩個工具的表現差異 — 點縮圖可放大檢視完整圖片。</p>
 
       <h3>基礎：單張衛教插圖</h3>
       <div class="prompt-block">
@@ -583,7 +584,7 @@
       </div>
 
       <div class="analogy">
-        想像 AI 寫中文字就像一個外國人練書法 — ChatGPT 生圖已經像是練了三年的外國人，大字寫得不錯，但長篇內文還是會出錯。所以大標題讓 AI 寫，小字自己加。
+        想像 AI 寫中文字就像一個外國人練書法 — ChatGPT 生圖已經像是練了三年的外國人，大字寫得不錯，但長篇內文還是會出錯。所以大標題讓 AI 寫，小字自己加。<strong>實用提醒：</strong>圖中一定要放小字時，請選較高的輸出解析度，或改用後製加字（例如 <a href="canva.html">Canva</a>），較不易出現錯字或模糊。
       </div>
     </section>
 
@@ -672,7 +673,7 @@
 
       <div class="result-compare">
         <figure>
-          <img src="images/ai-image/medical-image-ethics.webp" alt="手繪風教學海報「醫療圖像的倫理紅線」：紅燈區六項不能做 — 真實病人資料上雲端、偽造 X 光／MRI／CT／病理影像、生成特定病人肖像、假的前後對比、學術未標註 AI、誤導性醫療宣傳；綠燈區六項適合用途 — 概念性衛教插圖、社群媒體圖卡、簡報視覺輔助、海報宣傳品、教學教材、圖示與 icon。原則：畫概念，不要裝事實" loading="lazy">
+          <img src="images/ai-image/medical-image-ethics.webp" alt="手繪風教學海報「醫療圖像的倫理紅線」：紅燈區六項不能做 — 真實病人資料上傳雲端、偽造 X 光／MRI／CT／病理影像、生成特定病人肖像、假的前後對比、學術未標註 AI、誤導性醫療宣傳；綠燈區六項適合用途 — 概念性衛教插圖、社群媒體圖卡、簡報視覺輔助、海報宣傳品、教學教材、圖示與 icon。原則：畫概念，不要裝事實" loading="lazy">
           <figcaption>重點海報：醫療圖像使用的紅線與綠燈（點擊放大）</figcaption>
         </figure>
       </div>

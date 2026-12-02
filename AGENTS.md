@@ -32,5 +32,5 @@ Static HTML teaching site for medical staff learning practical AI creation: writ
 - Core lessons: Part 1 AI fundamentals, Part 2 writing, Part 3 safety.
 - Creation lessons: Part 4 image, Part 5 video, Part 6 Google Flow.
 - Advanced lesson: Part 7 AI Agent.
-- Extras: NotebookLM, transcription, CapCut, Canva, GitHub Pages, Prompt Builder.
+- Extras: Gemini Notebook (formerly NotebookLM; file is still `notebooklm.html`), transcription, CapCut, Canva, GitHub Pages, Prompt Builder.
 - Planned later: learner gallery / examples page. Patient education handouts should become a separate site, not this repo.

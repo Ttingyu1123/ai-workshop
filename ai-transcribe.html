@@ -141,7 +141,7 @@
       </div>
 
       <div class="analogy">
-        傳統做法是護理師或住院醫師邊聽 attending 交班邊手寫、事後再謄成 discharge summary — 語音轉文字等於先把「聽寫」這一步自動化，你只需要專心校對和整理內容。但注意：這只是類比 — <strong>含病人資料的交班、病歷討論或臨床對話錄音，不適合丟進雲端轉錄工具</strong>，本課的應用場景是讀書會、課程錄音、公開演講這類不含病人資料的內容。
+        傳統做法是護理師或住院醫師邊聽 attending 交班邊手寫、事後再謄成 discharge summary — 語音轉文字等於先把「聽寫」這一步自動化，你只需要專心校對和整理內容。但注意：這只是類比 — <strong>含病人資料的交班、病歷討論或臨床對話錄音，不適合上傳到雲端轉錄工具</strong>，本課的應用場景是讀書會、課程錄音、公開演講這類不含病人資料的內容。
       </div>
     </section>
 
@@ -159,7 +159,7 @@
         </div>
         <div class="card">
           <strong><img class="doodle-ico" src="images/icons/sparkle.png" alt="">Google AI Studio（Gemini）</strong>
-          <p>把錄音檔上傳到 Google AI Studio，請 Gemini 轉成繁體中文逐字稿，效果不錯且免費，但單次處理的音檔長度有限制，較長的錄音需要分段上傳。2026 年 8 月 26 日 Google 另推出專門的 <strong>Gemini 3.5 Transcribe</strong> 模型（已正式推出）：自動辨識 85 種以上語言與中英夾雜、區分不同講者、標記時間碼、可加入專業術語表提高辨識率。它有兩種模式：預設的<strong>逐字模式（verbatim）</strong>保留「嗯」「那個」等填充詞與說錯重講的原貌；<strong>潤飾模式（smart）</strong>則會刪去填充詞、把說錯重講的句子整理成最後的版本，但不能同時標記逐字時間碼與區分講者；Gemini app 的語音功能已採用。在 AI Studio 的模型選單若已出現此選項，可優先試用。</p>
+          <p>把錄音檔上傳到 Google AI Studio，請 Gemini 轉成繁體中文逐字稿，效果不錯且免費，但單次處理的音檔長度有限制，較長的錄音需要分段上傳。2026 年 8 月 26 日 Google 另推出專門的 <strong>Gemini 3.5 Transcribe</strong> 模型（目前為公開預覽）：自動辨識 85 種以上語言與中英夾雜、可區分不同講者、標記逐字時間碼、可加入專業術語表提高辨識率。官方介紹的預設為「智慧轉錄」（smart transcription），會刪去「嗯」「啊」等填充詞、處理說錯重講並自動整理格式，因此輸出偏向整理後的版本；是否能關閉整理、取得完整逐字原貌，以官方文件為準。此外，區分講者與標記時間碼不能與專業術語表同時使用。在 AI Studio 的模型選單若已出現此選項，可優先試用。</p>
         </div>
         <div class="card">
           <strong><img class="doodle-ico" src="images/icons/doc2.png" alt="">Word／Teams 內建聽寫</strong>
@@ -172,7 +172,7 @@
       </div>
 
       <div class="box-tip">
-        <strong>「自動潤飾」不等於逐字：</strong>Gemini 3.5 Transcribe 的潤飾模式、以及許多 App 內建的語音整理功能，會主動刪填充詞、修正口誤，產出的是「講者想說的版本」，不是「講者實際說的版本」。整理會議紀錄時這是優點；但若用途是需要逐字引述（例如記錄某人的原始發言、口試或訪談分析），要確認使用的是逐字模式，或改用雅婷、Buzz 這類不主動改寫的工具。
+        <strong>「自動潤飾」不等於逐字：</strong>Gemini 3.5 Transcribe 的智慧轉錄、以及許多 App 內建的語音整理功能，會主動刪填充詞、修正口誤，產出的是「講者想說的版本」，不是「講者實際說的版本」。整理會議紀錄時這是優點；但若用途是需要逐字引述（例如記錄某人的原始發言、口試或訪談分析），要確認工具能否輸出未經整理的逐字內容，或改用雅婷、Buzz 這類不主動改寫的工具。
       </div>
 
       <div class="box-tip">
@@ -200,7 +200,7 @@
       </div>
 
       <div class="box-danger" style="margin-top: 1rem;">
-        <strong>提醒：</strong>「本機離線」解決的是資料外流問題，不代表可以拿病人資料隨意處理 — 含病人資訊的逐字稿仍屬敏感資料，儲存與後續使用仍須遵守院內規範；轉完若要丟給雲端 AI 整理（Step 3），上傳前一樣要先去識別化。
+        <strong>提醒：</strong>「本機離線」解決的是資料外流問題，不代表可以拿病人資料隨意處理 — 含病人資訊的逐字稿仍屬敏感資料，儲存與後續使用仍須遵守院內規範；轉完若要交給雲端 AI 整理（Step 3），上傳前一樣要先去識別化。
       </div>
     </section>
 
@@ -222,7 +222,7 @@
       </div>
 
       <div class="card" style="border-left: 4px solid var(--warning);">
-        <span class="step-badge">Step 3</span> <strong>丟給 AI 整理</strong>
+        <span class="step-badge">Step 3</span> <strong>交給 AI 整理</strong>
         <p style="margin-top: 0.5rem;">把逐字稿貼給 ChatGPT／Gemini／Claude，請它整理成會議紀錄或重點摘要（見下方 Prompt）。這一步的技巧可以參考 <a href="ai-writing.html">Part 2 — AI 文字應用</a>。</p>
       </div>
 
@@ -237,7 +237,7 @@
     <!-- ─── Prompts ─── -->
     <section id="prompts">
       <h2>整理逐字稿的 Prompt</h2>
-      <p>逐字稿本身通常很口語、有贅字、東拉西扯，直接丟給 AI 加上明確指示，就能整理成可用的文件。</p>
+      <p>逐字稿本身通常很口語、有贅字、東拉西扯，直接交給 AI 並加上明確指示，就能整理成可用的文件。</p>
 
       <div class="prompt-block">
         <div class="prompt-label">逐字稿 → 結構化會議紀錄</div>
