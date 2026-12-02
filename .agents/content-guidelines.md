@@ -50,6 +50,8 @@ Fast-changing tool info lives in these sections. Before each workshop session, r
 - `notebooklm.html` / `canva.html` / `capcut.html` / `ai-transcribe.html` — 免費額度與方案 sections
 - `course-prep.html` — account signup steps and free-tier claims
 
+Verified facts and the list of unsupported claims for Flow, Gemini Notebook, Antigravity, Kling, ComfyUI and Gemini Skills live in `.agents/tool-facts.md`. Read it before editing those sections and write new findings back to it.
+
 Search anchor: `grep -n "資訊更新於" *.html` lists every block that carries volatile claims.
 
 ## Suggested Improvements Backlog

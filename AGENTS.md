@@ -16,6 +16,7 @@ Static HTML teaching site for medical staff learning practical AI creation: writ
 - [Content Guidelines](.agents/content-guidelines.md)
 - [Components And Design](.agents/components-and-design.md)
 - [Verification Checklist](.agents/verification.md)
+- [Tool Facts](.agents/tool-facts.md) - verified quotas, models and plans, plus claims that must not be written; read before editing those numbers
 
 ## Critical Rules
 
