@@ -86,7 +86,9 @@ Base 18px / line-height 1.9；container max-width 900px；背景筆記本橫線�
 
 ## 工具實測事實（改頁前引用，勿憑印象改數字；完整數據見 Obsidian）
 
-- **Google Flow**：免費層每日 50 credits 不累計；Veo Lite 10 credits **不是 0**；影片固定 8 秒、下載僅 270p GIF/720p；口白引號會同義改寫，需逐字校對
+- **Google Flow**（官方額度頁 2026-12 查證）：免費層每日 50 credits 不累計；Veo 3.1 僅剩 Lite（10 credits，4／6／8 秒；Fast／Quality 與 Omni Flash 1.1 於 2026-12-05 退役）；Omni Flash 1.2 按秒計費（360p 1、720p 3 credits／秒），免費帳號可用、上限 10 秒，訂閱者 15 秒。免費帳號的 Omni 1.2 流程與下載規格尚未重新實測（7 月實測為 270p GIF/720p）；口白引號會同義改寫，需逐字校對
+- **Gemini Notebook**（官方說明頁 2026-12 查證）：2026-09 起改用量制（每 5 小時刷新＋每週上限），頁面勿再寫每日提問／語音摘要次數；雲端電腦對 Pro 的開放狀態與輸出檔案類型官方未列明，勿寫死
+- **Antigravity**（官方文件 2026-12 查證）：權限預設組合 Request Review／Default／Auto／Turbo；無官方「完整網頁版」，「Gemini App 在沙盒中執行」亦無官方依據，頁面勿寫
 - **Kling**：每日贈靈感值約 66 點（政策常變，頁內標「以 App 顯示為準」）；免費層限 2.6，3.0 需 Pro
 - **ComfyUI**：Comfy Cloud 免費層已收；RunningHub 每日贈 100 credits 為入口
 - **Gemini Skills**（官方說明頁 2026-11 查證）：免費、須滿 18 歲、網頁／手機／Mac；可上傳 `SKILL.md`；對話輸入 `/`（新版 `@`）叫出；Gems 將轉為 Skills（日期未公布）。Canvas「匯出 HTML」無官方證據，頁面勿寫
