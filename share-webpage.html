@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>把網頁分享給別人 — 從分享連結到自己的網址</title>
+  <meta name="description" content="AI 做出來的網頁，為什麼別人打不開？從最簡單的 AI 內建分享連結、拖放上傳，到自己的網址，依需求選一種方法把網頁交到別人手上。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="把網頁分享給別人 — 從分享連結到自己的網址">
+  <meta property="og:description" content="AI 做出來的網頁，為什麼別人打不開？從最簡單的 AI 內建分享連結、拖放上傳，到自己的網址，依需求選一種方法把網頁交到別人手上。">
+  <meta property="og:url" content="https://workshop.tingyudeco.com/share-webpage.html">
+  <meta property="og:image" content="https://workshop.tingyudeco.com/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://workshop.tingyudeco.com/share-webpage.html">
+  <meta name="author" content="曾婷玉醫師（衛生福利部台中醫院 感染科）">
+  <meta name="copyright" content="© 2026 衛生福利部台中醫院 感染科 曾婷玉醫師">
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "把網頁分享給別人 — 從分享連結到自己的網址",
+    "description": "AI 做出來的網頁，為什麼別人打不開？從最簡單的 AI 內建分享連結、拖放上傳，到自己的網址，依需求選一種方法把網頁交到別人手上。",
+    "url": "https://workshop.tingyudeco.com/share-webpage.html",
+    "inLanguage": "zh-TW",
+    "learningResourceType": "教學頁面",
+    "educationalLevel": "入門",
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "醫療人員"
+    },
+    "isAccessibleForFree": true,
+    "author": {
+      "@type": "Person",
+      "name": "曾婷玉",
+      "honorificSuffix": "醫師",
+      "jobTitle": "感染科醫師",
+      "affiliation": {
+        "@type": "Hospital",
+        "name": "衛生福利部台中醫院"
+      },
+      "url": "https://workshop.tingyudeco.com/about.html"
+    },
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "AI Workshop — 醫療人員的 AI 工作坊",
+      "url": "https://workshop.tingyudeco.com/"
+    }
+  }
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L05KFZJS9L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L05KFZJS9L');
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo"><span class="logo-icon">✏️</span> AI Workshop</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="開啟選單">☰</label>
+      <nav class="site-nav">
+        <a href="index.html">首頁</a>
+        <a href="index.html#core">基礎必修</a>
+        <a href="index.html#create">創作應用</a>
+        <a href="index.html#advanced">進階實戰</a>
+        <a href="index.html#extras" class="active">番外工具</a>
+      </nav>
+    </div>
+  </header>
+
+    <div class="hero">
+    <div class="hero-badge">番外・網頁分享</div>
+    <h1>把網頁分享給別人</h1>
+    <p>網頁做好了，怎麼讓同事和病人也看得到</p>
+    <div class="squiggle"></div>
+  </div>
+
+  <main class="container">
+
+    <!-- ─── 本頁重點 ─── -->
+    <div class="box-tip page-summary">
+      <strong><img class="doodle-ico" src="images/icons/notepad.png" alt="">本頁重點</strong>
+      <ul style="margin: 0.5rem 0 0;">
+        <li><strong>這頁教什麼：</strong>為什麼存在自己電腦裡的網頁別人打不開，以及三種由易到難的分享方法：AI 內建分享連結、拖放上傳、GitHub Pages；另說明「網址」與「網域」的差別。</li>
+        <li><strong>適合誰：</strong>已經能請 AI 做出網頁，但不知道如何交到別人手上的讀者。不需要任何程式基礎。</li>
+        <li><strong>注意：</strong>公開連結代表任何拿到連結的人都看得到，網頁中不可出現病人資料或院內文件。</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="目錄">
+      <ol>
+        <li><a href="#why">為什麼別人打不開你的網頁</a></li>
+        <li><a href="#overview">三種方法一次看</a></li>
+        <li><a href="#ai-share">方法一：AI 內建的分享連結</a></li>
+        <li><a href="#drop">方法二：拖放上傳</a></li>
+        <li><a href="#github">方法三：GitHub Pages</a></li>
+        <li><a href="#domain">網址與網域</a></li>
+        <li><a href="#safety">分享前的檢查</a></li>
+      </ol>
+    </nav>
+
+    <!-- ─── Why ─── -->
+    <section id="why">
+      <h2>為什麼別人打不開你的網頁</h2>
+      <p>請 AI 做出一個網頁後，你在自己的電腦上點兩下就能開啟。但把瀏覽器上方那串文字複製給同事，對方卻打不開。原因是：這個網頁目前<strong>只存在你的電腦裡</strong>，那串文字是你電腦裡的檔案位置，不是網路上的網址。</p>
+
+      <div class="analogy">
+        做好的網頁就像一張印好的<strong>衛教單張</strong>。放在自己的抽屜裡，只有你看得到；要讓病人看到，得把它貼到<strong>醫院大廳的公告欄</strong>，並告訴大家公告欄在哪裡。在網路上，這塊全天候開放的公告欄叫做「<strong>主機</strong>」，公告欄的位置就是「<strong>網址</strong>」。
+      </div>
+
+      <p>所以「讓別人看到網頁」其實只需要三樣東西：</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <strong><img class="doodle-ico" src="images/icons/doc.png" alt="">網頁內容</strong>
+          <p>AI 幫你做好的網頁，通常是一個 HTML 檔案。這一步你已經完成了。</p>
+        </div>
+        <div class="card">
+          <strong><img class="doodle-ico" src="images/icons/cloud.png" alt="">主機</strong>
+          <p>一台 24 小時開機、連著網路的電腦，替你保管網頁，隨時提供給來訪的人。本頁介紹的方法都有免費的主機可用。</p>
+        </div>
+        <div class="card">
+          <strong><img class="doodle-ico" src="images/icons/link.png" alt="">網址</strong>
+          <p>主機上那份網頁的位置。把網頁放上主機後，平台會給你一個網址，把它傳給別人即可。</p>
+        </div>
+      </div>
+
+      <div class="box-tip">
+        <strong>直接把 HTML 檔傳給同事可以嗎？</strong>可以，但對方收到的是一個檔案而不是網頁：手機上不一定能正確開啟，而且你每修改一次，就要重新傳一次。給一個網址，對方任何時候點開都是最新版本。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Overview ─── -->
+    <section id="overview">
+      <h2>三種方法一次看</h2>
+      <p>三種方法由易到難。<strong>先從方法一開始</strong>，有需要時再往下一種移動，不必一開始就學最完整的做法。</p>
+
+      <table>
+        <thead>
+          <tr><th>方法</th><th>難度</th><th>適合的情境</th><th>限制</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>一、AI 內建分享連結</strong></td>
+            <td>按一個按鈕</td>
+            <td>課堂展示、傳給同事試用、短期分享</td>
+            <td>連結依附在你的 AI 帳號上，網址無法自訂</td>
+          </tr>
+          <tr>
+            <td><strong>二、拖放上傳</strong></td>
+            <td>註冊帳號＋拖曳資料夾</td>
+            <td>手上已有 HTML 檔，想要一個獨立的網址</td>
+            <td>更新內容需重新上傳</td>
+          </tr>
+          <tr>
+            <td><strong>三、GitHub Pages</strong></td>
+            <td>需認識幾個新名詞</td>
+            <td>長期經營、多個頁面、需要保留修改紀錄</td>
+            <td>學習時間較長</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── AI share ─── -->
+    <section id="ai-share">
+      <h2>方法一：AI 內建的分享連結</h2>
+      <p>在 AI 對話中做出來的網頁，多數工具都能直接產生一個分享連結 — 主機和網址由 AI 平台一併提供，你只需要按下分享。這是最快的方法，建議第一次先從這裡開始。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 按鈕名稱與方案限制以各家官方說明為準。</p>
+
+      <div class="card" style="border-left: 4px solid var(--primary);">
+        <strong>Claude — Artifacts</strong>
+        <p style="margin-top: 0.5rem;">免費帳號可用。開啟做好的 Artifact，點「Share」，在「Who has access」選擇「Anyone with the link」，再複製連結。對話中產生的舊版 Artifact 按鈕名稱是「Publish」，按下後同樣會得到一個公開連結。</p>
+        <p>對方不需要 Claude 帳號就能開啟。要收回時，把「Who has access」改回「Only you」；舊版則是按「Unpublish」— 請注意舊版取消發布後，<strong>同一個 Artifact 無法再次發布</strong>。（依 <a href="https://support.claude.com/en/articles/9547008-publishing-and-sharing-artifacts" target="_blank" rel="noopener">Claude 官方說明</a>）</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--success);">
+        <strong>Gemini — Canvas</strong>
+        <p style="margin-top: 0.5rem;">在 Canvas 面板右上角點「Share &amp; export」→「Share」，再點「Copy link」，會得到一個 <code>g.co/gemini/share</code> 開頭的連結。</p>
+        <p>兩點限制：分享連結只能在 <code>gemini.google.com</code> 開啟，<strong>Gemini 手機 App 打不開</strong>，請提醒對方使用瀏覽器；另外，對方是否需要登入 Google 帳號，官方說明沒有載明，分享前請先用無痕視窗自行測試一次。（依 <a href="https://support.google.com/gemini/answer/16047321?hl=zh-Hant" target="_blank" rel="noopener">Gemini 官方說明</a>）</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--warning);">
+        <strong>ChatGPT — Sites</strong>
+        <p style="margin-top: 0.5rem;"><strong>需要付費方案</strong>（Plus、Pro、Business、Enterprise），免費版與 Go 方案無法使用。新建立的 Site 預設只有自己看得到，須在分享設定中改為「Public」，對方才能不登入直接開啟。（依 <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">OpenAI 官方說明</a>）</p>
+        <p>使用免費版 ChatGPT 的讀者，可請它提供完整的網頁程式碼，再用下方的方法二上傳。</p>
+      </div>
+
+      <div class="box-tip">
+        <strong>這種連結適合短期使用。</strong>連結依附在你的 AI 帳號與該平台的政策上：帳號停用、平台調整功能，連結都可能失效。課堂展示或請同事試用很合適；要印在衛教單張上、長期提供給病人的網址，請改用方法二或方法三。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Drop ─── -->
+    <section id="drop">
+      <h2>方法二：拖放上傳</h2>
+      <p>如果手上已經有 HTML 檔，可以把它交給專門保管網頁的「靜態網站主機」。這裡以 <strong>Netlify Drop</strong> 為例：把資料夾拖進瀏覽器，就會得到一個獨立的網址，不必認識 GitHub 的名詞。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 以 <a href="https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/" target="_blank" rel="noopener">Netlify 官方文件</a>與<a href="https://www.netlify.com/pricing/" target="_blank" rel="noopener">定價頁</a>為準。</p>
+
+      <h3>先準備好檔案</h3>
+      <p>請 AI 把整個網頁做成一個檔案，後續上傳最不容易出錯：</p>
+
+      <div class="prompt-block">
+        <div class="prompt-label">請 AI 輸出單一檔案的網頁 — Prompt 範例</div>
+        <div class="prompt-content">請把剛才的網頁整理成「單一個 HTML 檔案」：
+- 所有樣式（CSS）和程式（JavaScript）都直接寫在這個檔案裡，不要另外拆成其他檔案
+- 不要引用我電腦裡的圖片或檔案
+- 檔名請用 index.html
+- 請給我完整內容，不要省略任何部分<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
+      </div>
+
+      <div class="box-tip">
+        <strong>如果 AI 只給程式碼、沒有提供下載：</strong>把程式碼整段複製，貼進 Windows 的「記事本」，另存新檔時檔名填 <code>index.html</code>、存檔類型選「所有檔案」、編碼選「UTF-8」。檔名必須是小寫的 <code>index.html</code>，主機才會把它當成首頁。
+      </div>
+
+      <h3>上傳步驟</h3>
+
+      <div class="card" style="border-left: 4px solid var(--primary);">
+        <span class="step-badge">Step 1</span> <strong>建立資料夾</strong>
+        <p style="margin-top: 0.5rem;">在桌面新增一個資料夾（英文名稱，例如 <code>my-page</code>），把 <code>index.html</code> 放進去。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--success);">
+        <span class="step-badge">Step 2</span> <strong>拖進 Netlify Drop</strong>
+        <p style="margin-top: 0.5rem;">用瀏覽器開啟 <a href="https://app.netlify.com/drop" target="_blank" rel="noopener">app.netlify.com/drop</a>，把<strong>整個資料夾</strong>拖進頁面上的虛線框。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--warning);">
+        <span class="step-badge">Step 3</span> <strong>免費註冊並認領網站</strong>
+        <p style="margin-top: 0.5rem;">不登入也能先上傳，但依官方文件，此時的網址受<strong>臨時密碼保護</strong>，別人無法直接開啟。免費註冊帳號並認領這個網站後，才能公開分享。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--danger);">
+        <span class="step-badge">Step 4</span> <strong>取得網址</strong>
+        <p style="margin-top: 0.5rem;">完成後會得到一個以 <code>netlify.app</code> 結尾的網址。先用手機或無痕視窗開一次，確認不登入也看得到，再傳給別人。</p>
+      </div>
+
+      <div class="box-tip">
+        <strong>免費額度：</strong>Netlify 免費方案採點數制，官方定價頁列出 300 點額度，每次正式發布扣 15 點、流量每 GB 扣 20 點。一般的單頁衛教網頁用量很小，但<strong>每修改一次就重新發布一次</strong>會消耗點數，建議把內容確認好再上傳。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── GitHub ─── -->
+    <section id="github">
+      <h2>方法三：GitHub Pages</h2>
+      <p>當網頁變成需要<strong>長期維護</strong>的網站 — 頁面不只一個、會持續更新、想保留每一次的修改紀錄 — 就適合改用 GitHub Pages。它完全免費，本站就是架在上面。</p>
+      <p>代價是需要先認識 Repository、Commit 等幾個新名詞。理解了本頁「內容、主機、網址」三件事之後再學，會容易許多：GitHub 扮演的就是「主機」的角色，只是多了保管修改紀錄的功能。完整步驟見下一課 <a href="github-pages.html">用 GitHub Pages 架網站</a>。</p>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Domain ─── -->
+    <section id="domain">
+      <h2>網址與網域</h2>
+      <p>前面三種方法拿到的網址，都帶著平台的名字，例如 <code>你的名稱.netlify.app</code> 或 <code>帳號.github.io</code>。這是平台<strong>免費借給你使用</strong>的網址。</p>
+
+      <div class="analogy">
+        主機像是你承租的<strong>診間</strong>，網址則是<strong>門牌</strong>。免費網址好比「某某醫療大樓 3 樓之 2」— 門牌上帶著大樓的名字，搬離這棟大樓，門牌就跟著消失。「<strong>網域</strong>」是你自己登記的門牌名稱（例如 <code>tingyudeco.com</code>），不論診間搬到哪一棟大樓，門牌都能跟著你走。
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <strong><img class="doodle-ico" src="images/icons/door.png" alt="">免費網址</strong>
+          <p>平台提供，不需費用，立即可用。缺點是網址較長、帶有平台名稱，更換平台時網址會改變。</p>
+        </div>
+        <div class="card">
+          <strong><img class="doodle-ico" src="images/icons/globe.png" alt="">自訂網域</strong>
+          <p>向網域註冊商按年付費購買，再設定指向你的主機。網址簡短好記，更換平台也不必改網址。</p>
+        </div>
+      </div>
+
+      <p>本站就是一個例子：主機是免費的 GitHub Pages，原始網址為 <code>ttingyu1123.github.io/ai-workshop</code>，之後才綁上自訂網域 <code>workshop.tingyudeco.com</code>。</p>
+
+      <div class="box-tip">
+        <strong>初學階段不需要購買網域。</strong>免費網址的功能完全相同，搭配 <a href="qr-maker.html">QR Code 產生器</a>做成 QR Code，對方掃描即可開啟，網址長短並不影響使用。等網站確定要長期經營，再考慮自訂網域。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Safety ─── -->
+    <section id="safety">
+      <h2>分享前的檢查</h2>
+
+      <div class="box-danger">
+        <h4><img class="doodle-ico" src="images/icons/warning.png" alt="">公開連結，任何人都看得到</h4>
+        <p>本頁三種方法產生的都是公開連結：不需要密碼，拿到連結的人都能開啟，也可能被再次轉傳。網頁內容絕對<strong>不可以</strong>含有病人姓名、病歷號、床號、檢驗報告截圖等可識別身分的資訊，院內未公開的文件也不應放入。</p>
+      </div>
+
+      <div class="card">
+        <strong>送出連結前，逐項確認：</strong>
+        <ul>
+          <li>網頁中沒有病人資料、同仁個資或院內文件。</li>
+          <li>用<strong>無痕視窗</strong>或另一支手機開啟連結，確認不登入也看得到。</li>
+          <li>用手機開一次，確認版面沒有跑掉、文字大小適合閱讀。</li>
+          <li>醫療內容已由你本人逐字核對 — AI 生成的衛教文字可能有錯。</li>
+          <li>知道如何收回：記下這個連結是從哪個平台、哪個帳號發布的。</li>
+        </ul>
+      </div>
+
+      <div class="box-tip">
+        <strong>會讓使用者輸入資料的網頁要特別留意。</strong>以 Gemini Canvas 為例，官方說明指出分享的若是 App，任何拿到公開連結的人都能檢視並編輯該 App 的相關資料。請勿把會收集個人資料的表單或紀錄工具，用公開連結發送給病人。
+      </div>
+
+      <div class="card">
+        <strong>醫院的網路打不開這些連結怎麼辦？</strong>
+        <p>部分院內網路會限制外部網站。課堂或會議上要展示時，請事先在現場的網路環境測試一次；若無法開啟，可改用手機行動網路，或請資訊室協助確認。</p>
+      </div>
+    </section>
+
+    <!-- ─── Navigation ─── -->
+    <div class="box-success">
+      <strong><img class="doodle-ico" src="images/icons/target.png" alt="">現在就做（10 分鐘）：</strong>請 Claude 或 Gemini 做一個簡單的單頁網頁（例如「洗手五時機」提醒頁），用方法一產生分享連結，傳給一位同事，請對方用手機開啟並回報看到的畫面。
+    </div>
+
+    <div class="nav-links">
+      <a href="canva.html" class="nav-link">← 番外 — Canva 設計</a>
+      <a href="index.html" class="nav-link">回目錄</a>
+      <a href="github-pages.html" class="nav-link">番外 — GitHub Pages 架站 →</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">© 2026 衛生福利部台中醫院 感染科 曾婷玉醫師 — AI Workshop</div>
+      <div class="footer-license">教材授權 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a> — 非商業使用可分享與改作，須署名並以相同授權釋出 · <a href="about.html">關於本站與授權</a></div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/doctor_tingyu/" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> IG</a>
+        <a href="https://tingyudeco.com" target="_blank">作品集 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  function copyPrompt(btn) {
+    const content = btn.parentElement;
+    const text = content.textContent.replace('📋 複製', '').replace('✓ 已複製', '').trim();
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '✓ 已複製';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = '📋 複製';
+        btn.classList.remove('copied');
+      }, 2000);
+    });
+  }
+  </script>
+
+</body>
+</html>

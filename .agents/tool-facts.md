@@ -9,3 +9,4 @@
 - **Kling**：每日贈靈感值約 66 點（政策常變，頁內標「以 App 顯示為準」）；免費層可用模型官方查不到依據（2026-12），頁面只寫「以 App 內模型選單為準」，勿寫版號分層
 - **ComfyUI**：Comfy Cloud 免費層已收；RunningHub 每日贈 100 credits 為入口
 - **Gemini Skills**（官方說明頁 2026-11 查證）：免費、須滿 18 歲、網頁／手機／Mac；可上傳 `SKILL.md`；對話輸入 `/`（新版 `@`）叫出；Gems 將轉為 Skills（日期未公布）。Canvas「匯出 HTML」無官方證據，頁面勿寫
+- **網頁分享（share-webpage.html）**（各家官方說明頁 2026-12-11 查證）：ChatGPT Sites 限 Plus／Pro／Business／Enterprise，**Free／Go 不可用**，新 Site 預設私人；Claude 新版 artifact 用 Share →「Anyone with the link」（Free 可用），舊版才是 Publish，舊版 Unpublish 後不可再發布；Gemini Canvas 分享連結 `g.co/gemini/share`，只能在 gemini.google.com 開、手機 App 打不開，**觀看者是否需登入官方未載明，勿寫死**；Netlify Drop 未登入上傳的網址有臨時密碼保護，須註冊認領才能公開，**未登入保留時間官方未載明，勿寫**；Netlify 免費方案 300 credits（發布 15／次、流量 20／GB），週期官方定價頁未讀到，勿寫「每月」。tiiny.host 免費版限制僅第三方來源，頁面未收錄

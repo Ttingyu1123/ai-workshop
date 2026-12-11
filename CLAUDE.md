@@ -50,7 +50,7 @@
 
 - Header 是**分區錨點導航**：首頁 / 基礎必修(#core) / 創作應用(#create) / 進階實戰(#advanced) / 番外工具(#extras)，指向 index.html 四個 section；作品集連結只在 footer
 - 每頁標自己所屬分區 `.active`：Part 1-3→#core、Part 4-6→#create、Part 7→#advanced、番外頁→#extras
-- 閱讀鏈：Part 1→2→3→4→5→6→7→notebooklm→ai-transcribe→capcut→canva→github-pages→chrome-skills→comfyui→kling
+- 閱讀鏈：Part 1→2→3→4→5→6→7→notebooklm→ai-transcribe→capcut→canva→share-webpage→github-pages→chrome-skills→comfyui→kling
 - **新增課程不要動 header** — 只加 index 卡片和串閱讀鏈；Footer 含署名/授權句/IG/作品集，不放 GitHub
 
 ## 新增頁面 SOP
