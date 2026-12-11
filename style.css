@@ -772,7 +772,7 @@ td {
 
 /* 全站最後更新日期（唯一正本，內容更新時改這裡） */
 .footer-license::after {
-  content: "📅 網站最後更新：2026 年 12 月 2 日";
+  content: "📅 網站最後更新：2026 年 12 月 11 日";
   display: block;
   margin-top: 0.3rem;
 }
