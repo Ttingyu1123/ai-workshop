@@ -608,6 +608,8 @@ td {
   padding: 0.5rem;
   border-bottom: 1px dashed var(--paper-line);
 }
+/* 長串無空白內容（如 A/B/C 參數清單）在手機上撐破版面；首欄工具名不斷字 */
+td:not(:first-child) { overflow-wrap: anywhere; }
 
 /* ─── Ethics Grid ─── */
 
