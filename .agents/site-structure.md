@@ -9,6 +9,7 @@
 - `ai-image.html` - Part 4, AI image generation.
 - `ai-video.html` - Part 5, AI video production.
 - `google-flow.html` - Part 6, Google Flow.
+- `flow-tools.html` - Part 6 extension, Flow Tools 42-tool catalog & magazine gallery.
 - `ai-agent.html` - Part 7, AI Agent.
 - `notebooklm.html`, `ai-transcribe.html`, `capcut.html`, `canva.html`, `github-pages.html`, `prompt-builder.html` - extra tools.
 - `style.css` - shared doodle design system and print styles.

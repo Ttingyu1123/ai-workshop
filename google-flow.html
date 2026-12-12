@@ -139,7 +139,7 @@
         </div>
         <div class="card">
           <strong><img class="doodle-ico" src="images/icons/wrench.png" alt="">Flow Tools 工具庫</strong>
-          <p>42 款創意小工具 — 分鏡、海報、特效、轉檔一應俱全，詳見<a href="#flow-tools">下方總覽</a>。</p>
+          <p>42 款創意小工具 — 拆圖層、做貼紙、2.5D 海報、分鏡、轉檔一應俱全，完整圖文實測見 <a href="flow-tools.html">Part 6 延伸 — Flow Tools 圖鑑</a>。</p>
         </div>
       </div>
 
@@ -229,8 +229,8 @@
 用途：列印張貼於病房<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
       </div>
 
-      <div class="prompt-block">
-        <div class="prompt-label">Flow 生圖 — 衛教海報（進階版：內容精確受控，成果見下圖右）</div>
+      <details class="prompt-fold">
+        <summary>📋 Flow 生圖 — 衛教海報（進階版：內容精確受控，成果見下圖右）</summary>
         <div class="prompt-content">生成一張直式衛教海報（3:4，供 A3 列印，資訊排版精確）。
 
 主題：手術前注意事項
@@ -247,7 +247,7 @@
 4. 底部聯絡列：左側寫「護理站分機：」後面留一段空白底線（供手寫填入），右側放一個 QR code 佔位方塊，旁邊寫「掃碼看完整術前衛教」
 
 所有文字一律繁體中文（台灣用語），引號內的文字請逐字精確呈現，不要自行改寫、不要增加引號以外的任何文字。<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
-      </div>
+      </details>
 
       <div class="result-compare">
         <figure>
@@ -428,8 +428,8 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
       <p>在專案 prompt box 底部點 <strong>Agent Instructions → Add instruction</strong>，寫下的準則（也可附參考圖）會成為這個專案的「常駐指示」— Flow Agent 之後每次對話都自動遵守，不用每次重講風格、角色和禁忌。像是給代班同事的交班單：寫一次，之後每一班都照做。</p>
       <p>最直觀的用法：把它當成餵給 Agent 的<strong>「風格指南」</strong>— 標準色、畫面調性、角色細節寫一次，整個專案的產出就會照著走，大幅減少影片前後不一致（AI 仍可能偶爾出格，遇到就把那條規則寫得更具體）。行為規則的部分，建議用「一律遵守／先問我／絕對不做」三層結構來寫。下面是衛教專案的通用模板，＿＿＿處換成你的專案內容：</p>
 
-      <div class="prompt-block">
-        <div class="prompt-label">Agent Instructions — 衛教專案通用模板（貼上後把＿＿＿改成你的內容）</div>
+      <details class="prompt-fold">
+        <summary>📋 Agent Instructions — 衛教專案通用模板（貼上後把＿＿＿改成你的內容）</summary>
         <div class="prompt-content">【專案背景】
 這是醫療衛教專案，受眾是台灣的一般民眾（非醫療人員）。主題：＿＿＿（例：正確洗手）。
 
@@ -449,7 +449,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
 - 不編造醫療數據、藥名、劑量
 - 不生成可辨識的真實人物臉孔
 - 不使用誇大療效或恐嚇式的文案<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
-      </div>
+      </details>
 
       <div class="box-tip">
         <strong>當成活的交班單維護：</strong>專案從腦力激盪進到批次修改、再到成品輸出時，回來更新 Instructions（例如定稿後加上「風格已鎖定，不再提出風格變更建議」）。下批次指令時範圍要講死 —「所有片段」和「只有場景 3」是兩回事，講模糊了 Agent 會自己猜。
@@ -461,7 +461,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
     <!-- ─── Storyboard ─── -->
     <section id="storyboard">
       <h2>分鏡工具</h2>
-      <p>Flow 工具庫（<a href="#flow-tools">Flow Tools</a>）中的官方精選工具 <strong>Storyboard Studio</strong>，用三個頁籤把「一個故事想法」一路帶到完整分鏡（實測 2026-07）：</p>
+      <p>Flow 工具庫（<a href="flow-tools.html">Flow Tools</a>）中的官方精選工具 <strong>Storyboard Studio</strong>，用三個頁籤把「一個故事想法」一路帶到完整分鏡（實測 2026-07）：</p>
 
       <div class="card">
         <ol>
@@ -478,11 +478,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
     <!-- ─── Flow Tools ─── -->
     <section id="flow-tools">
       <h2>Flow Tools 創意工具庫（42 款）</h2>
-      <p>Flow 在 2026 年 5 月推出 <strong>Flow Tools</strong>：一個內建的創意工具庫，登入後在 Tools 頁籤就能看到，原有 Image、Video、Prompting、Experimental 四類共 34 款；2026 年 12 月隨 Nano Banana 3 再新增 8 款圖像工具，合計 42 款（新增的 8 款有部分需訂閱方案，見<a href="#nb3-tools">下方說明</a>）。每款都是「單一用途的小工具」——不用學完整套 Flow，挑一款點開就能用。你甚至可以用自然語言自建工具、分享給別人、或 remix 別人做好的工具（點一下把它複製成自己的版本來改），完全不用寫程式。注意：remix 需要訂閱方案 — 免費帳號按下去會顯示「Upgrade to remix」；直接<strong>使用</strong>這 34 款現成工具則免費帳號全部不受限（實測 2026-07）。</p>
-
-      <div class="box-tip">
-        <strong>為什麼初學者該從這裡開始：</strong>市面上 AI 工具多到讓人焦慮 — 生圖裝一個 App、修圖再裝一個、做海報又註冊一個網站。Flow Tools 把這 42 種用途收在<strong>同一個帳號</strong>裡，其中原有 34 款以免費額度即可使用。先在這裡把需求試過一輪，確定哪種創作是你常用的，再考慮要不要找專門工具。
-      </div>
+      <p>登入 Flow 後在左側 <strong>Tools</strong> 頁籤，內建 42 款「單一用途小工具」— 原有 Image／Video／Prompting／Experimental 四類 34 款（免費帳號可直接用），加上 2026 年 12 月隨 Nano Banana 3 新增的 8 款拆圖層、透明貼紙與空間設計工具。不用學完整套 Flow，挑一款點開就能用。</p>
 
       <div class="box-success">
         <h4><img class="doodle-ico" src="images/icons/star.png" alt="">42 款太多？醫療人員先試這 6 款就好</h4>
@@ -492,322 +488,18 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
           <li><strong>Image Editor</strong> — 修圖萬用刀：去背、局部重繪、擴圖、裁切都能在同一個工具完成</li>
           <li><strong>Mockup</strong> — 把衛教海報「放上」候診區牆面、T 恤、看板預覽效果</li>
           <li><strong>Storyboard Studio</strong> — 衛教影片分鏡一次生成，接 Part 5 的腳本直接用</li>
-          <li><strong>Video Resizer</strong> — 同一支影片一鍵轉直式/橫式/方形，發不同平台不用重剪</li>
+          <li><strong>Video Resizer</strong> — 同一支影片一鍵轉直式／橫式／方形，發不同平台不用重剪</li>
         </ul>
-        <p style="margin-bottom: 0;">下面的完整清單當<strong>查閱用目錄</strong>就好 — 較冷門的影片特效、提示詞與實驗工具預設收合，想到「有沒有工具能做 X」再點開翻。</p>
       </div>
 
-      <h3 id="nb3-tools"><img class="doodle-ico" src="images/icons/sparkle.png" alt="">Nano Banana 3 新增圖像工具（8 款，2026 年 12 月）</h3>
-      <p>2026 年 12 月 8 日，Google 隨新一代圖像模型 Nano Banana 3 在 Flow 一次新增 8 款圖像編輯工具，原有 34 款維持不變。這批工具的共同基礎是 Nano Banana 3 的兩項新能力：把一張圖<strong>拆成多個獨立圖層</strong>，以及輸出<strong>透明背景</strong>素材 — 圖層的觀念見下方<a href="#layers-101">「觀念充電：圖層是什麼」</a>。</p>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 各款括號內的英文為站內工具卡的官方說明；以下 8 款介面、匯出格式與實作成果均於 2026 年 12 月以<strong>訂閱帳號（電腦網頁版）逐款實測補正</strong>，免費帳號可用範圍仍以站內執行前提示為準。</p>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/nb3-tools-overview.webp" alt="Flow Tools 頁籤中 Nano Banana 3 新增的八款工具卡：SVG Editor、Image Extract、Parallax Poster、Blueprint Editor、Image Brush、Collage、Sticker Maker、Form Fill，各附一句英文說明與範例縮圖" loading="lazy">
-          <figcaption>Tools 頁籤新增的 8 款工具卡（2026 年 12 月站內畫面）</figcaption>
-        </figure>
-      </div>
-
-      <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>SVG Editor</strong></td><td>把圖片透過 R2SVG 拆成可編輯圖層（Transform images into SVG layers）：實測將站內插畫拆成 16 層（4 個可改字型／大小／顏色的 Live text 文字層＋11 個透明點陣物件層＋1 個鎖定背景層），每層可調縮放、旋轉、透明度與明暗對比，並整合 Edit／Inpaint／Outpaint／Cutout／Crop 與「Create from prompt」。適合把既有圖卡拆開微調文字與單一物件。注意：底層畫布為混合式 SVG（文字為真向量、圖案為內嵌透明 PNG），<strong>實測站內僅提供「Save to gallery」轉存 PNG 至 Flow 媒體庫，沒有獨立的 <code>.svg</code> 下載鈕</strong>，長句 OCR 亦偶有截字（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Image Extract</strong></td><td>把一張圖拆成多個透明圖層（Turn images into layers）：實測將女醫師衛教場景拆成 4 個透明前景層（洗手海報、女醫師、感染科招牌、盆栽）＋1 個 AI 補畫完整的走廊背景；提供 <strong>Explode 3D 分解視圖</strong>與 Depth 深度滑桿（0–100px）、單層 AI 編輯指令、替換圖片與 Upscale 放大；每層可單獨下載透明 PNG 或存回 Flow Grid，整體可匯出 1x–4x PNG／JPG（無整包 ZIP）。適合把既有衛教圖的人物與物件拆出來重新排版。注意：拆出的圖層與補畫的背景屬 AI 重繪，使用前須核對細節（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Parallax Poster</strong></td><td>把平面海報轉成有前後景深的 2.5D 場景（Turn 2D posters into 2.5D scenes）：實測把「手術前 4 件事」海報自動拆成 5 個前後景深層（底部警示帶＋QR、卡片 3–4、卡片 1–2、標題、背景），可在 Exploded 視角拖拉各層 Z 軸深度、調 Spacing／Orbit，並在 Motion 分頁幫每層設 In／Loop／Out 動態（如 Fade、Rise、Float、Parallax）與時間軸；<strong>支援匯出 MP4（H.264）／WebM 影片（最高 1440×1928、24/30/60fps、6/12/18 秒）與 PNG／JPG 靜態圖</strong>。適合把靜態衛教海報轉成候診區螢幕播放的動態版本（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Blueprint Editor</strong></td><td>以編輯平面圖的方式重新設計空間（Redesign a space by editing its floorplan）：實測上傳診間候診室照片後，工具自動推算空間尺寸與 24 個可編輯家具物件並轉成 2D／3D 平面圖，可搬動、旋轉、縮放、刪除或從 32 款物件庫新增家具，再用 6 種鏡頭視角（Photo／Opposite／Left・Right Corner／Eye-Level／3D Overview）重算改造後畫面，並用 Split 拉桿與原圖即時對照；成品以 <strong>Save／Save Blueprint</strong> 存回 Flow 媒體庫（無本機格式選單）。可用於模擬診間或候診區的擺設調整。注意：尺寸由 AI 依單張照片推估，不可作為施工或採購依據（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Image Brush</strong></td><td>把圖片中的物件變成筆刷（Turn objects into brushes）：可用 <strong>Cut（Smart Cut／Lasso／Box）</strong> 從現有圖擷取物件，或直接用 <strong>Generate</strong> 文字生成透明筆刷，並可同時勾選多支筆刷沿筆跡交錯鋪出；Presets 提供 Ribbon／Scatter／Pile／Stamp 四種排列、Edge finish（Clean／Torn／Sticker）與尺寸／間距／散落微調，Canvas 分頁支援多比例與 <strong>Transparent 透明背景</strong>；按 <strong>Save</strong> 直接存回 Flow 媒體庫。適合製作衛教海報邊框與裝飾花邊（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Collage</strong></td><td>把多張圖片的去背主體組合成拼貼（Combine image cutouts to make collages）：匯入照片後可用 <strong>Choose Cutout（AI Brush／Scissors＋物件名稱描述）</strong> 擷取透明元件，也能直接匯入透明 PNG，搭配內建紙膠帶（Washi／Masking Tape）與橡皮印章在色紙、洞洞板、方格／點陣紙或透明背景上拼貼；支援 <strong>Export PNG 直接下載本機</strong>、Save to Flow Gallery，右側 <strong>Animate</strong> 面板還能加 Wiggle／Staccato 停格動畫並匯出 <strong>MP4／GIF</strong>。適合製作活動海報與社群圖卡（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Sticker Maker</strong></td><td>設計透明背景貼紙（Design stickers on transparent backgrounds）：三步驟 — <strong>1. Create</strong>（支援文字 Prompt 或上傳照片，可選 Die-cut vinyl／Risograph／Woven patch／Polymer clay／Emblem 等風格）→ <strong>2. Finish</strong>（調 0.5–10 mm 白邊寬度、邊緣平滑與 8 種質感：Flat／Glossy／Matte／Puffy 3D／Holographic／Gold foil／Chrome foil／Glitter，含 3D 傾斜與光源調整）→ <strong>3. Animate</strong>（撕貼紙動畫）；實測繁體中文「勇敢打針！」零錯字。<strong>匯出支援四種形式</strong>：透明 PNG 單張、A4／US Letter 整張貼紙版（Sheet PNG）、剝離動畫影片（MP4／WebM）與透明動態 GIF。適合製作兒科獎勵貼紙與衛教小物。注意：燙金、雷射等效果僅為畫面模擬，實際印刷需另與廠商確認（實測補正 2026-12）</td></tr>
-          <tr><td><strong>Form Fill</strong></td><td>用文字或圖片填滿一個形狀或物件（Fill an object with text and images）：左側選形狀（Circle／Pill／Rectangle／Square／Triangle／Tomato，或自行上傳圖片自動拆層選形），選 <strong>Text</strong> 或 <strong>Image</strong> 填充，Text 模式可挑 11 款字型、單行／堆疊排版、字距、顏色與材質（Vinyl／Clay／Jelly／Chrome／Foam／Custom），生成後提供 Preview／Render／Split 對照，Canvas 可開 <strong>Transparent 透明背景</strong> 並以 <strong>Save Canvas</strong> 存回 Flow 媒體庫。<strong>繁中實測提醒</strong>：輸入繁體中文（如「勤洗手」）不會變豆腐框，但因字體須配合輪廓大幅拉伸再 3D 膨脹，筆畫繁複的字容易擠糊，目前以英文短字（如 <code>WASH HANDS</code>）效果最俐落（實測補正 2026-12）</td></tr>
-        </tbody>
-      </table>
-
-      <h4><img class="doodle-ico" src="images/icons/camera.png" alt="">Nano Banana 3 工具實測成果（2026 年 12 月，訂閱帳號實測，點圖可放大）</h4>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/nb3-svg-editor.webp" alt="SVG Editor 介面：AI Workshop 手繪筆記本插畫經 R2SVG 拆成 16 個圖層，上方圖層列表顯示 AI 與 AI Workshop 為可編輯 Live text 文字層、Stethoscope 等為圖片層，畫布上 AI Workshop 標題被選取並出現調整框，下方有 Edit、Inpaint、Outpaint、Cutout、Crop 工具列" loading="lazy">
-          <figcaption>SVG Editor — 插畫自動拆成 16 層（4 個可編輯 Live text＋11 個透明物件＋背景）</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/nb3-image-extract.webp" alt="Image Extract 3D 分解視圖（Explode，Depth 75px）：女醫師洗手衛教場景被拆成 5 個前後錯開的平面，依序為正確洗手七步驟海報、3D 女醫師、感染科招牌、盆栽，以及 AI 補畫完整的診間走廊背景，左側列出各層縮圖尺寸與單層下載按鈕" loading="lazy">
-          <figcaption>Image Extract — Explode 視角展開 5 個獨立透明圖層，背景遮擋處自動補畫完整</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/nb3-parallax-poster.webp" alt="Parallax Poster Exploded 2.5D 景深視角：手術前 4 件事直式衛教海報被拆成 5 個斜角錯開的浮動圖層（底部警示帶與 QR code、卡片 3–4、卡片 1–2、標題、淡藍外框背景），右側顯示 Layers 與 Motion 分頁、Depth 深度拖曳條（Spacing 160%、Orbit 15%）與下方 6 秒時間軸" loading="lazy">
-          <figcaption>Parallax Poster — 平面衛教海報自動拆出 5 層 2.5D 景深，可加動畫匯出 MP4／WebM</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/nb3-blueprint-editor.webp" alt="Blueprint Editor 介面：左側為診間候診室自動推算的 2D 建築線稿平面圖，右側 Redesigned room 面板列出移動、旋轉茶几 90 度、新增大型盆栽與移除一張椅子的變更清單，並提供六種鏡頭視角按鈕與 Before／After 滑桿即時對照改造前後的候診室" loading="lazy">
-          <figcaption>Blueprint Editor — 候診室照片推算 2D 平面圖，改完擺設即時重算並用 Before／After 對照</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/nb3-image-brush.webp" alt="Image Brush 介面：米色紙張畫布上以一筆圓弧筆跡鋪出交錯排列的粉藍橘膠囊與手繪聽診器神經網路花圈，右側 Brush 分頁顯示兩支已啟用的自訂醫療筆刷（1 號生成膠囊、2 號 Smart Cut 去背聽診器）與 Clean／Torn／Sticker 邊緣風格選項" loading="lazy">
-          <figcaption>Image Brush — 膠囊（文字生成）＋聽診器（Smart Cut 去背）兩支筆刷交錯拉出海報花圈</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/nb3-collage.webp" alt="Collage 介面：4:5 點陣手帳紙（Dot Grid）畫布上以 2×2 雜誌構圖排列四張同風格自然光去背靜物（聽診器、紅蘋果、檸檬水杯、迷迭香小盆栽），分別疊加郵戳、First Class、Fragile、愛心印章與芥末黃點點紙膠帶，左側顯示去背素材與內建紙膠帶及印章工具組" loading="lazy">
-          <figcaption>Collage — 同風格自然光靜物去背＋內建紙膠帶與印章拼出雜誌手帳感，可下載 PNG 或加停格動畫匯出 MP4／GIF</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/nb3-sticker-maker.webp" alt="Sticker Maker 介面：深色背景上顯示穿白袍戴聽診器比讚的可愛熊熊醫師亮面貼紙，下方繁體中文「勇敢打針！」字體清晰零錯字並帶 2mm 白色模切外框，右側 Finish 面板顯示邊框寬度、顏色、8 種印刷材質（已選 Glossy）與光源調整板" loading="lazy">
-          <figcaption>Sticker Maker — 兒科獎勵貼紙實測，繁中「勇敢打針！」零錯字，支援透明 PNG 與 A4 貼紙版匯出</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/nb3-form-fill.webp" alt="Form Fill 介面：中央畫布呈現填入膠囊（Pill）輪廓的紅色果凍材質 3D 立體造型字 WASH HANDS，左側面板選擇 Form（Pill）、Fill（Text）與 Material（Jelly），右側面板設定 Stacked 堆疊排版、Anton 字型、8px 字距、1:1 比例與透明背景開關" loading="lazy">
-          <figcaption>Form Fill — 英文短字填入膠囊輪廓生成 3D 果凍立體字（繁中筆畫多易擠糊，建議用英文短字）</figcaption>
-        </figure>
-      </div>
-
-      <div class="prompt-block">
-        <div class="prompt-label">Sticker Maker — 兒科獎勵貼紙（上圖實際使用的 prompt，Style 選 Die-cut vinyl、材質選 Glossy）</div>
-        <div class="prompt-content">Cute smiling bear doctor wearing a white lab coat and stethoscope giving a thumbs up, cheerful pastel kawaii illustration, with bold rounded Traditional Chinese text 「勇敢打針！」 below<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
-      </div>
-
-      <div class="box-tip">
-        <strong>使用條件（2026 年 12 月官方公告＋實測補充）：</strong>① 這 8 款與同時推出的新版圖片編輯器目前<strong>僅限電腦網頁版</strong>，手機 App 尚未提供。② 官方表示 AI Pro、Ultra 訂閱者可使用更多進階功能，但未逐項列出限制；公開報導指出 Image Extract 與 SVG Editor 需訂閱方案才能使用。本站此次 8 款實測皆為<strong>訂閱帳號</strong>操作，免費帳號的逐款可用性與額度仍請以工具執行前的提示為準。③ 匯出差異先看清楚：<strong>Image Extract、Parallax Poster、Collage、Sticker Maker</strong> 可直接下載本機檔案（PNG／MP4／GIF 等），而 <strong>SVG Editor、Blueprint Editor、Image Brush、Form Fill</strong> 實測是直接存回 Flow 專案媒體庫，再從媒體庫下載。④ 生成內容帶有 SynthID 浮水印與 C2PA 內容憑證。
-      </div>
-
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下四類 34 款的資訊更新於 2026 年 7 月 — 工具庫會持續增減，以站內實際顯示為準。介紹整理自官方文案與站內工具說明卡。</p>
-
-      <h3><img class="doodle-ico" src="images/icons/picture.png" alt="">Image 圖像類（8 款）</h3>
-      <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Simple Sketch</strong></td><td>塗鴉＋文字雙軌出圖：畫布有畫筆/方形/圓形/文字工具和調色盤，隨手畫個大概，下方再用一句話描述想要的圖，AI 結合兩者完稿；可匯入圖片接著畫，有 Fast/Pro 兩檔（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Scene Explorer</strong></td><td>輸入一個地點（如 taipei）一次生成 4 張該地場景照；側欄提供基本鏡位標籤（廣角/特寫/俯仰角/日夜）和 AI 推薦的「當地會看到的事物」（地標、小吃、街景，如 Taipei 101、珍奶、夜市），點標籤就往該主題探索，每張可單獨重生或下載（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Mockup</strong></td><td>上傳一張圖，一鍵合成到 12 種預設載體：筆電/手機/電視螢幕、T 恤/帽子/包包、別針/書封/海報/櫥窗/看板/壁畫，也能自訂情境（custom mockup）— 例如把衛教海報「放上」候診區牆面看效果；有 Fast/Pro 兩檔品質（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Image Editor</strong></td><td>圖層式圖片編輯器：可疊加圖片與文字圖層，內建五種編輯 — Refine（整體精修）、Inpaint（圈選局部重繪）、Outpaint（向外擴圖補景）、Cutout（一鍵去背）、Crop（裁切）（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Shot Explorer</strong></td><td>換個鏡頭重看同一場景：從選單挑一種運鏡（單選、一次一種）— 視角（俯瞰/側面/背面）、平移（左/右/上/下）、變焦（拉近/拉遠/極致細節特寫/surprise me 隨機驚喜）（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Mask Magic</strong></td><td>點一下就改圖中單一物件：SMART 模式點選物件自動描邊選取（也可切 BRUSH 手動刷遮罩），選取框上直接輸入指令（例：點珍奶輸入「草莓奶昔」）就地替換該物件，其餘畫面不動；中文指令可通，支援 Undo/Redo（實測補正 2026-07）</td></tr>
-          <tr><td><strong>Converge</strong></td><td>解決「草圖直接餵 AI 常被誤讀成雜訊」的問題：先把隨手草圖轉成乾淨、AI 讀得懂的向量線稿（保留原始設計意圖），再反覆挑變體、圈註記精修，收斂到滿意後才套風格渲染完稿 — 比拿草圖直接出圖更可控、更一致（作者說明補正 2026-07）</td></tr>
-          <tr><td><strong>Grid Architect</strong></td><td>網格素材工作台：一段 prompt 生成整面網格並自動拆成單張下載（可一鍵升到 1K），也能逐格下 prompt、或用精靈把一個想法自動拆成各格提示詞；支援風格預設與參考圖，哪一格不滿意就單獨重改那格，不用整面重來 — 適合多格衛教卡、對比圖（作者說明補正 2026-07）</td></tr>
-        </tbody>
-      </table>
-
-      <h4><img class="doodle-ico" src="images/icons/camera.png" alt="">Image 類實測成果（2026 年 7 月，點圖可放大）</h4>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/simple-sketch-canvas.webp" alt="Simple Sketch 畫布：紅色簡筆畫的女醫師與綠色盆栽塗鴉、感染科方框招牌，右側匯入洗手海報圖，下方輸入中文描述" loading="lazy">
-          <figcaption>Simple Sketch 畫布 — 塗鴉畫個大概＋下方一句話中文描述</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/simple-sketch-result.webp" alt="Simple Sketch 完稿：3D 卡通風女醫師穿白袍戴聽診器，站在正確洗手七步驟海報旁講解，含感染科招牌與盆栽" loading="lazy">
-          <figcaption>Simple Sketch 完稿 — 火柴人塗鴉變成 3D 講解場景</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/scene-explorer-taipei.webp" alt="Scene Explorer 介面：輸入 taipei 生成珍珠奶茶、霓虹巷弄、台北 101 雲海與街景 4 張照片，左側有鏡位標籤與在地事物推薦標籤" loading="lazy">
-          <figcaption>Scene Explorer — 輸入「taipei」一次生成 4 種在地子題</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/shot-explorer-grid.webp" alt="Shot Explorer 四格對比：湖邊棕色貓咪原圖，與俯瞰湖景、拉遠全景、貓咪背面三種運鏡結果" loading="lazy">
-          <figcaption>Shot Explorer — 左上原圖＋俯瞰／拉遠／背面三種運鏡</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/chatgpt-sketch-to-poster.webp" alt="左右對比：左為手繪的正確洗手七步驟草稿，右為 ChatGPT 重新設計的專業版海報，新增洗手時機、注意事項、常見錯誤、適用對象等資訊區塊" loading="lazy">
-          <figcaption>前置步驟（ChatGPT 生成，見 Part 4）— 手繪草稿重新設計成專業海報，下方 Mockup 用的就是這張</figcaption>
-        </figure>
-      </div>
-
-      <div class="prompt-block">
-        <div class="prompt-label">ChatGPT 手繪稿 → 專業衛教海報（通用模板：上傳你的手繪照片＋貼這段，不用改字）</div>
-        <div class="prompt-content">請將參考圖片中的手繪衛教海報，重新設計成一張更專業、清楚、美觀、完成度高的衛教海報。
-
-把原圖視為「主題、構圖與內容草稿參考」，保留原本的核心主題、主要元素、基本版面配置與重點概念，但不要保留原圖中粗糙、凌亂、比例不佳、資訊不清楚或排版隨意的部分。請將整體畫面升級為適合醫療衛教用途的專業海報。
-
-設計目標：
-- 將原本手繪風格整理成專業衛教海報
-- 保留親切、溫暖、易懂的視覺感受
-- 提升資訊清晰度、可讀性與整體美觀度
-- 適合醫院、診所、衛教單張、簡報插頁或社群衛教圖卡使用
-
-風格要求：
-- 專業醫療衛教海報風格
-- 乾淨整齊的資訊排版
-- 保留適度插畫感與親切感
-- 色彩柔和、明亮、可信賴
-- 視覺清楚、重點分明、層級明確
-- 兼具專業感與易親近感，不要太幼稚，也不要太冰冷
-
-畫面與排版要求：
-- 海報結構清楚，具有標題區、副標區、主視覺區、重點說明區、補充資訊區
-- 使用資訊卡片、分區框、圖示、重點標示、箭頭或步驟引導來整理內容
-- 重點內容要視覺化呈現，容易閱讀與理解
-- 可加入專業的衛教說明文字區塊，例如：主題簡介、重點步驟、注意事項、常見錯誤、適用對象、何時應就醫／尋求專業協助
-- 版面需有足夠留白，文字與圖像配置平衡，不擁擠
-
-內容呈現要求：
-- 依照原圖主題，加入更完整、更專業的衛教說明
-- 說明內容應條理分明、簡潔清楚、具醫療衛教感
-- 可以用條列式、編號式、分段式呈現
-- 強調實用性、正確性與易懂性
-- 視覺上讓插畫、圖示與說明內容自然整合
-
-整體質感提升：
-- 線條更清楚、插圖更整潔、圖示更一致、色彩更協調
-- 資訊層次更明確、排版更專業
-- 成品像正式的衛教海報，而不是單純手繪草圖
-
-請保留原作的核心概念與親切手感，但整體重新詮釋為一張專業、清楚、值得信賴的醫療衛教海報。
-
-不要變成：
-- 寫實照片
-- 3D 渲染
-- 過度花俏的商業廣告
-- 過於卡通幼稚的兒童插圖
-- 資訊混亂的手寫塗鴉圖
-- 過度擁擠或文字難以閱讀的版面<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/mockup-poster.webp" alt="Mockup 成果：正確洗手七步驟海報合成到白牆展示框中，含吊掛鋼絲與投射燈光" loading="lazy">
-          <figcaption>Mockup（poster）— 洗手海報上牆效果</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/mockup-billboard.webp" alt="Mockup 成果：同一張洗手海報合成到城市大樓外牆巨型看板，街道有雙層巴士與人群" loading="lazy">
-          <figcaption>Mockup（billboard）— 同一張圖換成街頭大看板</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/image-editor-before.webp" alt="Image Editor 原圖：AI Workshop 筆記本手繪風方形插畫，聽診器笑臉與 AI 神經網路" loading="lazy">
-          <figcaption>Image Editor 原圖 — 方形 1:1 插畫</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/image-editor-outpaint.webp" alt="Image Editor Outpaint 結果：同一張插畫向左右擴展成寬幅筆記本跨頁，多出機器人、大腦、火箭、血壓計等塗鴉元素" loading="lazy">
-          <figcaption>Image Editor Outpaint — 向外擴圖成寬幅，風格無縫延伸</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/mask-magic-steps.webp" alt="Mask Magic 三步驟直式對比：夜市手持黑糖珍奶原圖、畫布上珍奶被自動描邊選取並輸入草莓奶昔指令、替換成粉紅色草莓奶昔的成品" loading="lazy">
-          <figcaption>Mask Magic — 原圖 → 點選珍奶輸入「草莓奶昔」→ 就地替換，背景不動</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/converge-stages.webp" alt="Converge 三階段橫向對比：大理花青藍色手繪線稿、灰階向量線稿、桃紅色寫實渲染完稿" loading="lazy">
-          <figcaption>Converge — 草圖 → 向量線稿 → 風格渲染三階段</figcaption>
-        </figure>
-      </div>
-
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/grid-architect-dengue.webp" alt="Grid Architect 生成的登革熱巡倒清刷 2x2 四格圖：護理師巡視陽台花盆積水、倒掉花盆底盤積水、清理瓶罐與廢輪胎、刷洗水桶內壁" loading="lazy">
-          <figcaption>Grid Architect — 精靈模式一句話生成「巡倒清刷」四格，角色全程一致</figcaption>
-        </figure>
-        <figure>
-          <img src="images/google-flow/image-editor-canvas.webp" alt="Image Editor 畫布：登革熱四格圖上疊加巡、倒、清、刷四個文字圖層，左側圖層面板顯示 5 個圖層" loading="lazy">
-          <figcaption>工具串接 — 四格圖匯入 Image Editor 加上「巡倒清刷」文字圖層</figcaption>
-        </figure>
-      </div>
-
-      <div class="prompt-block">
-        <div class="prompt-label">Grid Architect 精靈模式 — 登革熱「巡倒清刷」四格（上圖實際使用的 prompt）</div>
-        <div class="prompt-content">A 2x2 educational grid teaching dengue fever mosquito prevention in Taiwan, the "Inspect, Empty, Clean, Scrub" method. Frame 1: a friendly nurse character inspecting the yard and balcony for water containers. Frame 2: the same nurse emptying stagnant water from a flowerpot saucer. Frame 3: the same nurse cleaning up discarded bottles, cans and old tires. Frame 4: the same nurse scrubbing the inside walls of a water bucket with a brush to remove mosquito eggs. Same character, same style in every frame.<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
-      </div>
-
-      <h3 id="layers-101"><img class="doodle-ico" src="images/icons/doc2.png" alt="">觀念充電：圖層是什麼</h3>
-      <p>上面 Image Editor 的例子已經用到「圖層」，而接下來 Video 類的 Type Overlays、Poster Designer、Video Sketch 更是整套建立在「圖層＋時間軸」上 — 先花一分鐘搞懂圖層，後面每一款工具的操作都會變直覺。</p>
-      <div class="analogy">像看片燈箱上疊 X 光片 — 每張片子各自獨立，疊在一起才是完整影像；想換其中一張，抽掉重放就好，其他片子完全不受影響。</div>
-      <p>圖層就是<strong>把畫面拆成多個獨立元素，再依上下順序疊合成完整作品</strong>：背景一層、主體一層、裝飾一層、文字一層，像一張張透明片疊在一起。三個核心規則：</p>
-      <ul>
-        <li><strong>上下順序</strong> — 上層會蓋住下層，越上面的圖層越容易被看見</li>
-        <li><strong>獨立編輯</strong> — 每一層都能單獨修改、移動、縮放、隱藏；想改標題，只要改文字層，底圖不用重生</li>
-        <li><strong>非破壞性修改</strong> — 用調整層與遮罩改效果，原始內容都還在，隨時可以反悔</li>
-      </ul>
-      <p>這個觀念在製圖與剪輯是共通的：剪輯軟體（CapCut、Video Sketch）裡的背景影片、字幕、Logo、音樂，本質上也是一層層疊起來的圖層 — 換字幕或音樂，不會影響其他內容。</p>
-      <div class="result-compare">
-        <figure>
-          <img src="images/google-flow/layers-101.webp" alt="圖層入門教學海報：以透明片疊合比喻圖層，展示背景、主體、裝飾、文字、效果、調整六層疊成完整畫面，下方列出製圖與剪輯中常見的圖層類型，以及上下順序、獨立編輯、非破壞性修改三個原則" loading="lazy">
-          <figcaption>圖層概念一頁看懂（自製教學海報，點圖放大）</figcaption>
-        </figure>
-      </div>
-
-      <details class="tool-accordion">
-        <summary><span><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片類（10 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Shader Effects</strong></td><td>幫影片套濾鏡特效：10 種預設濾鏡（LUT、Ghost、Split、Zoom、Mosaic 馬賽克、Oil 油畫、Halftone 網點、ASCII 字元畫、Dither 抖色、VHS 錄影帶），每款有專屬 Shader Tuning 參數可微調（如 VHS 的 Jitter 抖動/Color Smear 色彩拖影/Static Noise 雜訊/Damage Blend 損傷/Tracking Crease 跳格摺痕）；另有共通 Finishing 調色面板（Bloom/曝光/對比/飽和/陰影/亮部/色溫/色調/暈影）與 Colorize 開關。成品可 Export mp4（實測輸出 1280×720、H.264、30fps）或 Capture Frame 擷取單張停格（實測 2026-07）</td></tr>
-          <tr><td><strong>Type Overlays</strong></td><td>幫影片加動態文字疊層，右側面板分 Design／Animate 兩頁籤：Design 管字體排印（字型、字重、字級、行高、字距、對齊、顏色、Media Opacity、九宮格定位）；Animate 管動畫 — 5 種進出場轉場（None/Blur/Slide Up/Fade/Appear）＋ 4 種 Kinetic 動態（Stack/Wave/Wiggle/Shuffle），可選按字元/單字/整行套用、Linear/Smooth 平滑度與速度；底部時間軸可拖拉文字出現的時間區段，完成後 Render Video 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>PixelBento</strong></td><td>lo-fi／glitch 復古畫質特效台（數位藝術家 László Gaal 開發）：載入圖片或影片後，右側一排日式羅馬拼音命名的效果模組（DYUTON 雙色調、BLUMI 光暈、GURICHU 故障、RETORO 復古、ANAROGU 類比…共 13 款）可個別開關、轉四角旋鈕微調、自由疊加，頂部 MIX 滑桿控整體混合強度；進階玩法是 RECORD AUTOMATION — 邊播邊錄下你轉旋鈕的動作，變成隨時間變化的效果自動化；輸出可 Export 影片或 Capture Frame 擷取停格（實測 2026-07）</td></tr>
-          <tr><td><strong>Poster Designer</strong></td><td>圖層式動態海報編輯器：直式畫布上疊文字/圖片圖層（左下 LAYERS 面板管理，Canvas 為底層），每個圖層在底部 8 秒時間軸上是一條可拖拉的 clip，控制何時出現；選取圖層後右側 Design 頁籤調字型/字級/字距/行高/旋轉/對齊/顏色/不透明度/混合模式，Animate 頁籤給每層加效果 — 跟 Type Overlays 幾乎同一套文字動畫（None/Blur/Explode/Fade/Appear/Stack/Wave/Wiggle/Shuffle 九宮格，按字元/字/行套用），但多了起始時間/持續長度/速度/強度四支細調滑桿；CONTENT 框直接改文字。兩款的分工：Type Overlays 是在「現成影片」上疊字，這款是從零搭「多層圖文海報」再讓它動；成品輸出動態海報影片，或擷取任一格當靜態海報（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Sketch</strong></td><td>在影片上疊手繪塗鴉與文字：Import Media 載入影片後，Sketch 塗鴉層和 Text 文字層各自在底部時間軸是一條可拖拉的 clip，控制何時出現；筆刷有 14 色調色盤（可自訂色）、粗細、透明度與橡皮擦，畫好還能套手繪線條的動態效果，Render Video 輸出 — 衛教影片上手繪箭頭、圈重點的首選（實測 2026-07）</td></tr>
-          <tr><td><strong>Transition Machine</strong></td><td>給兩段影片生成無縫轉場：介面並排 Clip One／Clip Two（各顯示首尾幀），中間 Transition Description 文字框描述鏡頭如何從 A 銜接到 B（例如「dolly-in 推進穿過人物頭髮的暗部、再高速拉出到下一景」），轉場長度可選 4／6／8 秒、另有省額度的 LITE 模式，按 Generate Transitions 生成（實測 2026-07）</td></tr>
-          <tr><td><strong>Weirdcore</strong></td><td>故障美學特效台（Google Creative Lab 出品）：10 種效果各附一句定位 — Fry（contrast crunch 對比爆裂）、Cutter（time travel）、Smooth（dreamy blur）、Tape（lost memory）、Emboss（ultratextured）、Shake（motion roll）、Blocks（grid scatter 網格散射）、Drift（color waves）、Melt（pixel sort 像素排序）、Echo（temporal ghosting 殘影），用 Effect Stack 疊加多款或 Random 抽隨機配方，每款有專屬參數滑桿（如 Blocks 的 Intensity/Grid Size/Scale Chaos/Offset/Rotation），Render 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Resizer</strong></td><td>把影片轉成任意長寬比，全程三步：載入影片（Active Media 顯示解析度與秒數，可 Replace Source 換片）→ 選 Output Ratio（如 9:16）→ Alignment 選 FILL（裁滿畫面）或 FIT（完整保留、上下留黑邊），Export Video 輸出 — 橫式衛教影片轉直式短影音就靠這款（實測 2026-07）</td></tr>
-          <tr><td><strong>Stringout Creator</strong></td><td>多段片段串接粗剪：Import（挑 Flow 素材庫）或 Upload（上傳檔案）進底部時間軸排序，全域設定統一長寬比與 Fill/Fit 縮放；每段時長選 Full（完整播畢）或 Custom（統一秒數，拉到 0.4 秒就是快閃剪輯），可 Add Text 插字卡、Shuffle 一鍵隨機重排，Save Stringout 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Granulator</strong></td><td>把影片當「樂器」演奏的顆粒合成器，介面做成復古硬體取樣機（Video Granular Synthesizer）：把影片切成毫秒級顆粒重組播放，旋鈕控 Play Speed/Grain Speed/Size（如 230ms）/Jitter 抖動與 Reverse 倒放；附 AUDIO FX（Reverb/Room/Delay/Feedback）與 VISUAL FX（Echo/Smear＋CRT/Glitch 開關）；底部音訊波形條拖 IN/OUT 設循環區間，按 REC 錄下你的即興操作成輸出成品（實測 2026-07）</td></tr>
-        </tbody>
-        </table>
-      </details>
-
-      <details class="tool-accordion">
-        <summary><span><img class="doodle-ico" src="images/icons/pencil.png" alt="">Prompting 提示詞類（5 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Character X-Ray</strong></td><td>用「AI 藝術指導」把公式化角色磨立體：左欄輸入一句 Brief（實測中文「可愛的小女孩」也通）生成角色圖＋Wardrobe 穿搭與 Psychology 性格設定文字；按 Get feedback 後右欄從 Wardrobe／Style／Color／Lore 四面向點出角色太「樣板」的地方（如「原色配色像量販目錄，缺乏個性」「皮膚渲染太無菌，像收藏公仔」），每面向給 2 個具體修改建議可點選（也能自填、刷新重抽），挑滿 2 項後按 Write prompt 產出強化版角色 prompt（實測 2026-07）</td></tr>
-          <tr><td><strong>Style Writer</strong></td><td>把參考圖（情緒板）轉成可重複使用的風格描述：Upload images 或 Media Grid 選入圖片、勾選後按 Update style summary，AI 產出分段風格摘要 — Visual Style／Composition／Attitude／Colors／Lighting 各一段，關鍵詞粗體標示；摘要可直接編輯，最後 Copy text 或 Export as markdown 帶去別的工具當風格 prompt（實測 2026-07）</td></tr>
-          <tr><td><strong>Storyboard Studio</strong></td><td>三步驟頁籤 Script → Assets → Storyboard：先寫劇本、再建素材、最後視覺化成分鏡 — 用法見上方<a href="#storyboard">分鏡工具</a>一節（實測 2026-07）</td></tr>
-          <tr><td><strong>Prompt Tree</strong></td><td>把 Prompt 整理成一棵「細節樹」：先輸入主體，再往下掛細節、細節下再掛子細節，AI 把整棵樹翻譯成最佳化 prompt 出圖；生成後直接改樹上的節點，AI 會解讀你的改動、產生針對性的修改 prompt 去調整圖片 — 比整段重寫更精準的逐步編輯（官方入口說明補正 2026-07）</td></tr>
-          <tr><td><strong>Story Sketch</strong></td><td>極簡分鏡板：頂部 Instructions 欄輸入一次全片視覺風格（如 cinematic、warm lighting），下方 Add shot 逐格新增分鏡，整批分鏡共用同一套風格設定（實測 2026-07）</td></tr>
-        </tbody>
-        </table>
-      </details>
-
-      <details class="tool-accordion">
-        <summary><span><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Frame Deconstructor</strong></td><td>把影片和 GIF 逐格拆解，重組成 3D 雕塑般的視覺</td></tr>
-          <tr><td><strong>Blob Tracking</strong></td><td>在影片上疊加科幻風追蹤特效：節點、外框方塊、隨機 ID 編號（社群創作者 Arden Schager 開發）</td></tr>
-          <tr><td><strong>DepthWarp 4D</strong></td><td>用深度資訊把影片扭轉出新維度的視角效果</td></tr>
-          <tr><td><strong>Webcam Set</strong></td><td>用網路攝影機把自己「置入」影片場景中</td></tr>
-          <tr><td><strong>Datamosh</strong></td><td>為影片加上 datamosh 故障特效 — 色彩融化、殘影拖曳（Google Creative Lab 出品）</td></tr>
-          <tr><td><strong>3D Model Visualizer</strong></td><td>用 3D 模型引導圖像生成 — 先擺好角度和構圖，再讓 AI 上色成圖</td></tr>
-          <tr><td><strong>Scout360</strong></td><td>從一張圖片生成 360 度環景空間 — 一張診間照片變成可環顧的場景</td></tr>
-          <tr><td><strong>Ribbit</strong></td><td>讓影片跟著音樂節拍即時「演奏」播放，像 VJ 表演一樣</td></tr>
-          <tr><td><strong>Whisk</strong></td><td>用三張圖片當 Prompt：主體＋場景＋風格，合成一張全新圖像。原是 Google Labs 獨立產品，2026 年 2 月併入 Flow</td></tr>
-          <tr><td><strong>Pose Text</strong></td><td>加上會自動跟著影片中角色移動的文字標籤</td></tr>
-          <tr><td><strong>3D Face Swap</strong></td><td>把你的臉換到虛擬角色上。<strong style="color: var(--danger);"><img class="doodle-ico" src="images/icons/warning.png" alt="">只能換自己的臉</strong> — 不可替換真實病人、同事或名人臉部，不建議用於醫療、教學或公開內容</td></tr>
-        </tbody>
-        </table>
-      </details>
-
-      <h3><img class="doodle-ico" src="images/icons/scales.png" alt="">怎麼分流？Flow vs. Canva vs. CapCut</h3>
-      <p>工具變多反而容易選擇困難 — 記住這個分工，每款工具都只做它最擅長的事：</p>
-      <table>
-        <thead><tr><th style="white-space:nowrap;">你的需求</th><th>首選工具</th><th>原因</th></tr></thead>
-        <tbody>
-          <tr><td><strong>AI 拆圖層／2.5D 動態海報／改診間擺設／透明貼紙</strong></td><td><strong>Google Flow Tools</strong></td><td>底層靠 Nano Banana 3 做語意拆層、補背景與透明去背，傳統排版軟體辦不到</td></tr>
-          <tr><td><strong>精準排字、套醫院標準版型、大量改字列印</strong></td><td><a href="canva.html"><strong>Canva</strong></a></td><td>AI 生圖（如 Flow）偶爾會微調字句；正式衛教單張的字體、院徽與分機交給 Canva 鎖死最穩</td></tr>
-          <tr><td><strong>多段剪輯、精準中文字幕、對齊 TTS 旁白</strong></td><td><a href="capcut.html"><strong>CapCut</strong></a></td><td>Flow 負責生出每段 4–10 秒素材，最後串成完整衛教片＋自動語音字幕交給剪輯軟體最快</td></tr>
-        </tbody>
-      </table>
-
-      <div class="box-tip">
-        <strong>延伸閱讀：</strong>官方首頁 <a href="https://flow.google.com/" target="_blank" rel="noopener">flow.google.com</a>（原 <code>labs.google/fx/tools/flow</code>）；自建與管理工具的官方說明見 <a href="https://support.google.com/labs/answer/17104535" target="_blank" rel="noopener">Flow 說明中心</a>；Nano Banana 3 與 8 款新工具的官方公告見 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/" target="_blank" rel="noopener">Google 官方部落格</a>。完整 42 款清單需登入 Flow 後在 Tools 頁籤瀏覽。
-      </div>
+      <a href="flow-tools.html" class="workshop-card">
+        <span class="card-tag tag-experiment">Part 6 延伸・完整圖鑑</span>
+        <h3>前往 Flow Tools 創意工具圖鑑（42 款實測）→</h3>
+        <div class="subtitle">Nano Banana 3 新增 8 款雜誌版圖文實測＋原有 34 款查閱目錄＋圖層觀念</div>
+        <div class="desc">
+          包含 SVG Editor、Image Extract、Parallax Poster、Blueprint Editor、Image Brush、Collage、Sticker Maker、Form Fill 逐款實作截圖與匯出格式，以及 Flow vs. Canva／CapCut 工具分流表。
+        </div>
+      </a>
     </section>
 
     <hr class="section-divider">
@@ -847,7 +539,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
     <div class="box-success">
       <strong><img class="doodle-ico" src="images/icons/target.png" alt="">現在就做（5 分鐘，二選一）：</strong>
       <ul style="margin: 0.5rem 0 0;">
-        <li><strong>A 軌（0 點、全天候不卡尖峰）：</strong>登入 <a href="https://flow.google.com/" target="_blank" rel="noopener">Flow</a> → 進 <strong>Tools → Sticker Maker</strong>，貼上方的「勇敢打針！」prompt（改成你們科別的標語），30 秒產出你的第一張透明獎勵貼紙。</li>
+        <li><strong>A 軌（0 點、全天候不卡尖峰）：</strong>登入 <a href="https://flow.google.com/" target="_blank" rel="noopener">Flow</a> → 用 Nano Banana 3 生成一張衛教海報，或點進 <strong>Tools → Sticker Maker</strong>（參考 <a href="flow-tools.html#nb3-tools">Flow Tools 圖鑑</a>的「勇敢打針！」prompt），30 秒做出你的第一張透明獎勵貼紙。</li>
         <li><strong>B 軌（試影片生成）：</strong>用每日免費 50 credits（避開晚上 10 點–凌晨 1 點尖峰），選 <strong>Omni 1.2 Flash（360p 草稿）</strong> 或 <strong>Veo 3.1 Lite</strong>，把上一課寫的分鏡第一格變成一段 5 秒動畫。</li>
       </ul>
     </div>
@@ -855,7 +547,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
     <div class="nav-links">
       <a href="ai-video.html" class="nav-link">← Part 5 — AI 影片</a>
       <a href="index.html" class="nav-link">回目錄</a>
-      <a href="ai-agent.html" class="nav-link">Part 7 — AI Agent →</a>
+      <a href="flow-tools.html" class="nav-link primary">Part 6 延伸 — Flow Tools 圖鑑 →</a>
     </div>
 
   </main>
