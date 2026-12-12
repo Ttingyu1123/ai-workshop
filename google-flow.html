@@ -189,12 +189,12 @@
     <!-- ─── Image Gen ─── -->
     <section id="image-gen">
       <h2>圖像生成（Nano Banana）</h2>
-      <p>Flow 的圖像生成使用 Nano Banana 模型，跟獨立使用時相同，但整合在 Flow 的介面中更方便疊代。目前 Flow 的圖像模型有 <strong>Nano Banana Pro</strong>（預設）、<strong>Nano Banana 2.1</strong> 與 <strong>Nano Banana 2 Lite</strong>（主打極速出圖）；免費帳號每日可用 Pro 生成最多約 20 張，2.1 與 2 Lite 合計最多約 400 張（2026 年 10 月官方說明，以站內顯示為準）。下圖為 2026 年 7 月實測的選單畫面。</p>
+      <p>Flow 的圖像生成使用 Nano Banana 模型，跟獨立使用時相同，但整合在 Flow 的介面中更方便疊代。目前站內圖像模型選單提供 <strong>Nano Banana 3</strong>（預設，支援 1k／2k 原生解析度與低／中／高思考程度）、<strong>Nano Banana 2.1</strong>（支援低／中／高思考程度）與 <strong>Nano Banana 2 Lite</strong>（極速出圖），顯示比例擴充至 14 種（2026 年 12 月站內實測）；生圖面板顯示 0 點，但免費帳號仍有每日生圖次數上限（隨 Nano Banana 3 上線後各檔額度可能調整，請以官方說明與站內顯示為準）。下圖為 2026 年 12 月站內實測的選單畫面。</p>
 
       <div class="result-compare">
         <figure>
-          <img src="images/google-flow/flow-ui-image-options.webp" alt="Flow 生圖選項面板：Image 與 Video 分頁、五種長寬比（16:9、4:3、1:1、3:4、9:16）、一次生成張數 x1 到 x4、模型選單顯示 Nano Banana Pro，底部顯示 Generating will use 0 credits" loading="lazy">
-          <figcaption>生成前先看這個面板（prompt 框右下角）— 比例（海報選 3:4）、一次張數、模型；最下方會先告訴你這次花幾 credits — 生圖 0 credits（但免費帳號另有每日生圖次數上限）</figcaption>
+          <img src="images/google-flow/flow-ui-image-options.webp" alt="Flow 生圖選項面板（2026 年 12 月站內畫面）：模型選單列出 Nano Banana 2 Lite、Nano Banana 2.1 與預設的 Nano Banana 3，下方有 1k／2k 解析度、思考程度（低／中／高）、一次生成張數 x1 到 x4，底部顯示生成內容會使用 0 點" loading="lazy">
+          <figcaption>生成前先看這個面板（prompt 框右下角）— 可選模型（預設 Nano Banana 3）、1k／2k 解析度、思考程度、14 種顯示比例與一次張數；最下方顯示「生成內容會使用 0 點」（但免費帳號另有每日生圖次數上限）</figcaption>
         </figure>
       </div>
 
@@ -498,7 +498,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
 
       <h3 id="nb3-tools"><img class="doodle-ico" src="images/icons/sparkle.png" alt="">Nano Banana 3 新增圖像工具（8 款，2026 年 12 月）</h3>
       <p>2026 年 12 月 8 日，Google 隨新一代圖像模型 Nano Banana 3 在 Flow 一次新增 8 款圖像編輯工具，原有 34 款維持不變。這批工具的共同基礎是 Nano Banana 3 的兩項新能力：把一張圖<strong>拆成多個獨立圖層</strong>，以及輸出<strong>透明背景</strong>素材 — 圖層的觀念見下方<a href="#layers-101">「觀念充電：圖層是什麼」</a>。</p>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 各款括號內的英文為站內工具卡的官方說明；操作細節整理自官方公告與第三方對官方示範影片的報導，<strong>本站尚未逐款實測</strong>，介面與限制以站內實際顯示為準。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 各款括號內的英文為站內工具卡的官方說明；以下 8 款介面、匯出格式與實作成果均於 2026 年 12 月以<strong>訂閱帳號（電腦網頁版）逐款實測補正</strong>，免費帳號可用範圍仍以站內執行前提示為準。</p>
 
       <div class="result-compare">
         <figure>
@@ -510,19 +510,70 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
       <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
         <tbody>
-          <tr><td><strong>SVG Editor</strong></td><td>把圖片轉成分層的 SVG 向量檔（Transform images into SVG layers）：可在圖層面板調整各元素的位置與顏色，並新增圖片或文字圖層；匯出 SVG 後可帶到 Figma、Illustrator 等軟體繼續編輯。適合單位標誌、圖示這類需要印成各種尺寸的素材。注意：公開測試指出輸出為混合式 SVG — 文字與簡單形狀是真向量，照片質感的主體仍以點陣圖內嵌，檔案可能偏大</td></tr>
-          <tr><td><strong>Image Extract</strong></td><td>把一張圖拆成多個圖層（Turn images into layers）：示範中一張照片被拆成主體、物件與背景等數個透明背景圖層，背景被遮住的部分由 AI 補畫完整；提供分解視圖與深度滑桿檢視前後關係，各圖層可單獨下載、鎖定或隱藏。適合把既有衛教圖的人物、物件拆出來重新排版。注意：拆出的圖層與補畫的背景屬 AI 重繪，使用前須核對細節</td></tr>
-          <tr><td><strong>Parallax Poster</strong></td><td>把平面海報轉成有前後景深的 2.5D 場景（Turn 2D posters into 2.5D scenes）：工具自動將海報拆成標題、主體、背景等圖層並前後錯開，可調整層距與視角，並為每層設定進場、循環、退場動畫（如淡入、上升、彈出、旋轉）。適合把靜態衛教海報轉成候診區螢幕播放的動態版本</td></tr>
-          <tr><td><strong>Blueprint Editor</strong></td><td>以編輯平面圖的方式重新設計空間（Redesign a space by editing its floorplan）：上傳室內照片後，工具推算出可編輯的平面圖，可搬動、縮放、旋轉家具或新增、移除物件，再從多種視角重新算出改造後的畫面，並與原圖前後對照。可用於模擬診間或候診區的擺設調整。注意：尺寸由 AI 依單張照片推估，不可作為施工或採購依據</td></tr>
-          <tr><td><strong>Image Brush</strong></td><td>把圖片中的物件變成筆刷（Turn objects into brushes）：從圖片擷取物件（如花朵、緞帶、鈕扣）建立筆刷後，在畫布上拖曳即可沿筆跡鋪出該物件，並可同時選用多支筆刷交錯排列。適合製作海報邊框與裝飾花邊</td></tr>
-          <tr><td><strong>Collage</strong></td><td>把多張圖片的去背主體組合成拼貼（Combine image cutouts to make collages）：上傳照片後去背成素材，在畫布上自由排列，並可加入紙膠帶、印章等裝飾，調整前後順序、邊框、撕紙邊緣與透明度；畫布比例與背景色紙可自訂。適合製作活動海報與社群圖卡</td></tr>
-          <tr><td><strong>Sticker Maker</strong></td><td>設計透明背景貼紙（Design stickers on transparent backgrounds）：三個步驟 — 選風格（如模切貼紙、Risograph 印刷、刺繡布章、軟陶）→ 設定白邊寬度與材質效果（亮面、霧面、立體、雷射、燙金等）→ 匯出透明背景圖檔，或排成整張貼紙版。適合製作兒科獎勵貼紙與衛教活動小物。注意：燙金、雷射等效果僅為畫面模擬，實際印刷需另與廠商確認</td></tr>
-          <tr><td><strong>Form Fill</strong></td><td>用文字或圖片填滿一個形狀或物件（Fill an object with text and images）：先選形狀（圓形、方形等基本形，或番茄、蘋果等物件，也可自行上傳），輸入文字並設定字型、字重、字距與顏色，再選材質（如黏土、果凍、金屬、泡棉）後生成 — 文字會順著物件輪廓變形成立體造型字。適合製作活動主視覺標題</td></tr>
+          <tr><td><strong>SVG Editor</strong></td><td>把圖片透過 R2SVG 拆成可編輯圖層（Transform images into SVG layers）：實測將站內插畫拆成 16 層（4 個可改字型／大小／顏色的 Live text 文字層＋11 個透明點陣物件層＋1 個鎖定背景層），每層可調縮放、旋轉、透明度與明暗對比，並整合 Edit／Inpaint／Outpaint／Cutout／Crop 與「Create from prompt」。適合把既有圖卡拆開微調文字與單一物件。注意：底層畫布為混合式 SVG（文字為真向量、圖案為內嵌透明 PNG），<strong>實測站內僅提供「Save to gallery」轉存 PNG 至 Flow 媒體庫，沒有獨立的 <code>.svg</code> 下載鈕</strong>，長句 OCR 亦偶有截字（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Image Extract</strong></td><td>把一張圖拆成多個透明圖層（Turn images into layers）：實測將女醫師衛教場景拆成 4 個透明前景層（洗手海報、女醫師、感染科招牌、盆栽）＋1 個 AI 補畫完整的走廊背景；提供 <strong>Explode 3D 分解視圖</strong>與 Depth 深度滑桿（0–100px）、單層 AI 編輯指令、替換圖片與 Upscale 放大；每層可單獨下載透明 PNG 或存回 Flow Grid，整體可匯出 1x–4x PNG／JPG（無整包 ZIP）。適合把既有衛教圖的人物與物件拆出來重新排版。注意：拆出的圖層與補畫的背景屬 AI 重繪，使用前須核對細節（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Parallax Poster</strong></td><td>把平面海報轉成有前後景深的 2.5D 場景（Turn 2D posters into 2.5D scenes）：實測把「手術前 4 件事」海報自動拆成 5 個前後景深層（底部警示帶＋QR、卡片 3–4、卡片 1–2、標題、背景），可在 Exploded 視角拖拉各層 Z 軸深度、調 Spacing／Orbit，並在 Motion 分頁幫每層設 In／Loop／Out 動態（如 Fade、Rise、Float、Parallax）與時間軸；<strong>支援匯出 MP4（H.264）／WebM 影片（最高 1440×1928、24/30/60fps、6/12/18 秒）與 PNG／JPG 靜態圖</strong>。適合把靜態衛教海報轉成候診區螢幕播放的動態版本（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Blueprint Editor</strong></td><td>以編輯平面圖的方式重新設計空間（Redesign a space by editing its floorplan）：實測上傳診間候診室照片後，工具自動推算空間尺寸與 24 個可編輯家具物件並轉成 2D／3D 平面圖，可搬動、旋轉、縮放、刪除或從 32 款物件庫新增家具，再用 6 種鏡頭視角（Photo／Opposite／Left・Right Corner／Eye-Level／3D Overview）重算改造後畫面，並用 Split 拉桿與原圖即時對照；成品以 <strong>Save／Save Blueprint</strong> 存回 Flow 媒體庫（無本機格式選單）。可用於模擬診間或候診區的擺設調整。注意：尺寸由 AI 依單張照片推估，不可作為施工或採購依據（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Image Brush</strong></td><td>把圖片中的物件變成筆刷（Turn objects into brushes）：可用 <strong>Cut（Smart Cut／Lasso／Box）</strong> 從現有圖擷取物件，或直接用 <strong>Generate</strong> 文字生成透明筆刷，並可同時勾選多支筆刷沿筆跡交錯鋪出；Presets 提供 Ribbon／Scatter／Pile／Stamp 四種排列、Edge finish（Clean／Torn／Sticker）與尺寸／間距／散落微調，Canvas 分頁支援多比例與 <strong>Transparent 透明背景</strong>；按 <strong>Save</strong> 直接存回 Flow 媒體庫。適合製作衛教海報邊框與裝飾花邊（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Collage</strong></td><td>把多張圖片的去背主體組合成拼貼（Combine image cutouts to make collages）：匯入照片後可用 <strong>Choose Cutout（AI Brush／Scissors＋物件名稱描述）</strong> 擷取透明元件，也能直接匯入透明 PNG，搭配內建紙膠帶（Washi／Masking Tape）與橡皮印章在色紙、洞洞板、方格／點陣紙或透明背景上拼貼；支援 <strong>Export PNG 直接下載本機</strong>、Save to Flow Gallery，右側 <strong>Animate</strong> 面板還能加 Wiggle／Staccato 停格動畫並匯出 <strong>MP4／GIF</strong>。適合製作活動海報與社群圖卡（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Sticker Maker</strong></td><td>設計透明背景貼紙（Design stickers on transparent backgrounds）：三步驟 — <strong>1. Create</strong>（支援文字 Prompt 或上傳照片，可選 Die-cut vinyl／Risograph／Woven patch／Polymer clay／Emblem 等風格）→ <strong>2. Finish</strong>（調 0.5–10 mm 白邊寬度、邊緣平滑與 8 種質感：Flat／Glossy／Matte／Puffy 3D／Holographic／Gold foil／Chrome foil／Glitter，含 3D 傾斜與光源調整）→ <strong>3. Animate</strong>（撕貼紙動畫）；實測繁體中文「勇敢打針！」零錯字。<strong>匯出支援四種形式</strong>：透明 PNG 單張、A4／US Letter 整張貼紙版（Sheet PNG）、剝離動畫影片（MP4／WebM）與透明動態 GIF。適合製作兒科獎勵貼紙與衛教小物。注意：燙金、雷射等效果僅為畫面模擬，實際印刷需另與廠商確認（實測補正 2026-12）</td></tr>
+          <tr><td><strong>Form Fill</strong></td><td>用文字或圖片填滿一個形狀或物件（Fill an object with text and images）：左側選形狀（Circle／Pill／Rectangle／Square／Triangle／Tomato，或自行上傳圖片自動拆層選形），選 <strong>Text</strong> 或 <strong>Image</strong> 填充，Text 模式可挑 11 款字型、單行／堆疊排版、字距、顏色與材質（Vinyl／Clay／Jelly／Chrome／Foam／Custom），生成後提供 Preview／Render／Split 對照，Canvas 可開 <strong>Transparent 透明背景</strong> 並以 <strong>Save Canvas</strong> 存回 Flow 媒體庫。<strong>繁中實測提醒</strong>：輸入繁體中文（如「勤洗手」）不會變豆腐框，但因字體須配合輪廓大幅拉伸再 3D 膨脹，筆畫繁複的字容易擠糊，目前以英文短字（如 <code>WASH HANDS</code>）效果最俐落（實測補正 2026-12）</td></tr>
         </tbody>
       </table>
 
+      <h4><img class="doodle-ico" src="images/icons/camera.png" alt="">Nano Banana 3 工具實測成果（2026 年 12 月，訂閱帳號實測，點圖可放大）</h4>
+
+      <div class="result-compare">
+        <figure>
+          <img src="images/google-flow/nb3-svg-editor.webp" alt="SVG Editor 介面：AI Workshop 手繪筆記本插畫經 R2SVG 拆成 16 個圖層，上方圖層列表顯示 AI 與 AI Workshop 為可編輯 Live text 文字層、Stethoscope 等為圖片層，畫布上 AI Workshop 標題被選取並出現調整框，下方有 Edit、Inpaint、Outpaint、Cutout、Crop 工具列" loading="lazy">
+          <figcaption>SVG Editor — 插畫自動拆成 16 層（4 個可編輯 Live text＋11 個透明物件＋背景）</figcaption>
+        </figure>
+        <figure>
+          <img src="images/google-flow/nb3-image-extract.webp" alt="Image Extract 3D 分解視圖（Explode，Depth 75px）：女醫師洗手衛教場景被拆成 5 個前後錯開的平面，依序為正確洗手七步驟海報、3D 女醫師、感染科招牌、盆栽，以及 AI 補畫完整的診間走廊背景，左側列出各層縮圖尺寸與單層下載按鈕" loading="lazy">
+          <figcaption>Image Extract — Explode 視角展開 5 個獨立透明圖層，背景遮擋處自動補畫完整</figcaption>
+        </figure>
+      </div>
+
+      <div class="result-compare">
+        <figure>
+          <img src="images/google-flow/nb3-parallax-poster.webp" alt="Parallax Poster Exploded 2.5D 景深視角：手術前 4 件事直式衛教海報被拆成 5 個斜角錯開的浮動圖層（底部警示帶與 QR code、卡片 3–4、卡片 1–2、標題、淡藍外框背景），右側顯示 Layers 與 Motion 分頁、Depth 深度拖曳條（Spacing 160%、Orbit 15%）與下方 6 秒時間軸" loading="lazy">
+          <figcaption>Parallax Poster — 平面衛教海報自動拆出 5 層 2.5D 景深，可加動畫匯出 MP4／WebM</figcaption>
+        </figure>
+        <figure>
+          <img src="images/google-flow/nb3-blueprint-editor.webp" alt="Blueprint Editor 介面：左側為診間候診室自動推算的 2D 建築線稿平面圖，右側 Redesigned room 面板列出移動、旋轉茶几 90 度、新增大型盆栽與移除一張椅子的變更清單，並提供六種鏡頭視角按鈕與 Before／After 滑桿即時對照改造前後的候診室" loading="lazy">
+          <figcaption>Blueprint Editor — 候診室照片推算 2D 平面圖，改完擺設即時重算並用 Before／After 對照</figcaption>
+        </figure>
+      </div>
+
+      <div class="result-compare">
+        <figure>
+          <img src="images/google-flow/nb3-image-brush.webp" alt="Image Brush 介面：米色紙張畫布上以一筆圓弧筆跡鋪出交錯排列的粉藍橘膠囊與手繪聽診器神經網路花圈，右側 Brush 分頁顯示兩支已啟用的自訂醫療筆刷（1 號生成膠囊、2 號 Smart Cut 去背聽診器）與 Clean／Torn／Sticker 邊緣風格選項" loading="lazy">
+          <figcaption>Image Brush — 膠囊（文字生成）＋聽診器（Smart Cut 去背）兩支筆刷交錯拉出海報花圈</figcaption>
+        </figure>
+        <figure>
+          <img src="images/google-flow/nb3-collage.webp" alt="Collage 介面：鼠尾草綠紋理紙張畫布上疊合術前準備海報、去背女醫師、聽診器神經網路、AI Workshop 手寫字樣與芥末黃點點紙膠帶，左側依序列出 Your Photos（含 Cut Out 去背鈕）、Your Cutouts（4 個透明去背醫療素材）與內建紙膠帶及印章素材庫" loading="lazy">
+          <figcaption>Collage — 照片去背成透明素材＋內建紙膠帶拼貼，可下載 PNG 或加停格動畫匯出 MP4／GIF</figcaption>
+        </figure>
+      </div>
+
+      <div class="result-compare">
+        <figure>
+          <img src="images/google-flow/nb3-sticker-maker.webp" alt="Sticker Maker 介面：深色背景上顯示穿白袍戴聽診器比讚的可愛熊熊醫師亮面貼紙，下方繁體中文「勇敢打針！」字體清晰零錯字並帶 2mm 白色模切外框，右側 Finish 面板顯示邊框寬度、顏色、8 種印刷材質（已選 Glossy）與光源調整板" loading="lazy">
+          <figcaption>Sticker Maker — 兒科獎勵貼紙實測，繁中「勇敢打針！」零錯字，支援透明 PNG 與 A4 貼紙版匯出</figcaption>
+        </figure>
+        <figure>
+          <img src="images/google-flow/nb3-form-fill.webp" alt="Form Fill 介面：中央畫布呈現填入膠囊（Pill）輪廓的紅色果凍材質 3D 立體造型字 WASH HANDS，左側面板選擇 Form（Pill）、Fill（Text）與 Material（Jelly），右側面板設定 Stacked 堆疊排版、Anton 字型、8px 字距、1:1 比例與透明背景開關" loading="lazy">
+          <figcaption>Form Fill — 英文短字填入膠囊輪廓生成 3D 果凍立體字（繁中筆畫多易擠糊，建議用英文短字）</figcaption>
+        </figure>
+      </div>
+
+      <div class="prompt-block">
+        <div class="prompt-label">Sticker Maker — 兒科獎勵貼紙（上圖實際使用的 prompt，Style 選 Die-cut vinyl、材質選 Glossy）</div>
+        <div class="prompt-content">Cute smiling bear doctor wearing a white lab coat and stethoscope giving a thumbs up, cheerful pastel kawaii illustration, with bold rounded Traditional Chinese text 「勇敢打針！」 below<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
+      </div>
+
       <div class="box-tip">
-        <strong>使用條件（2026 年 12 月官方公告）：</strong>① 這 8 款與同時推出的新版圖片編輯器目前<strong>僅限電腦網頁版</strong>，手機 App 尚未提供。② 官方表示 AI Pro、Ultra 訂閱者可使用更多進階功能，但未逐項列出限制；公開報導指出 Image Extract 與 SVG Editor 需訂閱方案才能使用，其餘各款的額度以站內顯示為準 — 本站尚未以免費帳號逐款實測，請以工具執行前的提示為準。③ 生成內容帶有 SynthID 浮水印與 C2PA 內容憑證。
+        <strong>使用條件（2026 年 12 月官方公告＋實測補充）：</strong>① 這 8 款與同時推出的新版圖片編輯器目前<strong>僅限電腦網頁版</strong>，手機 App 尚未提供。② 官方表示 AI Pro、Ultra 訂閱者可使用更多進階功能，但未逐項列出限制；公開報導指出 Image Extract 與 SVG Editor 需訂閱方案才能使用。本站此次 8 款實測皆為<strong>訂閱帳號</strong>操作，免費帳號的逐款可用性與額度仍請以工具執行前的提示為準。③ 匯出差異先看清楚：<strong>Image Extract、Parallax Poster、Collage、Sticker Maker</strong> 可直接下載本機檔案（PNG／MP4／GIF 等），而 <strong>SVG Editor、Blueprint Editor、Image Brush、Form Fill</strong> 實測是直接存回 Flow 專案媒體庫，再從媒體庫下載。④ 生成內容帶有 SynthID 浮水印與 C2PA 內容憑證。
       </div>
 
       <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下四類 34 款的資訊更新於 2026 年 7 月 — 工具庫會持續增減，以站內實際顯示為準。介紹整理自官方文案與站內工具說明卡。</p>
