@@ -586,6 +586,101 @@ h1 .doodle-ico, h2 .doodle-ico, h3 .doodle-ico {
   font-size: 1.6rem;
   color: white;
   font-family: var(--font-hand);
+  cursor: pointer;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  background: rgba(17, 24, 39, 0.72);
+  color: white;
+  font-size: 1.6rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+
+.lightbox-nav:hover {
+  background: var(--primary);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.lightbox-prev { left: 16px; }
+.lightbox-next { right: 16px; }
+
+.lightbox-counter {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 640px) {
+  .lightbox-nav { width: 36px; height: 36px; font-size: 1.3rem; }
+  .lightbox-prev { left: 8px; }
+  .lightbox-next { right: 8px; }
+}
+
+/* ─── Collapsible Reference Tables（原生 <details> 手繪折疊區塊）─── */
+
+.tool-accordion {
+  background: white;
+  border: var(--doodle-border);
+  border-radius: 10px;
+  padding: 0.75rem 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.tool-accordion summary {
+  font-family: var(--font-hand);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.25rem 0;
+}
+
+.tool-accordion summary::-webkit-details-marker { display: none; }
+
+.tool-accordion summary::after {
+  content: '展開清單 ▾';
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-light);
+  background: var(--highlighter-yellow);
+  border: 1.5px solid var(--text);
+  border-radius: 6px;
+  padding: 2px 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.tool-accordion[open] summary::after {
+  content: '收合 ▴';
+  background: var(--paper-line);
+}
+
+.tool-accordion[open] summary {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1.5px dashed var(--pencil);
+}
+
+.tool-accordion table {
+  margin: 0.25rem 0 0.5rem;
 }
 
 /* ─── Table ─── */
@@ -774,7 +869,7 @@ td:not(:first-child) { overflow-wrap: anywhere; }
 
 /* 全站最後更新日期（唯一正本，內容更新時改這裡） */
 .footer-license::after {
-  content: "📅 網站最後更新：2026 年 12 月 11 日";
+  content: "📅 網站最後更新：2026 年 12 月 12 日";
   display: block;
   margin-top: 0.3rem;
 }

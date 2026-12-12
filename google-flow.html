@@ -122,7 +122,7 @@
     <!-- ─── What is Flow ─── -->
     <section id="what-is-flow">
       <h2>Google Flow 是什麼</h2>
-      <p><a href="https://labs.google/fx/tools/flow" target="_blank">Google Flow</a> 是 Google 的實驗性 AI 創作平台，整合了圖像生成、影片生成、編輯工具於一體。</p>
+      <p><a href="https://flow.google.com/" target="_blank" rel="noopener">Google Flow</a>（原 <code>labs.google/fx/tools/flow</code>）是 Google 的 AI 創作平台，整合了圖像生成、影片生成、編輯工具於一體。</p>
 
       <div class="card-grid">
         <div class="card">
@@ -301,8 +301,8 @@
 
       <div class="result-compare">
         <figure>
-          <img src="images/google-flow/flow-ui-video-options.webp" alt="Flow 影片選項面板：Frames 與 Ingredients 分頁、9:16 與 16:9 比例、一次生成段數 x1 到 x4、模型選單顯示 Veo 3.1 - Lite，底部顯示 Generating will use 10 credits，輸入框上方有 Start 與 End 首尾幀欄位" loading="lazy">
-          <figcaption>影片選項面板 — Frames＝首尾幀、Ingredients＝素材組合；Start／End 欄位放首尾影格；最下方先告訴你花幾 credits（圖中 Lite＝10，對照上方費用表），按生成前養成看一眼的習慣</figcaption>
+          <img src="images/google-flow/flow-ui-video-options.webp" alt="Flow 影片選項面板（2026 年 12 月站內畫面）：圖片與影片模式切換、模型選單列出 Omni 1.2 Flash 與 Veo 3.1 - Lite、360p 與 720p 解析度切換、長度滑桿（8 秒）、一次生成段數 x1 到 x4，底部顯示生成內容會使用 24 點" loading="lazy">
+          <figcaption>影片選項面板（2026 年 12 月站內畫面）— 可切換 Omni 1.2 Flash 與 Veo 3.1 - Lite；選 Omni 1.2 Flash 可調 360p／720p 與 3–15 秒長度，底部即時預估花費點數（圖中 720p 8 秒＝24 點；先用 360p 打草稿只要 8 點），按生成前養成看一眼的習慣</figcaption>
         </figure>
       </div>
 
@@ -485,15 +485,16 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
       </div>
 
       <div class="box-success">
-        <h4><img class="doodle-ico" src="images/icons/star.png" alt="">42 款太多？醫療人員先試這 5 款就好</h4>
+        <h4><img class="doodle-ico" src="images/icons/star.png" alt="">42 款太多？醫療人員先試這 6 款就好</h4>
         <ul>
+          <li><strong>Sticker Maker</strong> — 30 秒做出兒科「勇敢打針！」繁中獎勵貼紙，直接匯出透明 PNG 或 A4 整張貼紙版</li>
+          <li><strong>Parallax Poster</strong> — 把現成的靜態衛教海報自動拆層變 2.5D 景深動畫，直接輸出 MP4 放候診區輪播</li>
           <li><strong>Image Editor</strong> — 修圖萬用刀：去背、局部重繪、擴圖、裁切都能在同一個工具完成</li>
           <li><strong>Mockup</strong> — 把衛教海報「放上」候診區牆面、T 恤、看板預覽效果</li>
           <li><strong>Storyboard Studio</strong> — 衛教影片分鏡一次生成，接 Part 5 的腳本直接用</li>
           <li><strong>Video Resizer</strong> — 同一支影片一鍵轉直式/橫式/方形，發不同平台不用重剪</li>
-          <li><strong>Type Overlays</strong> — 影片上加標題文字，衛教短片的字卡就靠它</li>
         </ul>
-        <p style="margin-bottom: 0;">下面的完整清單當<strong>查閱用目錄</strong>就好 — 不用現在讀完，之後想到「有沒有工具能做 X」再回來翻。</p>
+        <p style="margin-bottom: 0;">下面的完整清單當<strong>查閱用目錄</strong>就好 — 較冷門的影片特效、提示詞與實驗工具預設收合，想到「有沒有工具能做 X」再點開翻。</p>
       </div>
 
       <h3 id="nb3-tools"><img class="doodle-ico" src="images/icons/sparkle.png" alt="">Nano Banana 3 新增圖像工具（8 款，2026 年 12 月）</h3>
@@ -740,8 +741,9 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
         </figure>
       </div>
 
-      <h3><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片類（10 款）</h3>
-      <table>
+      <details class="tool-accordion">
+        <summary><span><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片類（10 款，點擊展開查閱）</span></summary>
+        <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
         <tbody>
           <tr><td><strong>Shader Effects</strong></td><td>幫影片套濾鏡特效：10 種預設濾鏡（LUT、Ghost、Split、Zoom、Mosaic 馬賽克、Oil 油畫、Halftone 網點、ASCII 字元畫、Dither 抖色、VHS 錄影帶），每款有專屬 Shader Tuning 參數可微調（如 VHS 的 Jitter 抖動/Color Smear 色彩拖影/Static Noise 雜訊/Damage Blend 損傷/Tracking Crease 跳格摺痕）；另有共通 Finishing 調色面板（Bloom/曝光/對比/飽和/陰影/亮部/色溫/色調/暈影）與 Colorize 開關。成品可 Export mp4（實測輸出 1280×720、H.264、30fps）或 Capture Frame 擷取單張停格（實測 2026-07）</td></tr>
@@ -755,10 +757,12 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
           <tr><td><strong>Stringout Creator</strong></td><td>多段片段串接粗剪：Import（挑 Flow 素材庫）或 Upload（上傳檔案）進底部時間軸排序，全域設定統一長寬比與 Fill/Fit 縮放；每段時長選 Full（完整播畢）或 Custom（統一秒數，拉到 0.4 秒就是快閃剪輯），可 Add Text 插字卡、Shuffle 一鍵隨機重排，Save Stringout 輸出（實測 2026-07）</td></tr>
           <tr><td><strong>Video Granulator</strong></td><td>把影片當「樂器」演奏的顆粒合成器，介面做成復古硬體取樣機（Video Granular Synthesizer）：把影片切成毫秒級顆粒重組播放，旋鈕控 Play Speed/Grain Speed/Size（如 230ms）/Jitter 抖動與 Reverse 倒放；附 AUDIO FX（Reverb/Room/Delay/Feedback）與 VISUAL FX（Echo/Smear＋CRT/Glitch 開關）；底部音訊波形條拖 IN/OUT 設循環區間，按 REC 錄下你的即興操作成輸出成品（實測 2026-07）</td></tr>
         </tbody>
-      </table>
+        </table>
+      </details>
 
-      <h3><img class="doodle-ico" src="images/icons/pencil.png" alt="">Prompting 提示詞類（5 款）</h3>
-      <table>
+      <details class="tool-accordion">
+        <summary><span><img class="doodle-ico" src="images/icons/pencil.png" alt="">Prompting 提示詞類（5 款，點擊展開查閱）</span></summary>
+        <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
         <tbody>
           <tr><td><strong>Character X-Ray</strong></td><td>用「AI 藝術指導」把公式化角色磨立體：左欄輸入一句 Brief（實測中文「可愛的小女孩」也通）生成角色圖＋Wardrobe 穿搭與 Psychology 性格設定文字；按 Get feedback 後右欄從 Wardrobe／Style／Color／Lore 四面向點出角色太「樣板」的地方（如「原色配色像量販目錄，缺乏個性」「皮膚渲染太無菌，像收藏公仔」），每面向給 2 個具體修改建議可點選（也能自填、刷新重抽），挑滿 2 項後按 Write prompt 產出強化版角色 prompt（實測 2026-07）</td></tr>
@@ -767,10 +771,12 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
           <tr><td><strong>Prompt Tree</strong></td><td>把 Prompt 整理成一棵「細節樹」：先輸入主體，再往下掛細節、細節下再掛子細節，AI 把整棵樹翻譯成最佳化 prompt 出圖；生成後直接改樹上的節點，AI 會解讀你的改動、產生針對性的修改 prompt 去調整圖片 — 比整段重寫更精準的逐步編輯（官方入口說明補正 2026-07）</td></tr>
           <tr><td><strong>Story Sketch</strong></td><td>極簡分鏡板：頂部 Instructions 欄輸入一次全片視覺風格（如 cinematic、warm lighting），下方 Add shot 逐格新增分鏡，整批分鏡共用同一套風格設定（實測 2026-07）</td></tr>
         </tbody>
-      </table>
+        </table>
+      </details>
 
-      <h3><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款）</h3>
-      <table>
+      <details class="tool-accordion">
+        <summary><span><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款，點擊展開查閱）</span></summary>
+        <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
         <tbody>
           <tr><td><strong>Frame Deconstructor</strong></td><td>把影片和 GIF 逐格拆解，重組成 3D 雕塑般的視覺</td></tr>
@@ -785,10 +791,22 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
           <tr><td><strong>Pose Text</strong></td><td>加上會自動跟著影片中角色移動的文字標籤</td></tr>
           <tr><td><strong>3D Face Swap</strong></td><td>把你的臉換到虛擬角色上。<strong style="color: var(--danger);"><img class="doodle-ico" src="images/icons/warning.png" alt="">只能換自己的臉</strong> — 不可替換真實病人、同事或名人臉部，不建議用於醫療、教學或公開內容</td></tr>
         </tbody>
+        </table>
+      </details>
+
+      <h3><img class="doodle-ico" src="images/icons/scales.png" alt="">怎麼分流？Flow vs. Canva vs. CapCut</h3>
+      <p>工具變多反而容易選擇困難 — 記住這個分工，每款工具都只做它最擅長的事：</p>
+      <table>
+        <thead><tr><th style="white-space:nowrap;">你的需求</th><th>首選工具</th><th>原因</th></tr></thead>
+        <tbody>
+          <tr><td><strong>AI 拆圖層／2.5D 動態海報／改診間擺設／透明貼紙</strong></td><td><strong>Google Flow Tools</strong></td><td>底層靠 Nano Banana 3 做語意拆層、補背景與透明去背，傳統排版軟體辦不到</td></tr>
+          <tr><td><strong>精準排字、套醫院標準版型、大量改字列印</strong></td><td><a href="canva.html"><strong>Canva</strong></a></td><td>AI 生圖（如 Flow）偶爾會微調字句；正式衛教單張的字體、院徽與分機交給 Canva 鎖死最穩</td></tr>
+          <tr><td><strong>多段剪輯、精準中文字幕、對齊 TTS 旁白</strong></td><td><a href="capcut.html"><strong>CapCut</strong></a></td><td>Flow 負責生出每段 4–10 秒素材，最後串成完整衛教片＋自動語音字幕交給剪輯軟體最快</td></tr>
+        </tbody>
       </table>
 
       <div class="box-tip">
-        <strong>延伸閱讀：</strong>官方工具庫精選頁 <a href="https://labs.google/fx/tools/flow" target="_blank">labs.google/fx/tools/flow</a>（僅列部分工具）；自建與管理工具的官方說明見 <a href="https://support.google.com/labs/answer/17104535" target="_blank">Flow 說明中心</a>；Nano Banana 3 與 8 款新工具的官方公告見 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/" target="_blank">Google 官方部落格</a>。完整 42 款清單需登入 Flow 後在 Tools 頁籤瀏覽。
+        <strong>延伸閱讀：</strong>官方首頁 <a href="https://flow.google.com/" target="_blank" rel="noopener">flow.google.com</a>（原 <code>labs.google/fx/tools/flow</code>）；自建與管理工具的官方說明見 <a href="https://support.google.com/labs/answer/17104535" target="_blank" rel="noopener">Flow 說明中心</a>；Nano Banana 3 與 8 款新工具的官方公告見 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/" target="_blank" rel="noopener">Google 官方部落格</a>。完整 42 款清單需登入 Flow 後在 Tools 頁籤瀏覽。
       </div>
     </section>
 
@@ -806,7 +824,7 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
 
       <div class="card" style="border-left: 4px solid var(--success);">
         <span class="step-badge">Step 2</span> <strong>生成分鏡圖（Flow — Nano Banana）</strong>
-        <p style="margin-top: 0.5rem;">在 Flow 中逐一生成每個分鏡的靜態插圖。先生第一張，確認風格後，後續圖會自動維持一致。</p>
+        <p style="margin-top: 0.5rem;">在 Flow 中逐一生成每個分鏡的靜態插圖。先定好第一張風格，再把主角存成 <strong>Characters 角色資產</strong>或把配色規則寫進 <strong>Agent Instructions</strong>，後續分鏡的外觀與畫風才不容易走樣。</p>
       </div>
 
       <div class="card" style="border-left: 4px solid var(--warning);">
@@ -827,7 +845,11 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
 
     <!-- ─── Navigation ─── -->
     <div class="box-success">
-      <strong><img class="doodle-ico" src="images/icons/target.png" alt="">現在就做（5 分鐘）：</strong>登入 Flow，用今天的免費額度把上一課寫的分鏡第一格變成一段 5 秒動畫。第一段影片生出來的那一刻，這門課就值回票價了。
+      <strong><img class="doodle-ico" src="images/icons/target.png" alt="">現在就做（5 分鐘，二選一）：</strong>
+      <ul style="margin: 0.5rem 0 0;">
+        <li><strong>A 軌（0 點、全天候不卡尖峰）：</strong>登入 <a href="https://flow.google.com/" target="_blank" rel="noopener">Flow</a> → 進 <strong>Tools → Sticker Maker</strong>，貼上方的「勇敢打針！」prompt（改成你們科別的標語），30 秒產出你的第一張透明獎勵貼紙。</li>
+        <li><strong>B 軌（試影片生成）：</strong>用每日免費 50 credits（避開晚上 10 點–凌晨 1 點尖峰），選 <strong>Omni 1.2 Flash（360p 草稿）</strong> 或 <strong>Veo 3.1 Lite</strong>，把上一課寫的分鏡第一格變成一段 5 秒動畫。</li>
+      </ul>
     </div>
 
     <div class="nav-links">
@@ -843,36 +865,60 @@ Duration: 8 seconds. Aspect ratio: 16:9.<button class="copy-btn" onclick="copyPr
       <div class="footer-brand">© 2026 衛生福利部台中醫院 感染科 曾婷玉醫師 — AI Workshop</div>
       <div class="footer-license">教材授權 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a> — 非商業使用可分享與改作，須署名並以相同授權釋出 · <a href="about.html">關於本站與授權</a></div>
       <div class="footer-links">
-        <a href="https://www.instagram.com/doctor_tingyu/" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> IG</a>
-        <a href="https://tingyudeco.com" target="_blank">作品集 ↗</a>
+        <a href="https://www.instagram.com/doctor_tingyu/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> IG</a>
+        <a href="https://tingyudeco.com" target="_blank" rel="noopener">作品集 ↗</a>
       </div>
     </div>
   </footer>
 
   <script>
   (function () {
+    const figs = Array.from(document.querySelectorAll('.result-compare figure'));
     const lb = document.createElement('div');
     lb.className = 'lightbox';
-    lb.innerHTML = '<span class="lightbox-close">✕ 關閉</span><img alt=""><div class="lightbox-caption"></div>';
+    lb.innerHTML =
+      '<span class="lightbox-close" aria-label="關閉">✕ 關閉</span>' +
+      '<button type="button" class="lightbox-nav lightbox-prev" aria-label="上一張">‹</button>' +
+      '<img alt="">' +
+      '<button type="button" class="lightbox-nav lightbox-next" aria-label="下一張">›</button>' +
+      '<div class="lightbox-caption"></div>' +
+      '<div class="lightbox-counter"></div>';
     document.body.appendChild(lb);
     const lbImg = lb.querySelector('img');
     const lbCap = lb.querySelector('.lightbox-caption');
-    document.querySelectorAll('.result-compare figure').forEach(fig => {
-      fig.addEventListener('click', () => {
-        const img = fig.querySelector('img');
-        lbImg.src = img.src;
-        lbImg.alt = img.alt;
-        lbCap.textContent = fig.querySelector('figcaption').textContent;
-        lb.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      });
-    });
+    const lbCounter = lb.querySelector('.lightbox-counter');
+    const prevBtn = lb.querySelector('.lightbox-prev');
+    const nextBtn = lb.querySelector('.lightbox-next');
+    let current = 0;
+
+    function show(idx) {
+      current = (idx + figs.length) % figs.length;
+      const fig = figs[current];
+      const img = fig.querySelector('img');
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = fig.querySelector('figcaption').textContent;
+      lbCounter.textContent = `${current + 1} / ${figs.length}`;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    figs.forEach((fig, idx) => fig.addEventListener('click', () => show(idx)));
+    prevBtn.addEventListener('click', e => { e.stopPropagation(); show(current - 1); });
+    nextBtn.addEventListener('click', e => { e.stopPropagation(); show(current + 1); });
+    lbImg.addEventListener('click', e => e.stopPropagation());
+
     function closeLightbox() {
       lb.classList.remove('open');
       document.body.style.overflow = '';
     }
     lb.addEventListener('click', closeLightbox);
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') show(current - 1);
+      else if (e.key === 'ArrowRight') show(current + 1);
+    });
   })();
 
   function copyPrompt(btn) {
