@@ -884,8 +884,137 @@ h1 .doodle-ico, h2 .doodle-ico, h3 .doodle-ico {
   color: var(--text);
 }
 
+/* 三段式教學清單（怎麼操作／匯出與限制／醫療建議） */
+.tool-guide {
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.tool-guide li {
+  margin: 0;
+  line-height: 1.65;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.tool-guide li strong {
+  color: var(--secondary);
+}
+
+/* ─── Tool Catalog Filter & Search Bar（分類篩選膠囊＋即時關鍵字搜尋）─── */
+
+.tool-filter-bar {
+  background: white;
+  border: var(--doodle-border);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  margin: 1.5rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  position: sticky;
+  top: 66px;
+  z-index: 40;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.06);
+}
+
+.filter-search-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.filter-search {
+  flex: 1;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 0.45rem 0.85rem;
+  border: 2px solid var(--text);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--text);
+  outline: none;
+}
+
+.filter-search:focus {
+  background: white;
+  border-color: var(--primary);
+}
+
+.filter-clear {
+  font-family: var(--font-hand);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.4rem 0.75rem;
+  border: 1.5px solid var(--text);
+  border-radius: 8px;
+  background: var(--paper-line);
+  color: var(--text);
+  cursor: pointer;
+  display: none;
+}
+
+.filter-clear.visible { display: inline-block; }
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-chip {
+  font-family: var(--font-hand);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.28rem 0.78rem;
+  border: 1.5px solid var(--text);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.12s ease, transform 0.1s ease;
+}
+
+.filter-chip:hover {
+  background: var(--highlighter-blue);
+  transform: translateY(-1px);
+}
+
+.filter-chip.active {
+  background: var(--highlighter-yellow);
+  box-shadow: 2px 2px 0 var(--text);
+}
+
+.filter-status {
+  font-family: var(--font-hand);
+  font-size: 0.92rem;
+  color: var(--text-light);
+}
+
+.filter-hidden { display: none !important; }
+
+.filter-empty {
+  display: none;
+  text-align: center;
+  padding: 2rem 1rem;
+  background: white;
+  border: 2px dashed var(--pencil);
+  border-radius: 10px;
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  color: var(--text-light);
+  margin: 1rem 0 2rem;
+}
+
+.filter-empty.visible { display: block; }
+
 @media (max-width: 720px) {
   .tool-gallery { grid-template-columns: 1fr; }
+  .tool-filter-bar { position: static; }
 }
 
 /* ─── Table ─── */
@@ -1074,7 +1203,7 @@ td:not(:first-child) { overflow-wrap: anywhere; }
 
 /* 全站最後更新日期（唯一正本，內容更新時改這裡） */
 .footer-license::after {
-  content: "📅 網站最後更新：2026 年 12 月 12 日";
+  content: "📅 網站最後更新：2026 年 12 月 13 日";
   display: block;
   margin-top: 0.3rem;
 }
@@ -1258,6 +1387,7 @@ td:not(:first-child) { overflow-wrap: anywhere; }
   .nav-links,
   .nav-toggle-label,
   .copy-btn,
+  .tool-filter-bar,
   .squiggle { display: none; }
   .hero { padding: 0 0 1rem; }
   .card,

@@ -106,11 +106,30 @@
         <li><a href="#picks">醫療人員先試這 6 款</a></li>
         <li><a href="#nb3-tools">Nano Banana 3 新工具（8 款圖文實測）</a></li>
         <li><a href="#image-tools">原有 Image 圖像類（8 款圖文實測）</a></li>
+        <li><a href="#prompting-tools">Prompting 提示詞類（5 款圖文實測）</a></li>
         <li><a href="#layers-101">觀念充電：圖層是什麼</a></li>
-        <li><a href="#more-tools">其餘 26 款查閱目錄（折疊）</a></li>
+        <li><a href="#more-tools">其餘 21 款查閱目錄（折疊）</a></li>
         <li><a href="#triage">任務分流：Flow vs. Canva vs. CapCut</a></li>
       </ol>
     </nav>
+
+    <!-- ─── Filter & Search Bar ─── -->
+    <div class="tool-filter-bar" role="region" aria-label="工具分類與搜尋">
+      <div class="filter-search-row">
+        <input type="search" id="tool-search" class="filter-search" placeholder="🔍 搜尋 42 款工具（試試輸入：去背、貼紙、MP4、繁中、分鏡、海報…）" aria-label="搜尋 Flow Tools">
+        <button type="button" id="filter-clear" class="filter-clear">清除</button>
+      </div>
+      <div class="filter-chips" role="tablist" aria-label="工具分類">
+        <button type="button" class="filter-chip active" data-filter="all">全部 (42)</button>
+        <button type="button" class="filter-chip" data-filter="nb3">Nano Banana 3 (8)</button>
+        <button type="button" class="filter-chip" data-filter="image">圖像 Image (8)</button>
+        <button type="button" class="filter-chip" data-filter="prompting">提示詞 Prompting (5)</button>
+        <button type="button" class="filter-chip" data-filter="video">影片 Video (10)</button>
+        <button type="button" class="filter-chip" data-filter="experimental">實驗 Experimental (11)</button>
+      </div>
+      <div id="filter-status" class="filter-status">顯示全部 42 款工具</div>
+    </div>
+    <div id="filter-empty" class="filter-empty">找不到符合條件的工具，試試換個關鍵字或點「全部 (42)」。</div>
 
     <!-- ─── Picks ─── -->
     <section id="picks">
@@ -133,7 +152,7 @@
     <hr class="section-divider">
 
     <!-- ─── Nano Banana 3 Tools (8) ─── -->
-    <section id="nb3-tools">
+    <section id="nb3-tools" data-cat-section="nb3">
       <h2><img class="doodle-ico" src="images/icons/sparkle.png" alt="">Nano Banana 3 新增圖像工具（8 款）</h2>
       <p>2026 年 12 月 8 日隨新一代圖像模型 Nano Banana 3 推出的 8 款工具，核心建立在兩項新能力：把一張圖<strong>拆成多個獨立圖層</strong>，以及原生輸出<strong>透明背景</strong>素材（圖層概念見下方<a href="#layers-101">觀念充電</a>）。</p>
       <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 以下 8 張均以<strong>訂閱帳號（電腦網頁版）逐款實測</strong>，點擊任一卡片圖片可放大檢視並左右切換；免費帳號可用範圍仍以站內執行前提示為準。</p>
@@ -147,7 +166,7 @@
 
       <div class="tool-gallery">
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-svg-editor.webp" alt="SVG Editor 介面：AI Workshop 手繪筆記本插畫經 R2SVG 拆成 16 個圖層，上方圖層列表顯示 AI 與 AI Workshop 為可編輯 Live text 文字層、Stethoscope 等為圖片層，畫布上 AI Workshop 標題被選取並出現調整框" loading="lazy">
             <figcaption>SVG Editor — 插畫自動拆成 16 層（4 個可編輯 Live text＋11 個透明物件＋背景）</figcaption>
@@ -160,13 +179,17 @@
               <span class="tool-pill">文字可改字體色</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>實測將站內插畫拆成 16 層（4 個真向量 Live text＋11 個內嵌透明 PNG 物件＋1 個鎖定背景），並整合 Edit／Inpaint／Outpaint／Cutout／Crop。注意：<strong>站內介面僅提供 Save to gallery 轉存 PNG，沒有獨立的 <code>.svg</code> 下載鈕</strong>，長句 OCR 偶有截字（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>上傳或從媒體庫選圖 → 等 R2SVG 自動拆層（約 1–2 分鐘，實測拆出 16 層：4 個 Live text＋11 個物件＋背景）→ 點任一圖層改字型／顏色／縮放，或用下方 Edit／Inpaint／Cutout 微調。</li>
+                <li><strong>② 匯出與限制：</strong>底層為混合式 SVG（真向量文字＋內嵌 PNG），但<strong>站內介面僅有 Save to gallery 轉存 PNG，沒有獨立 <code>.svg</code> 下載鈕</strong>；長句 OCR 偶有截字（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合「AI 生好的衛教插圖只錯兩個字或某個圖示位置歪掉」時進來微調，不用整張重抽。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-image-extract.webp" alt="Image Extract 3D 分解視圖（Explode，Depth 75px）：女醫師洗手衛教場景被拆成 5 個前後錯開的平面，依序為正確洗手七步驟海報、3D 女醫師、感染科招牌、盆栽，以及 AI 補畫完整的診間走廊背景" loading="lazy">
             <figcaption>Image Extract — Explode 視角展開 5 個獨立透明圖層，背景遮擋處自動補畫完整</figcaption>
@@ -179,13 +202,17 @@
               <span class="tool-pill highlight-pill">3D Explode 檢視</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>實測將女醫師場景拆成 5 層（洗手海報、女醫師、感染科招牌、盆栽＋補畫走廊背景），支援 Depth 深度滑桿（0–100px）、單層 AI 編輯與 Upscale。無整包 ZIP，各層可單獨下載 PNG；AI 補畫與重繪細節使用前須核對（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 Select from Flow 選圖 → 等待自動分離深度層（約 35–40 秒，實測拆出 5 層）→ 切 <strong>Explode</strong> 檢視前後層，選單層可輸入 AI 編輯指令、換圖、放大或隱藏。</li>
+                <li><strong>② 匯出與限制：</strong>每層右側可單獨 <strong>Download PNG</strong>（透明去背）或存回 Flow Grid；主按鈕 Export 可輸出 1x–4x 平面 PNG／JPG，無整包 ZIP（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>把舊衛教圖的主角（如女醫師）拆出來換到新簡報或 Canva 海報最省事；AI 補畫的背景區域使用前務必檢查有無不自然細節。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-parallax-poster.webp" alt="Parallax Poster Exploded 2.5D 景深視角：手術前 4 件事直式衛教海報被拆成 5 個斜角錯開的浮動圖層，右側顯示 Layers 與 Motion 分頁、Depth 深度拖曳條與下方 6 秒時間軸" loading="lazy">
             <figcaption>Parallax Poster — 平面衛教海報自動拆出 5 層 2.5D 景深，可加動畫匯出 MP4／WebM</figcaption>
@@ -198,13 +225,17 @@
               <span class="tool-pill highlight-pill">最高 60fps</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>實測把「手術前 4 件事」海報自動拆出 5 層，可在 Exploded 視角拖拉各層 Z 軸深度、調 Spacing／Orbit，於 Motion 分頁設 In／Loop／Out 動態；支援輸出 720p–1440×1928、24/30/60fps、6/12/18 秒影片或單張 PNG／JPG（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>匯入直式海報 → 自動拆出 5 個景深層 → 在 Layers 分頁調 Spacing／Orbit 層距，切 Motion 分頁幫各層選 In／Loop／Out 進出場動態與時間軸長度。</li>
+                <li><strong>② 匯出與限制：</strong>支援匯出 <strong>MP4（H.264）／WebM</strong>（最高 1440×1928、24/30/60fps、6/12/18 秒，可開 2.5D card 懸浮效果）與 PNG／JPG 靜態圖（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>把病房既有的 A3 衛教海報（如術前準備、疫苗宣導）直接丟進去變 6–12 秒動態看板，放在候診區電視牆超吸睛。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-blueprint-editor.webp" alt="Blueprint Editor 介面：左側為診間候診室自動推算的 2D 建築線稿平面圖，右側 Redesigned room 面板列出移動、旋轉茶几、新增大型盆栽與移除椅子的變更清單，並以 Before／After 滑桿即時對照" loading="lazy">
             <figcaption>Blueprint Editor — 候診室照片推算 2D 平面圖，改完擺設即時重算並用 Before／After 對照</figcaption>
@@ -217,13 +248,17 @@
               <span class="tool-pill">6 種鏡頭視角</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>實測候診室照推算出 24 個家具物件並轉成 2D／3D 平面圖，內建 32 款物件庫與 Split 前後對照滑桿，成品以 Save／Save Blueprint 存回媒體庫。注意：尺寸由 AI 依單張照片推估，<strong>不可作為施工或採購依據</strong>（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>匯入室內空景照 → 等約 1–2 分鐘推算 2D／3D 平面圖與家具物件 → 在平面圖搬動、旋轉、刪除或從 32 款物件庫新增家具 → 選視角按 Render Redesigned Room，用 Split 拉桿對照前後。</li>
+                <li><strong>② 匯出與限制：</strong>Save／Save Blueprint 存回 Flow 媒體庫（實測 1344×756），無本機格式選單（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合提案溝通「候診區加盆栽／調座椅動線」示意圖；<strong>尺寸為 AI 單圖推估，絕不可當施工或採購依據</strong>，拍照前也務必清空現場勿拍到病人。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-image-brush.webp" alt="Image Brush 介面：米色紙張畫布上以一筆圓弧筆跡鋪出交錯排列的粉藍橘膠囊與手繪聽診器神經網路花圈，右側 Brush 分頁顯示兩支已啟用的自訂醫療筆刷" loading="lazy">
             <figcaption>Image Brush — 膠囊（文字生成）＋聽診器（Smart Cut 去背）兩支筆刷交錯拉出海報花圈</figcaption>
@@ -236,13 +271,17 @@
               <span class="tool-pill">支援透明背景</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>支援 Cut（Smart Cut／Lasso／Box）與 Generate 文字造刷，可同時勾選多支筆刷交錯排列；Presets 有 Ribbon／Scatter／Pile／Stamp 與 Clean／Torn／Sticker 邊緣風格；比例與透明背景於 Canvas 分頁設定，按 Save 存回媒體庫（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>用 <strong>Cut</strong>（Smart Cut／Lasso／Box）從現有圖擷取物件，或用 <strong>Generate</strong> 文字造刷 → 同時點選多支筆刷編號 1、2 → 到 Canvas 分頁設比例與背景 → 在畫布拖拉即沿筆跡鋪出。</li>
+                <li><strong>② 匯出與限制：</strong>Presets 提供 Ribbon／Scatter／Pile／Stamp 與 Clean／Torn／Sticker 邊緣風格；比例與 <strong>Transparent 透明背景</strong>需在畫前先設好，按 Save 存回媒體庫（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>先開透明背景畫好醫療元素（藥丸、聽診器、愛心）花圈邊框，存檔後丟進 Canva 疊在海報標題外圍超有手作質感。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-collage.webp" alt="Collage 介面：4:5 點陣手帳紙畫布上以 2×2 雜誌構圖排列四張同風格自然光去背靜物（聽診器、紅蘋果、檸檬水杯、迷迭香盆栽），疊加郵戳、First Class、Fragile、愛心印章與點點紙膠帶" loading="lazy">
             <figcaption>Collage — 同風格自然光靜物去背＋內建紙膠帶與印章拼出雜誌手帳感，可下載 PNG 或匯出 MP4／GIF</figcaption>
@@ -255,13 +294,17 @@
               <span class="tool-pill highlight-pill">內建停格動畫</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>Choose Cutout 可用文字描述自動去背，也支援直接匯入透明 PNG；底紙有色紙、點陣紙、方格紙、洞洞板與透明背景。小訣竅：<strong>素材風格統一（例如同批自然光靜物照）最出片</strong>；右側 Animate 面板還能加 Wiggle／Staccato 動畫匯出 MP4／GIF（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>從 Flow Gallery 匯入多張圖 → 點每張圖的 <strong>Cut Out</strong> 輸入物件名自動去背（或直接載入透明 PNG）→ 挑底紙（Dot Grid／色紙／洞洞板／透明）自由擺放，加上內建紙膠帶與橡皮印章。</li>
+                <li><strong>② 匯出與限制：</strong>右上角可一鍵 <strong>Export PNG 下載本機</strong>或存媒體庫；右側 Animate 面板可開 Wiggle／Staccato 停格動畫匯出 <strong>MP4／GIF</strong>（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>避雷關鍵是<strong>素材畫風一定要統一</strong>（例如都在 Flow 用相同光線 prompt 生 4 張靜物照再拼，別混 3D 公仔＋扁平插畫），質感立刻拉到雜誌級。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-sticker-maker.webp" alt="Sticker Maker 介面：深色背景上顯示穿白袍戴聽診器比讚的可愛熊熊醫師亮面貼紙，下方繁體中文「勇敢打針！」字體清晰零錯字並帶 2mm 白色模切外框" loading="lazy">
             <figcaption>Sticker Maker — 兒科獎勵貼紙實測，繁中「勇敢打針！」零錯字，支援透明 PNG 與 A4 貼紙版匯出</figcaption>
@@ -274,13 +317,17 @@
               <span class="tool-pill highlight-pill">繁中零錯字</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>支援 Prompt 或照片生成，風格含 Die-cut vinyl／Risograph／Woven patch／Polymer clay／Emblem；Finish 可調 0.5–10 mm 邊框與 8 種材質（Glossy／Matte／Puffy 3D／Holographic／Gold foil 等）。注意：燙金、雷射等為畫面模擬，實際印刷須另與廠商確認（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong><strong>1. Create</strong> 輸入 Prompt 或上傳圖、挑風格（Die-cut vinyl／Risograph／Woven patch／Polymer clay／Emblem）→ <strong>2. Finish</strong> 調 0.5–10 mm 白邊與 8 種質感（Glossy／Puffy 3D／Holographic 等）→ <strong>3. Animate</strong> 預覽撕貼紙動畫。</li>
+                <li><strong>② 匯出與限制：</strong>Export 提供 4 種格式：透明 PNG、<strong>A4／US Letter 整張貼紙版（Sheet PNG）</strong>、剝離動畫 MP4／WebM 與透明 GIF；實測繁中「勇敢打針！」100% 正確（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>做兒科門診獎勵貼紙、感控宣導小貼紙超快；注意燙金／雷射效果僅為畫面模擬，大量委外印製需另與印刷廠確認刀模與加工。</li>
+              </ul>
             </details>
           </div>
         </article>
 
-        <article class="tool-mag-card">
+        <article class="tool-mag-card" data-cat="nb3">
           <figure>
             <img src="images/google-flow/nb3-form-fill.webp" alt="Form Fill 介面：中央畫布呈現填入膠囊（Pill）輪廓的紅色果凍材質 3D 立體造型字 WASH HANDS，左側選擇 Form（Pill）、Fill（Text）與 Material（Jelly）" loading="lazy">
             <figcaption>Form Fill — 英文短字填入膠囊輪廓生成 3D 果凍立體字（繁中筆畫多易擠糊，建議用英文短字）</figcaption>
@@ -293,8 +340,12 @@
               <span class="tool-pill">英文短字最穩</span>
             </div>
             <details class="tool-mag-more">
-              <summary>實測細節與注意事項</summary>
-              <p>提供 6 種內建形狀＋上傳圖片自動拆層、11 款字型、6 種材質（Vinyl／Clay／Jelly／Chrome／Foam／Custom）與透明背景開關。<strong>繁中實測提醒</strong>：輸入「勤洗手」不會變豆腐框，但筆畫多的字經輪廓拉伸與 3D 膨脹易擠糊，英文短字（如 <code>WASH HANDS</code>）效果最俐落（實測 2026-12）。</p>
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>左欄選形狀（6 種內建或 Upload 圖片自動拆層選形）→ 選 Text／Image 與材質（Vinyl／Clay／Jelly／Chrome／Foam）→ 右欄調單行／堆疊、11 款字型、字距與透明背景 → 按 Generate 生成。</li>
+                <li><strong>② 匯出與限制：</strong>提供 Preview／Render／Split 對照，按 Save Canvas 存回 Flow 媒體庫；<strong>繁中實測</strong>雖不變豆腐框，但筆畫多的字經輪廓拉伸膨脹會擠糊（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>改用簡短英文關鍵詞（如 <code>WASH HANDS</code>、<code>AI MED</code>）配膠囊或圓形外框，做衛教活動海報主標或簡報封面字最有質感。</li>
+              </ul>
             </details>
           </div>
         </article>
@@ -314,7 +365,7 @@
     <hr class="section-divider">
 
     <!-- ─── Original Image Tools (8) ─── -->
-    <section id="image-tools">
+    <section id="image-tools" data-cat-section="image">
       <h2><img class="doodle-ico" src="images/icons/picture.png" alt="">原有 Image 圖像類（8 款）</h2>
       <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 實測紀錄更新於 2026 年 7 月 — 以下 8 款免費帳號均可直接使用（點擊圖片放大檢視）。</p>
 
@@ -532,6 +583,134 @@
 
     <hr class="section-divider">
 
+    <!-- ─── Prompting Tools (5) ─── -->
+    <section id="prompting-tools" data-cat-section="prompting">
+      <h2><img class="doodle-ico" src="images/icons/pencil.png" alt="">Prompting 提示詞與分鏡類（5 款）</h2>
+      <p>不會寫長篇英文 Prompt？這 5 款工具專門幫你<strong>把模糊想法拆成好 Prompt、從參考圖反推風格、或一口氣產出角色一致的衛教分鏡</strong>。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 以下 5 款皆於電腦網頁版逐款實測（點擊圖片放大檢視並左右切換）。</p>
+
+      <div class="tool-gallery">
+
+        <article class="tool-mag-card" data-cat="prompting">
+          <figure>
+            <img src="images/google-flow/prompt-character-xray.webp" alt="Character X-Ray 三欄介面：左側 1 Character 顯示台灣感染科女醫師白袍掛聽診器與領夾麥克風定裝照與自動更新的繁中 Brief，右側 2 Feedback 列出 Wardrobe、Color、Style 三面向具體改進建議，左下方 3 Prompt 產出精準修改指令" loading="lazy">
+            <figcaption>Character X-Ray — 繁中 Brief 生出女醫師定裝照，AI 藝術指導直接指出配色與衣著太像圖庫並給具體修法</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Character X-Ray</div>
+            <p class="tool-mag-sub">用「AI 藝術指導」把樣板化的角色磨立體：從穿搭、配色、風格、敘事點出盲點，點選建議自動生成強化版定裝照。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">繁中 Brief 可通</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>在 <strong>1 · Character</strong> 輸入中文 Brief（或上傳圖）按 Start → 自動生圖並拆出 Wardrobe／Psychology → 在 <strong>2 · Feedback</strong> 挑滿 2 項改進建議（或自填 Custom answer）→ 按 Write prompt 帶進 <strong>3 · Prompt</strong> 再按 Generate 疊代定裝照（可左右切換 1/2、2/2 版本）。</li>
+                <li><strong>② 匯出與限制：</strong>人像工具列的下載鈕（<code>↓</code>）是存回 Flow 媒體庫，非本機下載；<code>3 · Prompt</code> 沒內建複製鈕需手動框選複製。回饋與 Prompt 為英文，但中文 Brief 會隨修改自動用自然繁中更新（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>建立衛教影片固定主角前先用這關「去 AI 味」（例如把太僵硬的白袍捲袖、加領夾麥與溫暖內搭），存回媒體庫後就能直接當 Characters 角色資產。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="prompting">
+          <figure>
+            <img src="images/google-flow/prompt-style-writer.webp" alt="Style Writer 介面：上方匯入並勾選三張自然光醫療靜物照（檸檬水杯、紅蘋果、聽診器），下方 Style Summary 自動產出 Visual Style、Composition、Attitude、Colors 等六大維度結構化風格描述並以粗體標出關鍵詞" loading="lazy">
+            <figcaption>Style Writer — 勾選 3 張自然光靜物照，一鍵抽出 6 大維度結構化風格 Prompt 摘要</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Style Writer</div>
+            <p class="tool-mag-sub">把 2–4 張喜歡的參考圖（情緒板）反推成 6 大維度風格摘要，複製帶去任何生圖工具沿用同一套美感。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill local">本機下載：.md／一鍵複製</span>
+              <span class="tool-pill">可逐圖加註重點</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 <strong>+ Media Grid</strong> 或 Upload images 匯入參考圖 → 滑過單張圖可按 <strong>Add notes</strong> 標註你想抓的重點（如光線或構圖）→ 勾選圖片按 Create／Update style summary，即產出 Visual Style、Composition、Attitude、Colors、Lighting、Camera 六段摘要。</li>
+                <li><strong>② 匯出與限制：</strong>純文字提取工具（無內建生圖預覽）；點右上鉛筆可直接編輯摘要，下方支援 <strong>Copy text</strong> 與 <strong>Export as markdown</strong> 下載 <code>.md</code> 檔（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>把你們醫院或個人喜歡的 3 張衛教海報丟進去抽一次風格指南，存成 <code>.md</code> 直接貼進 Flow 的 <strong>Agent Instructions</strong>，整學期產出就能自動維持一致美感。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="prompting">
+          <figure>
+            <img src="images/google-flow/prompt-storyboard-studio.webp" alt="Storyboard Studio 3. Storyboard 畫面：頂部顯示 3. Storyboard 步驟切換與 Realistic 風格選單，Scene 02 Int. 診所洗手區 - 白天下方生成三格人物、服裝與洗手台完全連貫的護理師洗手分鏡圖" loading="lazy">
+            <figcaption>Storyboard Studio — 繁中劇本一路串完角色場景表與 9 格連貫分鏡，護理師外觀與洗手台高度一致</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Storyboard Studio</div>
+            <p class="tool-mag-sub">三頁籤專業工作台（Script 劇本 → Assets 角色場景 → Storyboard 分鏡），一句話把衛教故事視覺化成多格連貫分鏡。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill local">本機下載：.json 專案檔</span>
+              <span class="tool-pill highlight-pill">繁中劇本全通</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>頂部先選 Style（Realistic／Concept-Sketch／Claymation／3D-Animation 等）→ 在 <strong>1. Script</strong> 底部對話框用中文請 AI 生出 3 場劇本 → 切 <strong>2. Assets</strong> 按 Autofill Characters／Locations 自動生出角色與四角度場景表 → 切 <strong>3. Storyboard</strong> 按 Autofill Scene 一次生出每場分鏡。</li>
+                <li><strong>② 匯出與限制：</strong>無內建匯出 PDF、單張 PNG、存回 Flow 媒體庫或一鍵送影片按鈕；右上選單 <strong>Save Story</strong> 會下載完整 <code>.json</code> 專案檔（之後可用 Open Story 載回續編），若要拿單張圖進影片生成需全螢幕檢視後另存（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>拍 30–60 秒衛教片前用它先出整套分鏡給科內主管或團隊對焦，畫面共識遠比純文字腳本快十倍。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="prompting">
+          <figure>
+            <img src="images/google-flow/prompt-prompt-tree.webp" alt="Prompt Tree 左右分割介面：左側以縮排樹狀節點展開兒科護理師抱泰迪熊主體、淺藍刷手服與小熊名牌子細節、陽光候診室、暖色水彩風四層條件，右側即時生成完整還原每個子細節的 1:1 水彩插畫" loading="lazy">
+            <figcaption>Prompt Tree — 把細節拆成樹狀節點，連「口袋上的小熊名牌」這個子細節都精準畫出</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Prompt Tree</div>
+            <p class="tool-mag-sub">把長篇 Prompt 拆成「主體 → 細節 → 子細節」樹狀大綱，之後想改哪個細節只要改那一條節點不用整段重寫。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill">右鍵另存圖片</span>
+              <span class="tool-pill">支援 1:1／16:9／9:16</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>輸入主體 → 點節點右側 <code>+</code> 掛上服裝、背景、畫風等分支（可繼續往下掛子細節，如胸口小熊名牌）→ 上方選比例按 Generate Image；想微調時直接改單一節點即可重新啟用生成鈕。</li>
+                <li><strong>② 匯出與限制：</strong>底層自動將樹翻譯成最佳化 Prompt，但<strong>介面沒有「檢視／複製 Prompt」按鈕，也沒有內建下載或存回媒體庫鈕</strong>，生出滿意成品需直接對圖片按右鍵另存（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合需要反覆微調單一條件的衛教插畫（例如同一張護理師圖要分別產「戴口罩版」「拿衛教單版」），只改一條葉節點最省心。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="prompting">
+          <figure>
+            <img src="images/google-flow/prompt-story-sketch.webp" alt="Story Sketch 介面：頂部 Instructions 欄鎖定暖色水彩兒科診所與淺藍刷手服護理師風格，下方三張 16:9 分鏡依序呈現護理師迎賓、洗手台示範正確洗手（牆上自動帶出繁中濕搓沖捧擦海報）與遞給小朋友小熊貼紙，角色畫風全程統一" loading="lazy">
+            <figcaption>Story Sketch — 頂部寫一次全片風格，下方逐格 Add shot 產出 3 張繪本感高度統一的兒科分鏡</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Story Sketch</div>
+            <p class="tool-mag-sub">極簡版連貫分鏡板：頂部寫一次全片視覺風格，下方逐格新增畫面，整組分鏡自動共用同一套畫風與角色。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">單張存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">固定 16:9・可拖曳排序</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>在頂部 <strong>Instructions</strong> 寫死全片畫風、主角穿著與光線 → 點 <code>+ Add shot</code> 填寫每格畫面描述並按箭頭生成 → 生完可拖曳卡片調順序，或按 <code>Next shot</code> 接著往後長分鏡。</li>
+                <li><strong>② 匯出與限制：</strong>固定 16:9 橫式比例（無比例選單、無參考圖上傳）；每格下方下載圖示（<code>↓</code>）會將該張存回 Flow 媒體庫，無批次全存按鈕（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>比 Storyboard Studio 輕量得多！要做 3–6 張連貫簡報插畫或衛教繪本圖卡，用這款 2 分鐘就能拉出整套統一風格的圖，單張存進媒體庫就能直接拿去轉影片。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
     <!-- ─── Layers 101 ─── -->
     <section id="layers-101">
       <h2><img class="doodle-ico" src="images/icons/doc2.png" alt="">觀念充電：圖層是什麼</h2>
@@ -554,12 +733,12 @@
 
     <hr class="section-divider">
 
-    <!-- ─── More Tools (26 Collapsed) ─── -->
+    <!-- ─── More Tools (21 Collapsed) ─── -->
     <section id="more-tools">
-      <h2>其餘 26 款工具查閱目錄</h2>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下三類 26 款資訊更新於 2026 年 7 月 — 工具庫會持續增減，以站內顯示為準。需要找特定功能時再點開查閱即可（瀏覽器 <code>Ctrl+F</code> 搜尋仍會自動展開命中）。</p>
+      <h2>其餘 21 款工具查閱目錄</h2>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下兩類 21 款資訊更新於 2026 年 7 月 — 工具庫會持續增減，以站內顯示為準。需要找特定功能時再點開查閱即可（瀏覽器 <code>Ctrl+F</code> 與上方搜尋框都會自動展開命中）。</p>
 
-      <details class="tool-accordion">
+      <details class="tool-accordion" data-cat-accordion="video">
         <summary><span><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片類（10 款，點擊展開查閱）</span></summary>
         <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
@@ -578,21 +757,7 @@
         </table>
       </details>
 
-      <details class="tool-accordion">
-        <summary><span><img class="doodle-ico" src="images/icons/pencil.png" alt="">Prompting 提示詞類（5 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Character X-Ray</strong></td><td>用「AI 藝術指導」把公式化角色磨立體：輸入一句 Brief（中文可通）生成角色圖與設定，Get feedback 從 Wardrobe／Style／Color／Lore 四面向挑具體改進建議，產出強化版角色 prompt（實測 2026-07）</td></tr>
-          <tr><td><strong>Style Writer</strong></td><td>把參考圖（情緒板）轉成可重複使用的風格描述：產出 Visual Style／Composition／Attitude／Colors／Lighting 分段摘要，可編輯並 Copy text 或 Export as markdown 帶去別的工具用（實測 2026-07）</td></tr>
-          <tr><td><strong>Storyboard Studio</strong></td><td>三步驟頁籤 Script → Assets → Storyboard：先寫劇本、再建素材、最後視覺化成分鏡 — 詳見 <a href="google-flow.html#storyboard">Part 6 分鏡工具一節</a>（實測 2026-07）</td></tr>
-          <tr><td><strong>Prompt Tree</strong></td><td>把 Prompt 整理成「細節樹」：主體往下掛細節與子細節，生成後直接改單一節點即針對性調整圖片，比整段重寫更精準（官方入口說明補正 2026-07）</td></tr>
-          <tr><td><strong>Story Sketch</strong></td><td>極簡分鏡板：頂部輸入一次全片視覺風格，下方 Add shot 逐格新增分鏡，整批共用同一套風格設定（實測 2026-07）</td></tr>
-        </tbody>
-        </table>
-      </details>
-
-      <details class="tool-accordion">
+      <details class="tool-accordion" data-cat-accordion="experimental">
         <summary><span><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款，點擊展開查閱）</span></summary>
         <table>
         <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
@@ -719,6 +884,107 @@
       }, 2000);
     });
   }
+
+  (function () {
+    const searchInput = document.getElementById('tool-search');
+    const clearBtn = document.getElementById('filter-clear');
+    const chips = Array.from(document.querySelectorAll('.filter-chip'));
+    const statusEl = document.getElementById('filter-status');
+    const emptyEl = document.getElementById('filter-empty');
+    if (!searchInput || !chips.length) return;
+
+    const cards = Array.from(document.querySelectorAll('.tool-mag-card'));
+    const accordions = Array.from(document.querySelectorAll('.tool-accordion[data-cat-accordion]'));
+    const catSections = Array.from(document.querySelectorAll('section[data-cat-section]'));
+    const moreSection = document.getElementById('more-tools');
+    let activeCat = 'all';
+
+    function getCardCat(card) {
+      return card.dataset.cat || (card.closest('section[data-cat-section]')?.dataset.catSection) || '';
+    }
+
+    function applyFilter() {
+      const q = searchInput.value.trim().toLowerCase();
+      clearBtn.classList.toggle('visible', q.length > 0 || activeCat !== 'all');
+      let totalHits = 0;
+
+      // 1. Filter magazine cards
+      const sectionHits = {};
+      cards.forEach(card => {
+        const cat = getCardCat(card);
+        const catOk = activeCat === 'all' || cat === activeCat;
+        const textOk = !q || card.textContent.toLowerCase().includes(q);
+        const show = catOk && textOk;
+        card.classList.toggle('filter-hidden', !show);
+        if (show) {
+          totalHits++;
+          sectionHits[cat] = (sectionHits[cat] || 0) + 1;
+        }
+      });
+
+      catSections.forEach(sec => {
+        const cat = sec.dataset.catSection;
+        const hasCards = sec.querySelectorAll('.tool-mag-card').length > 0;
+        if (!hasCards) return;
+        const showSec = (activeCat === 'all' || activeCat === cat) && ((sectionHits[cat] || 0) > 0);
+        sec.classList.toggle('filter-hidden', !showSec);
+      });
+
+      // 2. Filter accordion tables
+      let accVisibleCount = 0;
+      accordions.forEach(acc => {
+        const cat = acc.dataset.catAccordion;
+        const catOk = activeCat === 'all' || cat === activeCat;
+        const rows = Array.from(acc.querySelectorAll('tbody tr'));
+        let rowHits = 0;
+        rows.forEach(row => {
+          const showRow = catOk && (!q || row.textContent.toLowerCase().includes(q));
+          row.classList.toggle('filter-hidden', !showRow);
+          if (showRow) {
+            rowHits++;
+            totalHits++;
+          }
+        });
+        const showAcc = catOk && rowHits > 0;
+        acc.classList.toggle('filter-hidden', !showAcc);
+        if (showAcc) {
+          accVisibleCount++;
+          if (q || activeCat === cat) acc.open = true;
+          else acc.open = false;
+        }
+      });
+
+      if (moreSection) {
+        moreSection.classList.toggle('filter-hidden', accVisibleCount === 0);
+      }
+
+      emptyEl.classList.toggle('visible', totalHits === 0);
+      if (activeCat === 'all' && !q) {
+        statusEl.textContent = '顯示全部 42 款工具';
+      } else {
+        const label = chips.find(c => c.dataset.filter === activeCat)?.textContent || '';
+        statusEl.textContent = q
+          ? `搜尋「${searchInput.value.trim()}」（${label}）：共找到 ${totalHits} 款工具`
+          : `目前分類：${label}（共 ${totalHits} 款工具）`;
+      }
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeCat = chip.dataset.filter;
+        chips.forEach(c => c.classList.toggle('active', c === chip));
+        applyFilter();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilter);
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      activeCat = 'all';
+      chips.forEach(c => c.classList.toggle('active', c.dataset.filter === 'all'));
+      applyFilter();
+    });
+  })();
   </script>
 
 </body>
