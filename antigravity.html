@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Antigravity 入門實作 — 醫療人員的免費 AI Agent 入口</title>
+  <meta name="description" content="Part 7 延伸實作 — Google Antigravity 桌面版從下載、Knowledge Work 介面選擇、安全權限設定、六個常用操作到三個醫療人員零門檻實戰範例。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Google Antigravity 入門實作 — 醫療人員的免費 AI Agent 入口">
+  <meta property="og:description" content="Part 7 延伸實作 — Google Antigravity 桌面版從下載、Knowledge Work 介面選擇、安全權限設定到三個醫療人員零門檻實戰範例。">
+  <meta property="og:url" content="https://workshop.tingyudeco.com/antigravity.html">
+  <meta property="og:image" content="https://workshop.tingyudeco.com/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://workshop.tingyudeco.com/antigravity.html">
+  <meta name="author" content="曾婷玉醫師（衛生福利部台中醫院 感染科）">
+  <meta name="copyright" content="© 2026 衛生福利部台中醫院 感染科 曾婷玉醫師">
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Google Antigravity 入門實作 — 醫療人員的免費 AI Agent 入口",
+    "description": "Part 7 延伸實作 — Google Antigravity 桌面版從下載、Knowledge Work 介面選擇、安全權限設定到三個醫療人員零門檻實戰範例。",
+    "url": "https://workshop.tingyudeco.com/antigravity.html",
+    "inLanguage": "zh-TW",
+    "learningResourceType": "教學頁面",
+    "educationalLevel": "入門",
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "醫療人員"
+    },
+    "isAccessibleForFree": true,
+    "author": {
+      "@type": "Person",
+      "name": "曾婷玉",
+      "honorificSuffix": "醫師",
+      "jobTitle": "感染科醫師",
+      "affiliation": {
+        "@type": "Hospital",
+        "name": "衛生福利部台中醫院"
+      },
+      "url": "https://workshop.tingyudeco.com/about.html"
+    },
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "AI Workshop — 醫療人員的 AI 工作坊",
+      "url": "https://workshop.tingyudeco.com/"
+    }
+  }
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L05KFZJS9L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L05KFZJS9L');
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo"><span class="logo-icon">✏️</span> AI Workshop</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="開啟選單">☰</label>
+      <nav class="site-nav">
+        <a href="index.html">首頁</a>
+        <a href="index.html#core">基礎必修</a>
+        <a href="index.html#create">創作應用</a>
+        <a href="index.html#advanced" class="active">進階實戰</a>
+        <a href="index.html#extras">番外工具</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-badge">Part 7 延伸</div>
+    <h1>Google Antigravity 入門實作</h1>
+    <p>免費開跑第一個 AI Agent — 免開終端機，從安裝、選資料夾到完成醫療日常任務</p>
+    <div class="squiggle"></div>
+  </div>
+
+  <main class="container">
+
+    <!-- ─── 本頁重點 ─── -->
+    <div class="box-tip page-summary">
+      <strong><img class="doodle-ico" src="images/icons/notepad.png" alt="">本頁重點</strong>
+      <ul style="margin: 0.5rem 0 0;">
+        <li><strong>這頁教什麼：</strong><a href="ai-agent.html">Part 7 — AI Agent 實作</a>的免費實作入口。不談工程師專用的程式開發功能，只講醫療人員用得到的重點：安裝與選擇精簡介面、設定安全工作資料夾與權限、六個常用操作、三個零門檻實戰範例，以及把偏好存成常駐規則（Rules）。</li>
+        <li><strong>適合誰：</strong>已讀過 Part 7 觀念、沒有訂閱 Claude Pro 或 ChatGPT Plus，想用個人 Google 帳號免費體驗本機 AI Agent 的醫療人員。</li>
+        <li><strong>注意：</strong>工作資料夾與內建瀏覽器都<strong>絕對不可接觸病人資料、病歷或院內醫療系統</strong>；權限請維持 <code>Default</code> 或 <code>Request Review</code>，切勿開啟 <code>Turbo</code>。</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="目錄">
+      <ol>
+        <li><a href="#why-antigravity">為什麼先用 Antigravity 試手感</a></li>
+        <li><a href="#setup">第一次啟動：四步驟安全開工</a></li>
+        <li><a href="#permissions">四種權限預設怎麼選</a></li>
+        <li><a href="#six-actions">非工程師只要記住這六個操作</a></li>
+        <li><a href="#hands-on">三個醫療人員零門檻實作</a></li>
+        <li><a href="#safety">醫療人員的四條防線</a></li>
+      </ol>
+    </nav>
+
+    <div class="box-danger">
+      <h4><img class="doodle-ico" src="images/icons/shield.png" alt="">3 秒安全檢查</h4>
+      <p style="margin: 0;"><strong>有沒有病人資料？會不會給病人看？我能不能負責？</strong>— Antigravity 會直接讀寫你指定資料夾裡的檔案，也能操作內建瀏覽器，開始前先過這三關，細節見 <a href="ai-safety.html">Part 3 — AI 安全與隱私</a> 與 <a href="ai-agent.html#safety">Part 7 — 安全與責任</a>。</p>
+    </div>
+
+    <!-- ─── Why Antigravity ─── -->
+    <section id="why-antigravity">
+      <h2><img class="doodle-ico" src="images/icons/rocket.png" alt="">為什麼先用 Antigravity 試手感</h2>
+      <p>在 Part 7 介紹的三個代表性本機 Agent 工具中，Claude Code 需要付費訂閱，Codex 額度與 ChatGPT 方案連動；而 <strong>Google Antigravity</strong> 只要有個人 Google 帳號即可下載免費版開始使用，特別適合想先體驗「讓 AI 直接動手做」卻還沒打算付費訂閱的醫療人員。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 依 <a href="https://antigravity.google/" target="_blank" rel="noopener">Google Antigravity 官方文件</a>整理；方案、額度與介面持續變動，以官方頁面顯示為準。</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <strong>免費個人帳號即可入門</strong>
+          <p>個人 Google 帳號提供每週刷新的基礎額度（模型以入門款為主）；若日後有重度需求，再搭配 Google AI 付費方案即可擴充額度與進階模型。</p>
+        </div>
+        <div class="card">
+          <strong>獨立桌面 App，免碰終端機</strong>
+          <p>新版 Antigravity 2.0 提供獨立桌面應用程式（支援 Windows、macOS、Linux），不必面對密密麻麻的程式碼編輯器，也不必自己安裝複雜的開發環境。</p>
+        </div>
+        <div class="card">
+          <strong>專為非工程師設計的精簡介面</strong>
+          <p>首次啟動可選擇 <strong>Knowledge Work（知識工作）</strong>配置，把介面聚焦在對話、閱讀、寫作與檔案整理，隱藏工程師才用得到的程式碼差異與終端機面板。</p>
+        </div>
+        <div class="card">
+          <strong>不只改檔案，還內建瀏覽器</strong>
+          <p>除了讀寫你資料夾裡的文件、PDF 與 HTML 網頁，Antigravity 也內建受控的瀏覽器，可直接開啟你剛做好的網頁檢視排版，或協助執行重複性的網頁查詢與整理工作。</p>
+        </div>
+      </div>
+
+      <div class="analogy">
+        <strong>本站的真實案例：</strong>AI Workshop 的網站骨架是用 Claude Code 建置的，而 <a href="flow-tools.html">Part 6 延伸 — Flow Tools 42 款創意工具圖鑑</a>則是實際用 Antigravity 操控內建瀏覽器，在已登入的 Google Flow 頁面裡逐款測試、截圖、轉檔，再寫進網頁並整理成部落格文章完成的。Agent 不只能寫文字，也能當你的雙手處理大量重複性數位工作。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Setup ─── -->
+    <section id="setup">
+      <h2><img class="doodle-ico" src="images/icons/download.png" alt="">第一次啟動：四步驟安全開工</h2>
+      <p>第一次安裝與設定只要約 5 分鐘，重點在於一開始就把<strong>工作範圍</strong>與<strong>權限邊界</strong>劃清楚：</p>
+
+      <div class="card" style="border-left: 4px solid var(--primary);">
+        <span class="step-badge">Step 1</span> <strong>下載並登入桌面應用程式</strong>
+        <p style="margin-top: 0.5rem;">前往 <a href="https://antigravity.google/" target="_blank" rel="noopener">antigravity.google ↗</a> 下載對應作業系統（Windows／macOS／Linux）的桌面版應用程式。安裝完成後以個人 Google 帳號登入（會開啟瀏覽器完成授權）。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--success);">
+        <span class="step-badge">Step 2</span> <strong>介面配置選擇「Knowledge Work」</strong>
+        <p style="margin-top: 0.5rem;">首次開啟會請你挑選工作型態：寫作、整理文獻、製作衛教簡報網頁請選 <strong>Knowledge Work（知識工作）</strong>，版面最乾淨；<code>Software Engineering</code> 則會展開較多程式開發面板。日後皆可於設定調整，不必擔心選錯。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--warning);">
+        <span class="step-badge">Step 3</span> <strong>建立專用練習資料夾當 Workspace</strong>
+        <p style="margin-top: 0.5rem;">先在電腦裡開一個全新、乾淨的資料夾（例如 <code>ai-practice</code>），從 Antigravity 左側欄的 <strong>Projects</strong> 開啟這個資料夾。<strong>切勿直接開啟桌面、下載資料夾或院內雲端同步資料夾</strong> — 裡頭可能混著你忘記清理的公務或敏感檔案。</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--danger);">
+        <span class="step-badge">Step 4</span> <strong>檢查 Settings 權限維持安全預設</strong>
+        <p style="margin-top: 0.5rem;">點開左側欄底部的 <strong>Settings</strong>，確認終端機沙盒（Terminal Sandbox）為開啟狀態，權限預設維持 <strong>Default</strong> 或 <strong>Request Review</strong>，這樣就完成安全開工準備。</p>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Permissions ─── -->
+    <section id="permissions">
+      <h2><img class="doodle-ico" src="images/icons/shield.png" alt="">四種權限預設怎麼選</h2>
+      <p>Antigravity 內建<strong>沙盒（Terminal Sandbox）</strong>與細部權限控管：預設情況下，Agent 執行的指令被限制在「你開啟的工作資料夾」內，且預設沒有對外網路權限；凡是要存取資料夾以外的檔案或連線網路，系統會暫停並請你確認。衝突時一律遵守<strong>「拒絕（Deny）&gt; 詢問（Ask）&gt; 允許（Allow）」</strong>的優先順序。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>權限預設</th>
+              <th>運作方式</th>
+              <th>醫療人員建議</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Request Review</strong></td>
+              <td>執行指令或跨出邊界前逐一跳出視窗請你核准</td>
+              <td>✅ <strong>最保守</strong>，第一次使用或處理外來 PDF 時推薦</td>
+            </tr>
+            <tr>
+              <td><strong>Default（預設值）</strong></td>
+              <td>指令在沙盒內執行（限工作資料夾、預設無網路）；需要跨出邊界或連網時先詢問你</td>
+              <td>✅ <strong>日常最推薦</strong>，兼顧效率與安全邊界</td>
+            </tr>
+            <tr>
+              <td><strong>Auto</strong></td>
+              <td>預設於沙盒內執行，需跨出時由系統自動評估核准</td>
+              <td>⚠️ 熟悉工具運作且資料夾完全乾淨時再考慮</td>
+            </tr>
+            <tr>
+              <td><strong>Turbo</strong></td>
+              <td>關閉終端機沙盒，開放完整檔案與網路權限且不詢問</td>
+              <td>❌ <strong>不建議使用</strong> — 等同拆除煞車，誤刪檔案或遇提示注入時無從攔截</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box-tip">
+        <strong>跟 Gemini App 差在哪？</strong>兩者同屬 Google 體系，差別在於「活動範圍」：Gemini 網頁／手機 App 以對話為主，只看得到你主動貼上或上傳的內容；Antigravity 則能在你指定的資料夾裡直接讀寫多個檔案、產生完整網頁與報表，並透過內建瀏覽器幫你預覽結果。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Six Actions ─── -->
+    <section id="six-actions">
+      <h2><img class="doodle-ico" src="images/icons/mouse.png" alt="">非工程師只要記住這六個操作</h2>
+      <p>Antigravity 針對工程師提供了 CLI、多 Agent 協作與開發者外掛，但醫療人員日常使用<strong>完全不需要學那些功能</strong>。把下面六個動作記起來，就足以應付絕大多數文書、文獻與衛教工作：</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <strong>1. 左側 Projects 切換資料夾</strong>
+          <p>不同主題各開一個資料夾（例如「衛教簡報」「讀書會文獻」），透過左側 Projects 切換，彼此資料不會混雜。</p>
+        </div>
+        <div class="card">
+          <strong>2. 直接拖放檔案與截圖</strong>
+          <p>把公開文獻 PDF、參考圖片或草稿直接拖進對話框，或用剪貼簿貼上截圖，它就能立刻讀取並分析。</p>
+        </div>
+        <div class="card">
+          <strong>3. 輸入 <code>@</code> 精準指定對象</strong>
+          <p>在對話框打 <code>@</code>，可以從選單直接挑資料夾裡的某份檔案、某個子資料夾或已存好的規則，避免它讀錯檔案。</p>
+        </div>
+        <div class="card">
+          <strong>4. 輸入 <code>/</code> 叫出快捷流程</strong>
+          <p>最實用的兩個快捷指令：<code>/plan</code>（請它先列出詳細步驟計畫，你確認方向後再動手）與 <code>/browser</code>（請內建瀏覽器幫忙查網頁、預覽網頁或操作網頁表單）。</p>
+        </div>
+        <div class="card">
+          <strong>5. 看懂「確認視窗」再按允許</strong>
+          <p>當畫面跳出權限確認時，先看一眼它打算執行什麼動作、影響哪個路徑；合理再按允許，發現它想碰任務以外的檔案就拒絕並問原因。</p>
+        </div>
+        <div class="card">
+          <strong>6. 一個任務，開一個新對話</strong>
+          <p>左上角點 <strong>New Conversation</strong> 即可開新對話。換任務就重開，避免對話過長導致它忘記前面的規則或回應變慢。</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Hands-on ─── -->
+    <section id="hands-on">
+      <h2><img class="doodle-ico" src="images/icons/sparkle.png" alt="">三個醫療人員零門檻實作</h2>
+      <p>以下三個練習都只需要剛剛建立的 <code>ai-practice</code> 空資料夾，完全不涉及病人資料，貼上即可執行：</p>
+
+      <h3>實作一：衛教文字稿 → 單一 HTML 互動簡報頁</h3>
+      <p>把衛教重點變成可直接在瀏覽器打開、可列印、也能用手機閱讀的單一網頁檔，做完再搭配 <a href="share-webpage.html">番外 — 把網頁分享給別人</a> 或 <a href="github-pages.html">GitHub Pages</a> 分享出去。</p>
+      <div class="prompt-block">
+        <div class="prompt-label">Antigravity 實作一 — 製作衛教互動簡報頁</div>
+        <div class="prompt-content">/plan
+請在目前的工作資料夾建立一個單一 HTML 檔案（檔名：hand-hygiene-slides.html），把下面的衛教文字稿做成給長輩與家屬看的互動簡報網頁。
+
+要求：
+- 6 到 8 頁，每頁一個重點，字體放大、高對比、手機與電腦都能順暢閱讀
+- 提供「上一頁／下一頁」按鈕與鍵盤方向鍵切換，並支援 Ctrl+P 列印成紙本講義
+- 全程使用繁體中文與台灣醫療慣用語
+- 嚴格依照我提供的文字稿，不可自行增補未提及的醫療建議或數據
+
+驗收標準：建立完成後，請檢查沒有語法錯誤，並用清單回報每一頁的標題讓我確認。
+
+【衛教文字稿貼在這裡】<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
+      </div>
+
+      <h3>實作二：多篇英文文獻 PDF → 繁中比較表</h3>
+      <p>先將 3 到 5 篇公開下載的英文期刊 PDF 放進 <code>ai-practice</code> 資料夾，再直接下達目標與驗收條件（可搭配 <code>@</code> 指定檔名）：</p>
+      <div class="prompt-block">
+        <div class="prompt-label">Antigravity 實作二 — 批次整理文獻比較表</div>
+        <div class="prompt-content">請讀取目前工作資料夾裡的所有英文文獻 PDF，幫我整理成一份繁體中文比較表，另存為 literature-summary.md（同時產出同內容的 CSV 檔方便我用 Excel 開啟）。
+
+表格欄位：
+1. 作者與年份
+2. 研究設計與收案族群
+3. 主要介入或比較方式
+4. 主要結果（保留原始數值與單位）
+5. 作者結論與研究限制
+
+驗收標準：
+- 所有數值必須出自原文，不可自行推算或補齊；原文未提及的欄位一律填「未提及」
+- 產出檔案後，順便列出哪幾篇文獻有掃描模糊或難以判讀的段落，提醒我人工複查。<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
+      </div>
+
+      <h3>實作三：把常用規則存成 Rules，免去每次重講</h3>
+      <p>延續 <a href="ai-agent.html#agent-concepts">Part 7「新進人員手冊（Rules）vs 科內 SOP（Skills）」</a>的觀念：在 Antigravity 裡，放在工作資料夾的 <code>AGENTS.md</code>（或左側 <strong>Skills &amp; Customizations</strong> 管理的規則檔）每次開新對話都會自動生效。你不必自己手寫設定檔，直接請它幫你建立即可：</p>
+      <div class="prompt-block">
+        <div class="prompt-label">Antigravity 實作三 — 建立專案常駐規則（AGENTS.md）</div>
+        <div class="prompt-content">請在目前的工作資料夾建立一份 AGENTS.md 規則檔，作為之後所有新對話的常駐原則，內容包含：
+
+1. 語言：一律使用繁體中文與台灣醫療慣用語（例如：點滴、衛教、門診、健保，不使用中國大陸用語）
+2. 查證：絕不編造文獻出處、統計數據、藥品劑量或法規條文；不確定時直接標註「待查證」
+3. 風格：給病人看的衛教文字控制在國中生可理解的程度；給醫療人員的整理則保留專業術語並附英文原名
+4. 驗收：每次產出檔案後，簡要列出變更了哪些檔案以及需要我人工確認的重點。
+
+建立完成後，把檔案內容印給我看一遍讓我確認。<button class="copy-btn" onclick="copyPrompt(this)">📋 複製</button></div>
+      </div>
+
+      <div class="box-tip">
+        <strong>Rules 跟 Skills 什麼時候分開用？</strong><br>
+        <strong>Rules（規則）</strong>放的是「每次都要遵守的原則與紅線」（例如語言、語氣、禁編數據）；<strong>Skills（技能）</strong>放的是「重複執行的多步驟 SOP」（例如每次晨會讀書會固定要做的 5 個整理步驟）。初學先把 Rules 建好，就已經能省下大半重複溝通的時間。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- ─── Safety ─── -->
+    <section id="safety">
+      <h2><img class="doodle-ico" src="images/icons/warning.png" alt="">醫療人員的四條防線</h2>
+      <p>免費版與付費版的安全原則完全相同，操作 Antigravity 時請務必守住以下四條界線：</p>
+
+      <div class="box-danger">
+        <ul style="margin: 0;">
+          <li><strong>工作資料夾零病歷：</strong>凡含病人姓名、病歷號、身分證字號、檢驗數值或臨床影像的檔案，絕對不要放進 Antigravity 開啟的資料夾，也不貼進對話框。</li>
+          <li><strong>不開 Turbo、不拆沙盒：</strong>權限維持 <code>Default</code> 或 <code>Request Review</code>。權限詢問是防止誤刪與防範提示注入攻擊（Prompt Injection）的最後一道防線。</li>
+          <li><strong>內建瀏覽器不登公務與醫療系統：</strong>使用 <code>/browser</code> 功能時，切勿登入院內 HIS、PACS、公務信箱或含有個資的後台；僅限公開網頁或不含個資的個人創作帳號。</li>
+          <li><strong>專業驗收不可外包：</strong>AI 生成的文獻摘要、數值與衛教建議都可能出現遺漏或錯誤，用於教學、發表或病人溝通前，務必親自逐項核對原文。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─── Now Do This ─── -->
+    <div class="box-success">
+      <strong><img class="doodle-ico" src="images/icons/target.png" alt="">現在就做（10 分鐘）：</strong>前往 <a href="https://antigravity.google/" target="_blank" rel="noopener">antigravity.google</a> 下載桌面版，開一個全新的 <code>ai-practice</code> 空資料夾，先執行上面的<strong>「實作三（建立 AGENTS.md）」</strong>，再開一個新對話執行<strong>「實作一（衛教簡報網頁）」</strong>。親眼看到新對話自動遵守你剛剛寫的規則並產出可點開的網頁，就真正跨進 AI Agent 的門檻了。
+    </div>
+
+    <div class="nav-links">
+      <a href="ai-agent.html" class="nav-link">← Part 7 — AI Agent 實作</a>
+      <a href="index.html" class="nav-link">回目錄</a>
+      <a href="notebooklm.html" class="nav-link">番外 — Gemini Notebook 文獻 →</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">© 2026 衛生福利部台中醫院 感染科 曾婷玉醫師 — AI Workshop</div>
+      <div class="footer-license">教材授權 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a> — 非商業使用可分享與改作，須署名並以相同授權釋出 · <a href="about.html">關於本站與授權</a></div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/doctor_tingyu/" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg> IG</a>
+        <a href="https://tingyudeco.com" target="_blank">作品集 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  function copyPrompt(btn) {
+    const content = btn.parentElement;
+    const text = content.textContent.replace('📋 複製', '').replace('✓ 已複製', '').trim();
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '✓ 已複製';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = '📋 複製';
+        btn.classList.remove('copied');
+      }, 2000);
+    });
+  }
+  </script>
+
+</body>
+</html>

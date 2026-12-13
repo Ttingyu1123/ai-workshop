@@ -11,6 +11,7 @@
 - `google-flow.html` - Part 6, Google Flow.
 - `flow-tools.html` - Part 6 extension, Flow Tools 42-tool catalog & magazine gallery.
 - `ai-agent.html` - Part 7, AI Agent.
+- `antigravity.html` - Part 7 extension, Google Antigravity beginner hands-on guide (free desktop Agent entry).
 - `notebooklm.html`, `ai-transcribe.html`, `capcut.html`, `canva.html`, `github-pages.html`, `prompt-builder.html` - extra tools.
 - `style.css` - shared doodle design system and print styles.
 - `images/<page>/` - page-specific images. Use ASCII slugs.
