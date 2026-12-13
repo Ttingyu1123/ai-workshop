@@ -107,8 +107,9 @@
         <li><a href="#nb3-tools">Nano Banana 3 新工具（8 款圖文實測）</a></li>
         <li><a href="#image-tools">原有 Image 圖像類（8 款圖文實測）</a></li>
         <li><a href="#prompting-tools">Prompting 提示詞類（5 款圖文實測）</a></li>
+        <li><a href="#video-tools">Video 影片類（10 款圖文實測）</a></li>
         <li><a href="#layers-101">觀念充電：圖層是什麼</a></li>
-        <li><a href="#more-tools">其餘 21 款查閱目錄（折疊）</a></li>
+        <li><a href="#more-tools">Experimental 實驗類（11 款查閱目錄）</a></li>
         <li><a href="#triage">任務分流：Flow vs. Canva vs. CapCut</a></li>
       </ol>
     </nav>
@@ -776,6 +777,249 @@
 
     <hr class="section-divider">
 
+    <!-- ─── Video Tools (10) ─── -->
+    <section id="video-tools" data-cat-section="video">
+      <h2><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片後製與特效類（10 款）</h2>
+      <p>除了 Transition Machine 會呼叫 AI 影片模型生成轉場外，其餘 9 款皆在瀏覽器端完成運算（<strong>不耗 credits</strong>），涵蓋加字卡、手繪標註、橫轉直、多段粗剪與風格濾鏡。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 以下 10 款皆以 720p 衛教短片於電腦網頁版逐款實測（點擊圖片放大檢視並左右切換）。</p>
+
+      <div class="tool-gallery">
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-shader-effects.webp" alt="Shader Effects 三欄介面：左側列出 LUT、Ghost、Split、Zoom、Mosaic、Oil、Halftone、ASCII、Dither、VHS 十款即時濾鏡縮圖，中央預覽洗手影片套用 Halftone 網點效果，右側為 Finishing 九組調色滑桿與 Capture Frame、Export mp4 按鈕" loading="lazy">
+            <figcaption>Shader Effects — 10 款即時 WebGL 濾鏡＋9 組調色滑桿，支援 Export mp4 與擷取停格</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Shader Effects</div>
+            <p class="tool-mag-sub">幫影片套 10 種即時著色器濾鏡（油畫、網點、VHS、ASCII 等）與 9 組 Finishing 調色，快速做出片頭風格化視覺。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（MP4／停格）</span>
+              <span class="tool-pill highlight-pill">純前端・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 Replace 匯入專案短片 → 左側挑濾鏡（LUT／Ghost／Split／Zoom／Mosaic／Oil／Halftone／ASCII／Dither／VHS）並微調專屬 Shader Tuning 參數 → 右側可開 Colorize 漸層或調整 Bloom／曝光／對比／色溫／暈影。</li>
+                <li><strong>② 匯出與限制：</strong><strong>Export mp4</strong>（實測 1280×720、H.264、30fps）與 <strong>Capture Frame</strong> 皆直接存回 Flow 專案媒體庫，無本機檔案格式選單（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合做衛教片「片頭 2 秒過場」或「舊觀念回憶畫面（VHS／黑白網點）」，正式示範醫療動作時建議關濾鏡保持畫面清晰。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-type-overlays.webp" alt="Type Overlays 介面：女醫師診間影片下方壓上清晰粗體繁中標題「勤洗手・守護健康」，下方時間軸顯示文字條區間，右側 Design 分頁顯示 Google Sans、Bold、56px、九宮格定位與 Animate 分頁" loading="lazy">
+            <figcaption>Type Overlays — 女醫師短片下方疊加繁中動態標題「勤洗手・守護健康」，九宮格定位不遮臉</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Type Overlays</div>
+            <p class="tool-mag-sub">在現成影片上加多層動態標題字卡，九宮格定位＋時間軸控制出現時機，衛教短片壓大標題最省事。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">繁中清晰・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 Import Media 載入影片 → 右上輸入繁中文字（可 `+ Add Text` 疊多層）→ <strong>Design</strong> 調字型（15 款）、字級、顏色與九宮格定位（避開臉部選中下），<strong>Animate</strong> 選 5 種轉場＋4 種動態（Stack／Wave／Wiggle／Shuffle）並拖拉底部時間軸區間。</li>
+                <li><strong>② 匯出與限制：</strong>繁體中文渲染零錯字；按 <strong>Render Video</strong> 在瀏覽器端算圖後自動存回 Flow 媒體庫（算圖時勿切換分頁），無本機下載鈕（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>非常適合給 5–8 秒單段片加「大字重點標題」；若是整支 60 秒逐句對嘴字幕，交給 <a href="capcut.html">CapCut</a> 自動語音上字幕還是快得多。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-pixelbento.webp" alt="pixelBento 介面：左側 Monitor 預覽洗手影片套用 BLUMI 光暈與 RETORO 像素復古效果，右側為彩色硬體旋鈕機架（DYUTON、BLUMI、GURICHU、PIKUSORI、RETORO）與頂部 MIX 滑桿及 RECORD AUTOMATION 按鈕" loading="lazy">
+            <figcaption>pixelBento — 13 款日式硬體效果器旋鈕自由疊加，還能邊播邊錄旋鈕自動化</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">pixelBento</div>
+            <p class="tool-mag-sub">lo-fi／復古像素硬體效果機架（13 款模組自由疊加），支援邊播邊錄旋鈕變化，做出雜誌風動態視覺。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（影片／停格）</span>
+              <span class="tool-pill">支援圖與片・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 REPLACE MEDIA 載入圖片或影片 → 在右側 13 款模組（DYUTON、BLUMI、GURICHU、PIKUSORI、RETORO、ANAROGU 等）開關並轉旋鈕，頂部 MIX 控總強度 → 進階可按 <strong>RECORD AUTOMATION</strong> 邊播邊錄旋鈕動態。</li>
+                <li><strong>② 匯出與限制：</strong><strong>EXPORT</strong> 與 <strong>CAPTURE FRAME</strong> 皆直接算圖存回 Flow 媒體庫，無本機格式選單（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合做醫學研討會／講座宣傳短片的復古片頭或背景氛圍片，不建議套在需要精準看清細節的臨床衛教畫面。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-poster-designer.webp" alt="Poster Designer 介面：深藍綠底直式畫布疊加「勤洗手・保健康」標題、女醫師診間影片與「每日健康衛教・守護全家人」副標，下方為四層 8 秒時間軸，右側 Animate 分頁顯示九宮格即時繁中動態預覽卡" loading="lazy">
+            <figcaption>Poster Designer — 4 圖層直式動態衛教海報，支援 A4／A3 尺寸與 9 格繁中動態預覽</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Poster Designer</div>
+            <p class="tool-mag-sub">從零搭「多層動態圖文海報」：疊加影片、去背主體與動態繁中標題，整合 8 秒時間軸與印刷比例。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（動態／靜態）</span>
+              <span class="tool-pill highlight-pill">繁中支援・含 A4／A3</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>先點 Canvas 設比例（16:9／9:16／4:5／1:1／A4／A3 等）與底色 → 點畫布右上圖片鈕匯入影片或照片（媒體層還內建 <strong>Extract Subject 主體去背</strong>與 16 種混合模式）→ 用 LAYERS <code>+</code> 加繁中文字層，在 Design／Animate 調動效與 8 秒時間軸。</li>
+                <li><strong>② 匯出與限制：</strong>畫布右上 <code>↓</code> 輸出 8 秒動態海報、相機圖示 <strong>Capture Frame</strong> 存靜態 PNG，皆直存 Flow 媒體庫。實測小避雷：匯入影片請點畫布右上圖片鈕，從左下 LAYERS <code>+</code> → Media 匯影片偶遇 CORS 錯誤（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>跟 Type Overlays 的分工：想把「一段影片＋上下色塊標題」做成直式 IG／候診區看板動態海報，就用 Poster Designer。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-video-sketch.webp" alt="Video Sketch 介面：洗手微距影片疊加暖黃色繁中標註「徹底搓洗 20 秒！」，下方為 8 秒時間軸，右側顯示 Sketch／Text 圖層按鈕、14 色調色盤、九宮格定位與文字進場效果預覽" loading="lazy">
+            <figcaption>Video Sketch — 影片上手繪標註＋繁中重點字層，支援 Draw In 手繪線條動畫</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Video Sketch</div>
+            <p class="tool-mag-sub">在影片上直接手繪箭頭、圈重點並疊加文字提示，手繪線條還能套 Draw In 逐筆畫出的動態效果。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">衛教圈重點首選・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>Import Media 載入影片 → 按 <strong>Add Sketch</strong> 用 14 色筆刷（可自訂色、粗細 1–20px、橡皮擦）直接在畫面上畫箭頭／圈重點，選 <strong>Draw In</strong> 或 Jitter 動態 → 按 <strong>Add Text</strong> 加繁中標註，並在底部時間軸拖拉各層出現區間。</li>
+                <li><strong>② 匯出與限制：</strong>繁中文字完整支援；按 <strong>Render Video</strong> 於瀏覽器端合成後存回 Flow 媒體庫（算圖時勿切分頁），無格式選單（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>教病人辨認「洗手易漏洗的指縫與大拇指」「吸藥器按壓位置」「傷口觀察重點」時，直接圈起來加個箭頭比講十句話更直覺。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-transition-machine.webp" alt="Transition Machine 介面：上方 CLIP ONE 顯示女醫師影片首尾幀、中間為鏡頭下移至洗手泡沫的 TRANSITION DESCRIPTION、下方 CLIP TWO 顯示洗手影片首尾幀，底部有 LITE 與 4S、6S、8S 秒數選項" loading="lazy">
+            <figcaption>Transition Machine — 兩段衛教片之間用 AI 自動生成無縫運鏡轉場（支援 LITE 4S／6S／8S）</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Transition Machine</div>
+            <p class="tool-mag-sub">把兩段獨立影片放進 Clip One／Clip Two，用一句話描述運鏡，AI 自動生成中間 4–8 秒無縫銜接轉場。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill">消耗影片點數（Lite）</span>
+              <span class="tool-pill">4s／6s／8s 可選</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>分別載入 <strong>CLIP ONE</strong>（自動顯示首尾幀）與 <strong>CLIP TWO</strong> → 中間輸入英文轉場運鏡描述（或讓系統自動起草）→ 底部選轉場長度（4S／6S／8S，預設 Lite 檔）→ 按 Generate Transitions 生成中間銜接片段。</li>
+                <li><strong>② 匯出與限制：</strong>是 10 款影片工具中<strong>唯一消耗 AI 影片點數</strong>的工具；連續大量操作 Flow 工具時偶爾會觸發 Google 防機器人檢查，遇錯誤提示稍候重試即可（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>用在「醫師講解完 → 鏡頭順暢下移切進手部洗手特寫」這類高質感銜接；日常衛教片其實用一般硬切／淡入淡出就夠，省點數留給關鍵轉場即可。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-weirdcore.webp" alt="Weirdcore 介面：上方預覽洗手影片套用 Blocks 網格散射與 Drift 色彩波紋故障特效，中間為可調整順序的 Effect Stack 與 Random 鈕，下方列出十款故障美學濾鏡圖示" loading="lazy">
+            <figcaption>Weirdcore — 10 款故障美學效果自由堆疊（Effect Stack），支援 Random 抽隨機配方</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Weirdcore</div>
+            <p class="tool-mag-sub">Google Creative Lab 出品的故障美學特效台，10 種扭曲／殘影／網格特效可自由疊加或一鍵 Random 抽配方。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（預覽可另存）</span>
+              <span class="tool-pill highlight-pill">純前端・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 Import Video 載入影片 → 在下方 10 款效果（Fry、Cutter、Smooth、Tape、Emboss、Shake、Blocks、Drift、Melt、Echo）點選並用 <code>+ Add Effect</code> 疊進 Effect Stack，微調各層滑桿或直接按 <strong>Random</strong> 抽配方。</li>
+                <li><strong>② 匯出與限制：</strong>純瀏覽器端 WebGL 算圖（實測 8 秒片約 10 秒完成，0 點數），算完彈出預覽視窗可點 <strong>Save to Gallery</strong> 存回媒體庫，亦可透過播放器選單下載（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>視覺刺激較強，適合創意短片或「錯誤迷思／警報感」短暫 1 秒轉場；對光敏或年長觀眾的正式衛教內容請避免過度閃爍。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-video-resizer.webp" alt="Video Resizer 介面：左側將橫式 16:9 女醫師診間短片以 FILL 模式裁滿轉成直式 9:16 畫面，右側顯示 Active Media 資訊、Output Ratio 9:16 與 FILL、FIT、RESET 三顆對齊鈕" loading="lazy">
+            <figcaption>Video Resizer — 16:9 橫式衛教片一鍵轉 9:16 直式短影音（FILL 滿版不留黑邊）</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Video Resizer</div>
+            <p class="tool-mag-sub">三步驟把同一支影片轉成任意平台比例（9:16／16:9／1:1／4:5／21:9／自訂像素），橫轉直免重剪。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">多平台改比例必備・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>Import Media 載入影片（右側顯示原解析度與秒數）→ <strong>Output Ratio</strong> 選目標比例（6 種預設，選 Custom 可自填寬高像素）→ <strong>Alignment</strong> 選 <strong>FILL</strong>（等比裁滿無黑邊）或 <strong>FIT</strong>（完整保留畫面、上下補黑邊）→ 按 Export Video。</li>
+                <li><strong>② 匯出與限制：</strong>純前端轉換不耗點數，自動同步存回 Flow 媒體庫（無本機直接下載鈕，FIT 模式黑邊不可改色；實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>醫院衛教片常需同時放 YouTube（16:9）、IG Reels／LINE 影音（9:16）與 FB 貼文（1:1／4:5），生成時把主角放中間，後面用這款一魚三吃最快。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-stringout-creator.webp" alt="Stringout Creator 介面：中央預覽黑底白字繁中章節卡「正確洗手・守護健康」，下方時間軸依序串接洗手片、繁中字卡與女醫師片三段素材，右側提供 16:9、Fill／Fit、Full／Custom 秒數與 Text Style 控制" loading="lazy">
+            <figcaption>Stringout Creator — 多段短片＋繁中章節字卡快速串接粗剪，還能把秒數拉成 0.4s 快閃剪輯</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Stringout Creator</div>
+            <p class="tool-mag-sub">多段影片快速串接粗剪：排順序、插繁中章節字卡、統一比例與單段秒數，不用開剪輯軟體就能出粗剪版。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">繁中字卡支援・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 <code>+ Import</code> 匯入多段 Flow 短片 → 按 <strong>Add text</strong> 插入繁中章節字卡（支援 10 款字型、字級與九宮格定位）→ 右側設統一比例（9:16／16:9／1:1）、Fill／Fit 與長度（Full 完整播畢，或 Custom 設 0.1–10 秒統一節奏；按 Shuffle 可隨機重排）→ 按 Save Stringout。</li>
+                <li><strong>② 匯出與限制：</strong>純前端串接（0 點數）並直接存回 Flow 媒體庫，算完彈出預覽視窗；不支援細部音軌混音或逐句字幕（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>生完 4–5 段衛教分鏡後先用這款 1 分鐘串成完整順序看流暢度，確認節奏沒問題再帶去 <a href="capcut.html">CapCut</a> 配 TTS 旁白與精準字幕。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="video">
+          <figure>
+            <img src="images/google-flow/video-video-granulator.webp" alt="Video Granulator 復古硬體取樣機介面：中央 CRT 掃描線畫面顯示洗手影片，下方為帶 IN／OUT 循環區間的橘色音訊波形與 STOP、PAUSE、PLAY、REC 傳輸鈕，右側為 Granulator、Audio FX、Visual FX 旋鈕與 CRT／GLITCH 開關" loading="lazy">
+            <figcaption>Video Granulator — 把影片當樂器即興演奏的顆粒合成器，帶音訊波形與 CRT／Glitch 開關</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Video Granulator</div>
+            <p class="tool-mag-sub">復古硬體取樣機造型的顆粒合成器：把影片與聲音切成毫秒級顆粒重組、倒放、加回音與 CRT 掃描線，按 REC 錄下即興演出。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（含音訊）</span>
+              <span class="tool-pill">實驗視覺・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點右側 <strong>MEDIA</strong> 載入含聲音的短片 → 在下方橘色波形條拖拉 <code>IN</code>／<code>OUT</code> 循環區間（可選 LOOP 或 BOOM 往返）→ 轉動 Play Speed／Grain Size（毫秒）／Jitter、Audio FX（Reverb／Delay）與 Visual FX（Echo／Smear／CRT FX／Glitch FX）→ 按 <strong>REC</strong> 錄下即興操作，再按一次 REC 停止存檔。</li>
+                <li><strong>② 匯出與限制：</strong>純瀏覽器端即時錄製（0 點數），停止錄影後自動將影音成品存回 Flow 媒體庫（無本機直接下載鈕；實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>偏藝術與實驗音像工具，日常衛教用不到；但若要做衛教 Podcast／活動預告的節奏感片頭，或體驗 AI 時代的互動影音玩具，玩起來超紓壓。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
     <!-- ─── Layers 101 ─── -->
     <section id="layers-101">
       <h2><img class="doodle-ico" src="images/icons/doc2.png" alt="">觀念充電：圖層是什麼</h2>
@@ -798,29 +1042,10 @@
 
     <hr class="section-divider">
 
-    <!-- ─── More Tools (21 Collapsed) ─── -->
+    <!-- ─── More Tools (11 Experimental Collapsed) ─── -->
     <section id="more-tools">
-      <h2>其餘 21 款工具查閱目錄</h2>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下兩類 21 款資訊更新於 2026 年 7 月 — 工具庫會持續增減，以站內顯示為準。需要找特定功能時再點開查閱即可（瀏覽器 <code>Ctrl+F</code> 與上方搜尋框都會自動展開命中）。</p>
-
-      <details class="tool-accordion" data-cat-accordion="video">
-        <summary><span><img class="doodle-ico" src="images/icons/clapper.png" alt="">Video 影片類（10 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Shader Effects</strong></td><td>幫影片套濾鏡特效：10 種預設濾鏡（LUT、Ghost、Split、Zoom、Mosaic 馬賽克、Oil 油畫、Halftone 網點、ASCII 字元畫、Dither 抖色、VHS 錄影帶），每款有專屬 Shader Tuning 參數可微調；另有共通 Finishing 調色面板與 Colorize 開關。成品可 Export mp4（實測 1280×720、H.264、30fps）或 Capture Frame 擷取單張停格（實測 2026-07）</td></tr>
-          <tr><td><strong>Type Overlays</strong></td><td>幫影片加動態文字疊層，右側面板分 Design／Animate 兩頁籤：Design 管字體排印與九宮格定位；Animate 管 5 種進出場轉場＋4 種 Kinetic 動態；底部時間軸可拖拉文字出現區段，完成後 Render Video 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>PixelBento</strong></td><td>lo-fi／glitch 復古畫質特效台（László Gaal 開發）：右側 13 款效果模組可個別開關與旋鈕微調，頂部 MIX 滑桿控整體強度；支援 RECORD AUTOMATION 邊播邊錄旋鈕變化，輸出影片或擷取停格（實測 2026-07）</td></tr>
-          <tr><td><strong>Poster Designer</strong></td><td>圖層式動態海報編輯器：直式畫布上從零疊文字／圖片圖層並在 8 秒時間軸控制出現時機與文字動畫；與 Type Overlays 的分工是「從零搭多層動態海報」vs.「在現成影片上疊字」（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Sketch</strong></td><td>在影片上疊手繪塗鴉與文字：Sketch 塗鴉層與 Text 文字層各自在時間軸拖拉出現區段，筆刷支援 14 色與動態線條效果，Render Video 輸出 — 衛教影片上手繪箭頭、圈重點的首選（實測 2026-07）</td></tr>
-          <tr><td><strong>Transition Machine</strong></td><td>給兩段影片生成無縫轉場：並排 Clip One／Clip Two，用文字描述鏡頭如何從 A 銜接到 B，轉場長度可選 4／6／8 秒，另有省額度的 LITE 模式（實測 2026-07）</td></tr>
-          <tr><td><strong>Weirdcore</strong></td><td>故障美學特效台（Google Creative Lab 出品）：內建 Fry、Cutter、Smooth、Tape、Emboss、Shake、Blocks、Drift、Melt、Echo 共 10 種效果，可用 Effect Stack 疊加或 Random 抽隨機配方，Render 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Resizer</strong></td><td>把影片轉成任意長寬比：載入影片 → 選 Output Ratio（如 9:16）→ 選 FILL（裁滿）或 FIT（保留原比例），Export Video 輸出 — 橫式衛教片轉直式短影音就靠這款（實測 2026-07）</td></tr>
-          <tr><td><strong>Stringout Creator</strong></td><td>多段片段串接粗剪：匯入多段影片排序、統一長寬比與單段秒數（拉到 0.4 秒即快閃剪輯），可 Add Text 插字卡、Shuffle 隨機重排，Save Stringout 輸出（實測 2026-07）</td></tr>
-          <tr><td><strong>Video Granulator</strong></td><td>把影片當「樂器」演奏的復古顆粒合成器：切成毫秒級顆粒重組播放，旋鈕控速度、顆粒大小、抖動與倒放，附音訊／視覺特效，按 REC 錄下即興操作輸出（實測 2026-07）</td></tr>
-        </tbody>
-        </table>
-      </details>
+      <h2>Experimental 實驗類查閱目錄（11 款）</h2>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下 11 款實驗工具為第 3 批待實測區（資訊更新於 2026 年 7 月）— 工具庫會持續增減，以站內顯示為準。需要找特定功能時點開查閱即可（上方搜尋框會自動展開命中）。</p>
 
       <details class="tool-accordion" data-cat-accordion="experimental">
         <summary><span><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款，點擊展開查閱）</span></summary>
