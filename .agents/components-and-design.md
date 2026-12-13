@@ -28,7 +28,10 @@
 - `.box-tip`, `.box-danger`, `.box-success` - callouts.
 - `.site-header` - sticky header using the CSS checkbox menu.
 - `.site-footer` - footer with IG, GitHub, and portfolio links.
-- `.result-compare` - default image comparison/gallery format.
+- `.result-compare` - default image comparison/gallery format (single figure centered; Lightbox supports prev/next buttons and `ArrowLeft`/`ArrowRight`).
+- `.tool-gallery` / `.tool-mag-card` / `.tool-guide` - magazine-style tool catalog cards with 3-part structured teaching guides (`① 怎麼操作 / ② 匯出與限制 / ③ 醫療實戰建議`).
+- `.tool-filter-bar` - sticky category chip filter + live search bar (used on `flow-tools.html`).
+- `.prompt-fold` / `.tool-accordion` - collapsible long prompt blocks and grouped tool accordions.
 
 ## Image Rules
 

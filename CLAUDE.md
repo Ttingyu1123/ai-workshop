@@ -36,7 +36,7 @@
 色彩用 style.css `:root` 的 token（`--primary`／`--secondary`／`--text`／`--success`／`--warning`／`--danger`），不寫死色碼。Base 18px／line-height 1.9；container 900px；斷點 640px／768px（header）。
 
 ### 元件
-`.tool-card`／`.prompt-block`+`copyPrompt()`／`.card`,`.card-grid`／`.analogy`／`.box-tip`,`.box-danger`,`.box-success`／`.result-compare`（見下方）／`.site-header`,`.site-footer`（sticky header+CSS 漢堡選單；footer 無 GitHub icon，作者有未完成專案）。`.box-success`／`.box-tip.page-summary` 用法見 SOP 步驟 5。
+`.tool-card`／`.prompt-block`+`copyPrompt()`／`.card`,`.card-grid`／`.analogy`／`.box-tip`,`.box-danger`,`.box-success`／`.result-compare`（見下方）／`.tool-gallery`+`.tool-mag-card`+`.tool-guide`+`.tool-filter-bar`（雜誌式圖鑑卡＋三段式教學＋分類膠囊與即時搜尋，見 `flow-tools.html`）／`.prompt-fold`（可收合長 Prompt）／`.tool-accordion`／`.site-header`,`.site-footer`（sticky header+CSS 漢堡選單；footer 無 GitHub icon，作者有未完成專案）。`.box-success`／`.box-tip.page-summary` 用法見 SOP 步驟 5。Lightbox 支援上一張／下一張按鈕與鍵盤 `←`/`→` 切換。
 
 ### 圖片擺放規範（預設格式）
 內文圖一律用 `.result-compare` 縮圖 + lightbox，不要放大圖撐版面。Markup／lightbox IIFE 從 `ai-image.html` 頁尾複製（同 `copyPrompt()` 慣例，每頁 `<script>` 重複定義不抽外部 JS）。
@@ -50,7 +50,7 @@
 
 - Header 是**分區錨點導航**：首頁 / 基礎必修(#core) / 創作應用(#create) / 進階實戰(#advanced) / 番外工具(#extras)，指向 index.html 四個 section；作品集連結只在 footer
 - 每頁標自己所屬分區 `.active`：Part 1-3→#core、Part 4-6→#create、Part 7→#advanced、番外頁→#extras
-- 閱讀鏈：Part 1→2→3→4→5→6→7→notebooklm→ai-transcribe→capcut→canva→share-webpage→github-pages→chrome-skills→comfyui→kling
+- 閱讀鏈：Part 1→2→3→4→5→6→7→notebooklm→ai-transcribe→capcut→canva→share-webpage→github-pages→chrome-skills→comfyui→kling（`flow-tools.html` 為 Part 6 延伸旗艦圖鑑頁，由 `google-flow.html` 與 `index.html#create` 連入，不插在主線閱讀鏈中間）
 - **新增課程不要動 header** — 只加 index 卡片和串閱讀鏈；Footer 含署名/授權句/IG/作品集，不放 GitHub
 
 ## 新增頁面 SOP
@@ -90,7 +90,7 @@
 
 - **署名**：衛生福利部台中醫院 感染科 曾婷玉醫師（不放 IG/GitHub/個人網站）。改署名時螢幕 footer 與列印版權行（style.css `@media print`）兩處同步
 - **授權條款**：全站教材採 **CC BY-NC-SA 4.0**（正本 about.html）。改授權須同步四處：(1) 各頁 head `rel="license"` + JSON-LD `license` (2) footer `.footer-license` (3) style.css `body::after` (4) about.html 條款內文
-- **網站最後更新日期**：唯一正本在 style.css `.footer-license::after` 的 `content`（CSS 帶到 21 個教學頁 footer，小工具頁無 footer）。**內容有實質更新的 commit 同步改這個日期**，修錯字／調排版不改。勿改用 JS 抓 `document.lastModified`（GitHub Pages 每次部署全站時間一起刷新）或 GitHub API（課堂同一 NAT IP 會撞每小時 60 次上限）
+- **網站最後更新日期**：唯一正本在 style.css `.footer-license::after` 的 `content`（CSS 帶到 22 個教學頁 footer，小工具頁無 footer）。**內容有實質更新的 commit 同步改這個日期**，修錯字／調排版不改。勿改用 JS 抓 `document.lastModified`（GitHub Pages 每次部署全站時間一起刷新）或 GitHub API（課堂同一 NAT IP 會撞每小時 60 次上限）
 - 不要用 Delius Swash Caps（大寫 I 像 J，對 AI 主題致命）
 - **GA4**：獨立 property `544090519`（`G-L05KFZJS9L`），與 website（532664866）分開，`.env` 的 `GA4_PROPERTY_ID_WORKSHOP` 指向本站
 - og-image.png 與 website repo `public/images/insights/ai-workshop.png` 同一張圖，換圖兩邊同步
