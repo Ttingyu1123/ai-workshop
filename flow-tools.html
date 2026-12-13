@@ -95,8 +95,8 @@
     <div class="box-tip page-summary">
       <strong><img class="doodle-ico" src="images/icons/notepad.png" alt="">本頁重點</strong>
       <ul style="margin: 0.5rem 0 0;">
-        <li><strong>這頁是什麼：</strong><a href="google-flow.html">Part 6 — Google Flow 實戰</a>的延伸圖鑑，收錄站內 Tools 頁籤的 42 款創意小工具（Nano Banana 3 新增 8 款＋原有四類 34 款）與圖層基礎觀念。</li>
-        <li><strong>怎麼讀最輕鬆：</strong>不用一次讀完！先看「醫療人員先試這 6 款」，往下滑圖文卡找靈感；較冷門的 26 款已收合在底部折疊目錄，有需要再點開。</li>
+        <li><strong>這頁是什麼：</strong><a href="google-flow.html">Part 6 — Google Flow 實戰</a>的延伸旗艦圖鑑，完整收錄站內 Tools 頁籤 <strong>42 / 42 全數逐款實測截圖與三段式操作指南</strong>（Nano Banana 3 新增 8 款＋原有四類 34 款）與圖層觀念。</li>
+        <li><strong>怎麼讀最輕鬆：</strong>不用一次讀完！善用下方「分類膠囊＋搜尋框」直接找需求（例如輸「去背」「貼紙」「MP4」「繁中」），點圖可放大並左右鍵瀏覽。</li>
         <li><strong>安全底線：</strong>同 Part 6 — Flow 個人帳號沒有退出模型訓練的開關，病人資料與臉部照片從一開始就不要上傳（詳見 <a href="ai-safety.html">Part 3 — AI 安全與隱私</a>）。</li>
       </ul>
     </div>
@@ -108,8 +108,8 @@
         <li><a href="#image-tools">原有 Image 圖像類（8 款圖文實測）</a></li>
         <li><a href="#prompting-tools">Prompting 提示詞類（5 款圖文實測）</a></li>
         <li><a href="#video-tools">Video 影片類（10 款圖文實測）</a></li>
+        <li><a href="#experimental-tools">Experimental 實驗類（11 款圖文實測）</a></li>
         <li><a href="#layers-101">觀念充電：圖層是什麼</a></li>
-        <li><a href="#more-tools">Experimental 實驗類（11 款查閱目錄）</a></li>
         <li><a href="#triage">任務分流：Flow vs. Canva vs. CapCut</a></li>
       </ol>
     </nav>
@@ -1020,6 +1020,272 @@
 
     <hr class="section-divider">
 
+    <!-- ─── Experimental Tools (11) ─── -->
+    <section id="experimental-tools" data-cat-section="experimental">
+      <h2><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款）</h2>
+      <p>Google Labs 與社群創作者打造的前衛實驗工具：涵蓋 3D 影格雕塑、4D 點雲、360° 環景勘景、三圖混成 Whisk 與骨架追蹤字幕。部分工具依賴外部 CDN 引擎或攝影機，穩定度不如前面四類，但非常適合作為視覺彩蛋與靈感實驗。</p>
+      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 資訊更新於 2026 年 12 月 — 以下 11 款均於電腦網頁版逐款實測介面與輸出行為（涉及攝影機／人臉的 2 款僅驗介面不拍真人臉孔）。</p>
+
+      <div class="tool-gallery">
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-frame-deconstructor.webp" alt="Frame Deconstructor 等角視圖介面：洗手短片被逐格展開成 3D 層疊紙片雕塑，右側控制欄顯示 Z-DEPTH SPREAD 680px、SHEAR OFFSET 80px、PLAYBACK 與 ANIMATION 選項，上方有 RECORD SCENE 錄影鈕" loading="lazy">
+            <figcaption>Frame Deconstructor — 洗手短片逐格展開成美術館感 3D 層疊雕塑，純前端零點數錄影</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Frame Deconstructor</div>
+            <p class="tool-mag-sub">把影片逐格拆解並沿 Z 軸錯開疊成 3D 立體雕塑，可切等角／正面／側面視角並加上律動動畫錄成短片。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（RECORD SCENE）</span>
+              <span class="tool-pill highlight-pill">純前端・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 <strong>PICK VIDEO FROM GALLERY</strong> 匯入短片（最多 5 支）→ 調右側 <strong>Z-DEPTH SPREAD</strong>（0–4000px）、<strong>SHEAR OFFSET</strong>（錯位）與 <strong>FRAME DENSITY</strong>（調到 20–30% 層次最分明）→ 左下選 Isometric／Front／Side 視角，可加 Wiggle／Pulse 動態 → 按右上 <strong>RECORD SCENE</strong> 錄影。</li>
+                <li><strong>② 匯出與限制：</strong>純瀏覽器端 WebGL 算圖（0 點數），按 STOP RECORDING 後直接存回 Flow 媒體庫，無本機格式選單（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>把衛教動作分解（如洗手或復健動作）做成 3 秒「動作軌跡 3D 封面」放進醫學演講 PPT 開場，視覺張力超高。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-blob-tracking.webp" alt="Blob Tracking 介面：右側控制欄顯示 Video／Webcam 來源切換、Motion／Static threshold 追蹤引擎、Processing FPS、Confidence Threshold、Detection Area、Tracker Palette、Typography（NODE_ 前綴與編號）與底部 Record WebM 按鈕" loading="lazy">
+            <figcaption>Blob Tracking — 科幻風移動物件偵測與節點連線介面（依賴外部 OpenCV／p5 引擎）</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Blob Tracking</div>
+            <p class="tool-mag-sub">在影片或鏡頭畫面上自動追蹤移動區塊，疊加科幻風方框、<code>NODE_</code> 編號標籤與連線網格（Mesh／Path）。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（WebM）</span>
+              <span class="tool-pill">需載入 OpenCV 引擎</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>右側選 Video（從媒體庫選片）或 Webcam → 切換 <strong>Motion</strong>（動態偵測）或 Static threshold → 調 Confidence Threshold 與 Detection Area 過濾大小 → 在 Typography 自訂標籤前綴（如 <code>NODE_</code>）與 Geometry（Center／Path／Mesh）→ 按 <strong>Record WebM</strong> 錄影。</li>
+                <li><strong>② 匯出與限制：</strong>底層外載 OpenCV.js 與 p5.js 腳本，若在限制外部 CDN 的瀏覽器環境或院內防火牆下會卡在 <code>Initializing Engine</code>；正常瀏覽器環境錄製的 WebM 會直接存回 Flow 媒體庫（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合 AI 醫療講座開場做科技感視覺過場；切勿拿來對真實病人影像做追蹤或宣稱具備臨床偵測功能。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-depthwarp-4d.webp" alt="DepthWarp 4D 介面：中央將女醫師診間短片運算成發光的 3D 立體點雲場景，下方顯示 TIMELINE [21/48] 與 12 FPS 控制列及圓形錄影鈕，右側 VISUAL SYSTEM CONFIG 可調 Particle Glow、Brightness、Voxel Density 與 Extrusion Depth" loading="lazy">
+            <figcaption>DepthWarp 4D — 把 2D 短片拆成 48 幀發光 3D 點雲立體空間，支援滾輪縮放與 3D 旋轉錄影</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">DepthWarp 4D</div>
+            <p class="tool-mag-sub">自動替影片每一幀估算深度資訊，轉成可旋轉、縮放的動態 3D／4D 發光點雲空間並錄成影片。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（Record ●）</span>
+              <span class="tool-pill highlight-pill">純前端・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 <strong>IMPORT VIDEO</strong> 選片 → 選取擷取幀數（8–128 幀，預設 48 幀）按 Process 算深度點雲 → 點右上設定鈕開啟 <strong>VISUAL SYSTEM CONFIG</strong> 調亮 Brightness、Voxel Density 與 Extrusion Depth，用滑鼠拖曳旋轉視角 → 按下方黑圓點 <strong>Record</strong> 錄製。</li>
+                <li><strong>② 匯出與限制：</strong>純前端 WebGL 運算（0 點數），錄完自動存回 Flow 媒體庫；小避雷：若預設畫面偏小先用滑鼠滾輪拉近，暫停時關掉 Particle Glow 畫面會變空，須開回並播放一格（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>科技感極強的實驗轉場工具，適合當「AI 醫療工作坊」或「數位轉型演講」的 3 秒酷炫開場背景。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-webcam-set.webp" alt="Webcam Set 介面：中央畫布載入明亮木質櫃檯的診間候診室作為虛擬棚背景，右側面板提供 Start camera、Change background、Scale／Choke／Feather／Smoothing／Brightness／Contrast 調整滑桿，以及底部 Record 與截圖鈕" loading="lazy">
+            <figcaption>Webcam Set — 先從媒體庫選診間或場景當虛擬棚背景，再開啟攝影機即時去背置入錄影</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Webcam Set</div>
+            <p class="tool-mag-sub">免實體綠幕的瀏覽器虛擬攝影棚：挑一張專案圖片或影片當背景，開鏡頭把講者即時去背置入錄影或截圖。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill">需開啟本機攝影機</span>
+              <span class="tool-pill">即時去背調光</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>先點 <strong>Select background</strong> 從 Flow 媒體庫挑圖片或影片當背景（不用先開鏡頭）→ 點 <strong>Start camera</strong> 授權視訊鏡頭 → 用右側 Scale（縮放）、Choke／Feather／Smoothing（去背邊緣柔化）與 Brightness／Contrast 讓人物跟背景光線融合 → 按底部 Record 或 Capture screenshot。</li>
+                <li><strong>② 匯出與限制：</strong>未啟動攝影機前 Record 與 Capture screenshot 會維持停用；屬即時瀏覽器合成，背景光線均勻時邊緣最乾淨（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>講師在家錄衛教片卻不想露出雜亂書房時，可先用 Flow 生一張乾淨虛擬診間當背景；<strong style="color: var(--danger);">僅限講者本人入鏡</strong>，切勿在公開診間開啟鏡頭以免拍到病人。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-datamosh.webp" alt="Datamosh 液態金屬三欄介面：左側載入洗手短片與黃色 Bloom 時間軸區間（0:01–0:08），中央為 Liquid、Bloom、Stutter、Reverse、Pulse、Transition 六款故障效果與 Intensity 85%、Audio Glitch 控制，右側為紫色 Render 按鈕" loading="lazy">
+            <figcaption>Datamosh — 液態金屬三欄介面，支援 6 種數據融解故障效果、Glitch 音訊與兩段片融解轉場</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Datamosh</div>
+            <p class="tool-mag-sub">Google Creative Lab 出品的數據融解特效台：讓畫面像素隨動態融化拖曳，還能把兩段片無縫融解轉場。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（Render 後預覽）</span>
+              <span class="tool-pill">純前端・0 點數</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>左側匯入短片並拖拉黃色效果區間 → 中央從 6 種效果（Liquid／Bloom／Stutter／Reverse／Pulse／<strong>Transition 雙片融解</strong>）挑選，可按 <code>+ Add Effect</code> 疊加多段，調 Intensity（1–100%）與 Audio（None／Keep／Glitch）→ 按右側紫色 <strong>Render</strong> 算圖。</li>
+                <li><strong>② 匯出與限制：</strong>左側時間軸僅預覽原片（<em>Effects are applied on render</em>），效果要按 Render 後才看得到；底層靠瀏覽器端 FFmpeg WASM 算成 MP4 並存回媒體庫（若網域擋 unpkg CDN 會卡在 50%）（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>純實驗藝術視覺，日常衛教少用；適合創意短片或音樂節奏剪輯的 1 秒超現實過場。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-3d-model-visualizer.webp" alt="3D Model Visualizer 介面：中央 IMAGE 模式呈現以 3D 球體為構圖引導、由 Nano Banana 3 渲染的陽光醫院桌面陶瓷球寫實照，下方列出 SPACESHIP、SPHERE、CUBE、BACKDROP、3D MODEL 五顆按鈕與提示詞框，右側為生成歷史欄" loading="lazy">
+            <figcaption>3D Model Visualizer — 先在 3D 視口擺好模型角度與 50mm 焦段，再由 Nano Banana 3 上色渲染寫實圖</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">3D Model Visualizer</div>
+            <p class="tool-mag-sub">用 3D 模型與鏡頭焦段鎖死透視與構圖，還能在 3D 畫面上塗鴉標記，再交給 AI 照構圖渲染成寫實成品。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill">右鍵另存圖片</span>
+              <span class="tool-pill highlight-pill">支援上傳自訂 3D 模型</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>下方選內建模型（Spaceship／Sphere／Cube）或點 <strong>3D Model／Backdrop</strong> 上傳自訂 3D 檔與背景 → 在 <code>3D</code> 模式調焦段（預設 50mm）、轉角度，必要時點鉛筆在畫面上畫 6 色引導線 → 輸入材質與場景 Prompt 按箭頭生成，右上可切換 <code>3D / IMAGE</code> 對照。</li>
+                <li><strong>② 匯出與限制：</strong>底層自動升級以 Nano Banana 3 生成；右側歷史欄可回看歷次版本，但<strong>工具介面內無內建下載或 Save to Gallery 鈕</strong>，滿意圖請右鍵另存（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>若醫院或研究團隊手邊有器官、醫材或藥盒的 3D 模型檔，丟進來擺好精確角度就能一鍵產出不同光影材質的高質感展示圖。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-scout360.webp" alt="Scout360 360度環景勘景介面：單張診間候診室照片延伸成完整 360 度環景空間，中央顯示 16:9 Capture Zone 取景框與準星，左下角為 2:1 全景小地圖，下方有 Capture & Enhance 按鈕，右側為 SCOUTER360 拍下劇照欄" loading="lazy">
+            <figcaption>Scout360 — 單張候診室照長出完整 360° 環景，可在裡面自由轉頭勘景並拍出高精細 2D 劇照</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Scout360</div>
+            <p class="tool-mag-sub">給一張室內或場景參考照，AI 推演出完整 360° 環景空間，讓你像攝影師在裡面轉頭挑角度、拍高畫質劇照。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill highlight-pill">單張變 360° 勘景棚</span>
+              <span class="tool-pill">支援 Capture &amp; Enhance</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>入口選右側 <strong>Generate 360°</strong>（從媒體庫選一張參考照，亦可加文字描述；左側另支援上傳現成 2:1 全景圖）→ 按 Generate 360 Environment 生成環景 → 拖曳畫面轉頭、滾輪調焦距（左下角有 2:1 全景小地圖同步顯示視野）→ 把想要的構圖框進 <code>Capture Zone</code> 按 <strong>Capture &amp; Enhance</strong>（可選 x1／x2／x4）產出高精細 2D 劇照。</li>
+                <li><strong>② 匯出與限制：</strong>介面無直接下載 360° 原圖或存回媒體庫鈕，核心輸出是右側 <strong>SCOUTER360</strong> 拍下的多角度 2D 劇照（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>拍衛教片需要「同一間診間的不同機位背景」（正拍櫃檯、側拍候診椅、反拍門口）時，丟一張虛擬診間照進來轉一圈就能抓齊連貫背景圖！</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-ribbit.webp" alt="Ribbit VJ 演奏介面：中央顯示 2 號頻道直式女醫師影片與下方螢光綠音訊波形及 BPM 偵測列，右側顯示 CHANNELS 雙頻道縮圖、CLIP CH 2 剪輯區間與倍速、四顆即時特效快捷鍵（S／A／G／K）及 PERFORMANCE REC 錄影鈕" loading="lazy">
+            <figcaption>Ribbit — 多頻道 VJ 即時演奏台：用數字鍵 1–0 切畫面、S／A／G／K 打特效並跟著節拍錄影</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Ribbit</div>
+            <p class="tool-mag-sub">把多段短片變成隨音樂節拍切換的現場 VJ 演奏台：鍵盤數字鍵切頻道、快捷鍵打特效，邊玩邊錄成節奏短片。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫（REC）</span>
+              <span class="tool-pill highlight-pill">純前端・最多 10 頻道</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>先選音樂來源（<strong>upload audio</strong> 或 <strong>use video audio</strong> 抽現有影片音軌，無內建節拍）→ 右側 CHANNELS 按 <code>+</code> 載入多段影片（數字鍵 <code>1–0</code> 即時切換，每段可調區間、0.5x–2.0x 速度與正倒放）→ 播音樂時按 <code>S</code>（掃描線）／<code>A</code>（ASCII）／<code>G</code>（Glitch）／<code>K</code>（萬花筒）打特效，按 <strong>R / REC</strong> 錄下演出。</li>
+                <li><strong>② 匯出與限制：</strong>純前端運算（0 點數），停止錄影後直接存回 Flow 媒體庫；下方齒輪可微調頻譜節拍偵測頻率（Kick／Snare 門檻）（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>適合院慶、醫學營隊或年終回顧短片做快節奏串場花絮；正式衛教影片還是走標準剪輯流程較穩。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-whisk.webp" alt="Whisk 介面：左側亮黃色欄依序載入 SUBJECT（抱泰迪熊的水彩護理師）、SCENE（診間候診室）、STYLE（AI Workshop 手繪筆記本），右側一次生成兩張 16:9 混成寫實照，護理師抱泰迪熊站在候診室裡、旁邊白板架上直接呈現 AI Workshop 手繪聽診器塗鴉" loading="lazy">
+            <figcaption>Whisk — 主體＋場景＋風格三圖混成，竟自動把筆記本塗鴉自然放進候診室白板架上</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Whisk</div>
+            <p class="tool-mag-sub">「用圖片當 Prompt」的三合一混成神器：分別丟進主體、場景、風格三張圖，不用寫長文就融合出全新畫面。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill">右鍵另存圖片</span>
+              <span class="tool-pill highlight-pill">三圖混成免寫長 Prompt</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>在左側亮黃色欄分別為 <strong>SUBJECT（主體）</strong>、<strong>SCENE（場景）</strong>、<strong>STYLE（風格）</strong> 從媒體庫挑圖（也可按骰子隨機抽或按 <code>+</code> 疊多張參考，點左下鉛筆可細修各張文字描述）→ 下方選填補充文字按 <code>→</code> 一次生出 2 張 16:9 混成圖；點圖可開詳細彈窗修改 Prompt 按 Whisk Again 疊代。</li>
+                <li><strong>② 匯出與限制：</strong>原為 Google Labs 獨立產品，2026 年 2 月併入 Flow；實測 Flow 內嵌版<strong>無內建下載或 Save to Gallery 按鈕</strong>，滿意圖請點開大圖後右鍵另存（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>醫療人員最實用的實驗工具之一！手邊只要有「角色圖＋診間背景＋喜歡的插畫風格圖」，丟進去混成就能產出視覺超統一的衛教主視覺。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-pose-text.webp" alt="Pose Text 介面：中央女醫師影片由 MediaPipe Pose 偵測出人臉與骨架特徵點（1 person detected），黃色繁中膠囊標籤「微笑衛教」自動錨定跟隨右肩移動，右側可選頭、雙肩、雙手、軀幹、雙腳共 8 個身體錨點與標籤樣式" loading="lazy">
+            <figcaption>Pose Text — MediaPipe 自動偵測骨架，讓繁中標籤「微笑衛教」緊跟人物肩膀移動</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">Pose Text</div>
+            <p class="tool-mag-sub">內建 MediaPipe 骨架偵測，把文字標籤鎖定在影片主角的頭、肩、手、軀幹或腳上，人物移動標籤就自動跟著走。</p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill gallery">存 Flow 媒體庫</span>
+              <span class="tool-pill highlight-pill">繁中支援・8 個骨架錨點</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>詳細操作與踩雷提醒</summary>
+              <ul class="tool-guide">
+                <li><strong>① 怎麼操作：</strong>點 Upload Video 從媒體庫載入人物短片 → 等待 MediaPipe Pose 自動分析骨架（可點 Landmarks 顯示／隱藏藍點）→ 按 <strong>+ Add Text</strong> 輸入繁中標籤 → 選 8 個身體錨點之一（Nose／L・R Shoulder／L・R Hand／Torso／L・R Foot）與 <strong>Futuristic</strong>（帶引線）或 <strong>Pill</strong> 膠囊樣式 → 調時間軸區間後按 Export Video。</li>
+                <li><strong>② 匯出與限制：</strong>繁體中文清晰支援；純前端算圖（0 點數）並直接存回 Flow 媒體庫，無本機下載鈕（實測 2026-12）。</li>
+                <li><strong>③ 醫療實戰建議：</strong>拍復健運動、職能治療、正確搬運姿勢或穿脫隔離衣教學片時，直接把「手肘微彎」「肩膀放鬆」標籤錨在對應關節上跟著動，教學效果遠勝靜態字幕！</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="tool-mag-card" data-cat="experimental">
+          <figure>
+            <img src="images/google-flow/exp-3d-face-swap.webp" alt="3D Face Swap 介面：右側面板顯示 SOURCE ASSET（匯入素材與五種虛擬角色預設 Ancient Tree Spirit 等）、SWAP MODE（Face on Asset／Asset on Face）、BLENDING（透明度、邊緣柔化與 16 種混合模式）及 CUTOUT AREA（Eyes／Mouth）" loading="lazy">
+            <figcaption>3D Face Swap — 即時臉部替換介面（醫療安全紅線：僅限測試自己，不可用於病人或公開衛教）</figcaption>
+          </figure>
+          <div class="tool-mag-body">
+            <div class="tool-mag-title">3D Face Swap</div>
+            <p class="tool-mag-sub">把攝影機裡的人臉與虛擬角色（樹精、大理石雕像、機器人、油畫等）即時換臉合成。<strong style="color: var(--danger);">僅限娛樂自測，醫療場景不建議使用。</strong></p>
+            <div class="tool-mag-tags">
+              <span class="tool-pill" style="background:#fee2e2;color:#b91c1c;border-color:#dc2626;">⚠️ 醫療隱私紅線</span>
+              <span class="tool-pill">5 種奇幻虛擬預設</span>
+            </div>
+            <details class="tool-mag-more">
+              <summary>介面實測與安全紅線</summary>
+              <ul class="tool-guide">
+                <li><strong>① 介面結構：</strong>右側可匯入圖片／影片或用 5 種虛擬預設（Ancient Tree Spirit／Living Pot／Marble Statue／Cybernetic Android／Oil Portrait）生成目標，切換 Face on Asset／Asset on Face、調 Face Opacity／Edge Softness／16 種 Blend Mode 與 Eyes／Mouth 挖空區。</li>
+                <li><strong>② 實測限制：</strong>實測站內 iframe 載入外部 MediaPipe WASM 時因 CSP 安全政策偶會顯示 <code>ENGINE ERROR</code>；錄影需開啟攝影機並將成品存回媒體庫（實測 2026-12）。</li>
+                <li><strong>③ 醫療安全紅線：</strong><strong style="color: var(--danger);">絕對禁止上傳或替換真實病人、同事或名人的臉部</strong>，亦不建議用於正式醫療衛教或醫院公開宣傳內容（涉及肖像權、深偽倫理與醫療專業信任度）。</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
     <!-- ─── Layers 101 ─── -->
     <section id="layers-101">
       <h2><img class="doodle-ico" src="images/icons/doc2.png" alt="">觀念充電：圖層是什麼</h2>
@@ -1038,34 +1304,6 @@
           <figcaption>圖層概念一頁看懂（自製教學海報，點圖放大）</figcaption>
         </figure>
       </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- ─── More Tools (11 Experimental Collapsed) ─── -->
-    <section id="more-tools">
-      <h2>Experimental 實驗類查閱目錄（11 款）</h2>
-      <p style="font-family: var(--font-hand); font-size: 0.95rem; color: var(--text-light);">📅 以下 11 款實驗工具為第 3 批待實測區（資訊更新於 2026 年 7 月）— 工具庫會持續增減，以站內顯示為準。需要找特定功能時點開查閱即可（上方搜尋框會自動展開命中）。</p>
-
-      <details class="tool-accordion" data-cat-accordion="experimental">
-        <summary><span><img class="doodle-ico" src="images/icons/flask.png" alt="">Experimental 實驗類（11 款，點擊展開查閱）</span></summary>
-        <table>
-        <thead><tr><th style="white-space:nowrap;">工具</th><th>做什麼</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Frame Deconstructor</strong></td><td>把影片和 GIF 逐格拆解，重組成 3D 雕塑般的視覺</td></tr>
-          <tr><td><strong>Blob Tracking</strong></td><td>在影片上疊加科幻風追蹤特效：節點、外框方塊、隨機 ID 編號（Arden Schager 開發）</td></tr>
-          <tr><td><strong>DepthWarp 4D</strong></td><td>用深度資訊把影片扭轉出新維度的視角效果</td></tr>
-          <tr><td><strong>Webcam Set</strong></td><td>用網路攝影機把自己「置入」影片場景中</td></tr>
-          <tr><td><strong>Datamosh</strong></td><td>為影片加上 datamosh 故障特效 — 色彩融化、殘影拖曳（Google Creative Lab 出品）</td></tr>
-          <tr><td><strong>3D Model Visualizer</strong></td><td>用 3D 模型引導圖像生成 — 先擺好角度和構圖，再讓 AI 上色成圖</td></tr>
-          <tr><td><strong>Scout360</strong></td><td>從一張圖片生成 360 度環景空間 — 一張診間照片變成可環顧的場景</td></tr>
-          <tr><td><strong>Ribbit</strong></td><td>讓影片跟著音樂節拍即時「演奏」播放，像 VJ 表演一樣</td></tr>
-          <tr><td><strong>Whisk</strong></td><td>用三張圖片當 Prompt：主體＋場景＋風格，合成一張全新圖像（2026 年 2 月併入 Flow）</td></tr>
-          <tr><td><strong>Pose Text</strong></td><td>加上會自動跟著影片中角色移動的文字標籤</td></tr>
-          <tr><td><strong>3D Face Swap</strong></td><td>把你的臉換到虛擬角色上。<strong style="color: var(--danger);"><img class="doodle-ico" src="images/icons/warning.png" alt="">只能換自己的臉</strong> — 不可替換真實病人、同事或名人臉部，不建議用於醫療、教學或公開內容</td></tr>
-        </tbody>
-        </table>
-      </details>
     </section>
 
     <hr class="section-divider">
